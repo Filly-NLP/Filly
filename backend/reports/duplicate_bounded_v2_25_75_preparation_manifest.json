@@ -1,0 +1,198 @@
+{
+  "artifacts": {
+    "adversarial_review": {
+      "bytes": 2936,
+      "path": "Grammar-Error-Correction/experiments/duplicate_bounded_colab_v2_25_75/adversarial_review.md",
+      "sha256": "238ce89527e2fedcf528a2e8bac35f8cc9b8ed4399e84c520fc4e1294579895a"
+    },
+    "bundle_inventory": {
+      "bytes": 18578,
+      "path": "Grammar-Error-Correction/outputs/duplicate_bounded_v2_25_75/colab_handoff/bundle_inventory.json",
+      "sha256": "eaca041d3ff9a11e59de39fc928e598be34ba32faaf8950b082c57be5bf81858"
+    },
+    "dataset_manifest": {
+      "bytes": 544351,
+      "path": "Grammar-Error-Correction/outputs/duplicate_bounded_v2_25_75/duplicate_bounded_mixed_v2_25_75_manifest.json",
+      "sha256": "cbdc4052bfde18283a024123c2798dae3076c42b5bf4d0dcbcda7b6ca20455dd"
+    },
+    "determinism_validation": {
+      "bytes": 4172,
+      "path": "Grammar-Error-Correction/experiments/duplicate_bounded_v2_25_75_validation.json",
+      "sha256": "870d146a4d39f3faef7c30569fc375eaaf82ba6c74d9a76cb5cb45b6e768c8da"
+    },
+    "handoff_bundle": {
+      "bytes": 12082853,
+      "path": "Grammar-Error-Correction/outputs/duplicate_bounded_v2_25_75/colab_handoff/filly_duplicate_bounded_v2_25_75_colab_bundle.zip",
+      "sha256": "e3fd87a417ab3e820a2f23f26f7223690cd868f63e18b761b7c10ba2543d4a4f"
+    },
+    "local_validation": {
+      "bytes": 2520,
+      "path": "Filly/backend/reports/duplicate_bounded_v2_25_75_local_validation.json",
+      "sha256": "e88d2a5c2b6629b2f0c9494878ca75158c436ce3b41b0e2cd0fae1a6c4f8f947"
+    },
+    "methodology_review": {
+      "bytes": 3269,
+      "path": "Grammar-Error-Correction/experiments/duplicate_bounded_colab_v2_25_75/methodology_review.md",
+      "sha256": "9b92cffc8dac4f23cc2b626ad690a524d68712404be9c2283bdc25726afec4da"
+    },
+    "notebook": {
+      "bytes": 15822,
+      "path": "Grammar-Error-Correction/notebooks/FILLY_Duplicate_Bounded_V2_25_75_Colab.ipynb",
+      "sha256": "acd80904ee87eca2775b61e9c792dd06a2860709a91b3dda044d4df8ec39c162"
+    },
+    "parent_reference_provenance": {
+      "bytes": 2827,
+      "path": "Filly/backend/reports/duplicate_bounded_v2_25_75_v1_audit.json",
+      "sha256": "3389495c1c2081071d6978b73b755016de5aadf4ea23603bb1b04285de051d9f"
+    },
+    "post_training_evaluation_plan": {
+      "bytes": 3236,
+      "path": "Filly/backend/reports/duplicate_bounded_v2_25_75_evaluation_plan.json",
+      "sha256": "67bbddd5d7912173571232c55c9f5a3ebbe150de5381041a643c23ef8b074c9c"
+    },
+    "preparation_report": {
+      "bytes": 15840,
+      "path": "Filly/backend/reports/duplicate_bounded_v2_25_75_preparation.md",
+      "sha256": "2166fcc9263e5dcef81525c14d210ed01ec1b5eb3ce04dcedcf8557b64b3a185"
+    },
+    "reproducibility_review": {
+      "bytes": 2936,
+      "path": "Grammar-Error-Correction/experiments/duplicate_bounded_colab_v2_25_75/reproducibility_review.md",
+      "sha256": "cbb6bbb213c641a3423c6533ceedcecfb9cf5d46e764c7d8ca99ca6635062685"
+    },
+    "resolved_colab_config": {
+      "bytes": 3568,
+      "path": "Grammar-Error-Correction/experiments/duplicate_bounded_colab_v2_25_75/colab_experiment_config.json",
+      "sha256": "c42edc5dd50d474fb47715bc3ec9b83982d0f07b3962dcbd814bf76305b393a7"
+    },
+    "resolved_dataset_config": {
+      "bytes": 3179,
+      "path": "Grammar-Error-Correction/outputs/duplicate_bounded_v2_25_75/duplicate_bounded_mixed_v2_25_75_resolved_config.json",
+      "sha256": "4f4925870319d15faca8b98f1cac6199e14007de93725e52f6a8f870b45e983d"
+    },
+    "tokenizer_diversity": {
+      "bytes": 734,
+      "path": "Filly/backend/reports/duplicate_bounded_v2_25_75_tokenizer_diversity.json",
+      "sha256": "4a7359408722c4be9a336c6a0ae785f5d7968f67527edde11a20f70c9db24bca"
+    },
+    "train": {
+      "bytes": 755642,
+      "path": "Grammar-Error-Correction/outputs/duplicate_bounded_v2_25_75/duplicate_bounded_mixed_v2_25_75.parquet",
+      "sha256": "cc45cb8099a1f5b8618cafecb3f5f8c1229f0560884fd09e4963d64cc7c61ce8"
+    },
+    "unchanged_stage3_dev": {
+      "bytes": 9346846,
+      "path": "Grammar-Error-Correction/defense_prereqs/gec_cpu/production-data/dev/dataset2_stage3.parquet",
+      "sha256": "5a20d0e81c60791f537207635e74d89b1a57c49e371d65d67ab141ab19ef353e"
+    }
+  },
+  "colab_gpu_dry_run_executed": false,
+  "colab_training_executed": false,
+  "commits_created": [],
+  "determinism": {
+    "all_six_files_byte_identical": true,
+    "builds": 2,
+    "ordered_ids_identical": true
+  },
+  "dev_sha256": "5a20d0e81c60791f537207635e74d89b1a57c49e371d65d67ab141ab19ef353e",
+  "duplicate_ratio": 0.25,
+  "duplicate_rows": 800,
+  "duplicate_unique_forms": 428,
+  "effective_batch_size": 32,
+  "encoder_learning_rate": 5e-06,
+  "expected_examples": 3200,
+  "expected_micro_batches": 400,
+  "expected_optimizer_updates": 100,
+  "experiment_id": "duplicate-bounded-mixed-v2-25dup75ordinary-seed42",
+  "final_test_opened": false,
+  "function_content_rows": {
+    "content": 400,
+    "function": 400
+  },
+  "gradient_accumulation_steps": 4,
+  "gradient_checkpointing": true,
+  "head_learning_rate": 0.0001,
+  "leakage": {
+    "dev_ids_and_normalized_text_overlap": 0,
+    "diagnostic_ids_and_normalized_text_overlap": 0,
+    "test_content_overlap_checked": false,
+    "test_content_overlap_scope": "not scanned; final TEST sealed, exclusive pinned TRAIN provenance verified",
+    "test_provenance_rows": 0
+  },
+  "local_optimizer_steps": 0,
+  "max_rows_per_form": 19,
+  "micro_batch_size": 8,
+  "multi_agent": {
+    "independent_reviews": {
+      "adversarial": "approved",
+      "methodology": "approved",
+      "reproducibility": "approved"
+    },
+    "outstanding_material_findings": 0,
+    "planner_completed": true,
+    "worker_responsibilities": [
+      "V1 provenance",
+      "dataset construction",
+      "training and Colab handoff",
+      "test and data safety audit"
+    ]
+  },
+  "optimizer": "AdamW",
+  "ordinary_ratio": 0.75,
+  "ordinary_replay": {
+    "additional_train_rows": 480,
+    "family_counts": {
+      "casing": 188,
+      "enclitic": 562,
+      "hyphen": 57,
+      "missing_word": 94,
+      "morphology": 659,
+      "ng_nang": 172,
+      "pronoun": 326,
+      "punctuation": 278,
+      "space": 64
+    },
+    "preserved_v1_rows": 1920,
+    "strata": 38
+  },
+  "ordinary_rows": 2400,
+  "pair_collisions": 0,
+  "pair_id_collisions": 0,
+  "parent_lineage": "original Stage 3 parent -> V2",
+  "parent_reference_provenance_sha256": "3389495c1c2081071d6978b73b755016de5aadf4ea23603bb1b04285de051d9f",
+  "parent_sha256": "4928c916cc27e9a04d53263e50ced5473c4cbd17317fc23a2cde10aff87e4a09",
+  "position_rows": {
+    "final": 200,
+    "initial": 200,
+    "interior": 400
+  },
+  "post_training_evaluations_executed": false,
+  "precision": "bf16",
+  "production_best_pt_unchanged": true,
+  "pushed": false,
+  "rows": 3200,
+  "scheduler": "6 percent warmup then linear decay; unchanged V1 core loop",
+  "schema_version": 1,
+  "seed": 42,
+  "seen_unseen_rows": {
+    "historical_15": 200,
+    "outside_historical_15": 600
+  },
+  "source_target_contradictions": 0,
+  "staging_performed": false,
+  "tests": {
+    "deselected_optimizer_executing_tests": 2,
+    "failures": 0,
+    "passed": 31,
+    "post_runner_metadata_fix_v2_suite_passed": 13,
+    "subtests_passed": 7
+  },
+  "training_enabled_in_local_prep": false,
+  "v1_artifacts_unchanged": true,
+  "v1_candidate_sha256_for_comparison_only": "65d5ad2dc2703d527587e0e6ab860d36d4e85ef9f790c1ebc36d7299b4ff23f1",
+  "v1_candidate_used_as_parent": false,
+  "v1_reference_experiment_id": "duplicate-bounded-mixed-v1-seed42",
+  "v2_manifest_sha256": "cbdc4052bfde18283a024123c2798dae3076c42b5bf4d0dcbcda7b6ca20455dd",
+  "v2_train_sha256": "cc45cb8099a1f5b8618cafecb3f5f8c1229f0560884fd09e4963d64cc7c61ce8",
+  "weight_decay": 0.01
+}

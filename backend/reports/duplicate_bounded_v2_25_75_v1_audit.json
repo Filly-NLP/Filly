@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "auditor": "independent V1 provenance worker",
+  "v1_experiment_id": "duplicate-bounded-mixed-v1-seed42",
+  "original_parent": {
+    "path": "Filly/best.pt",
+    "bytes": 4031071803,
+    "sha256": "4928c916cc27e9a04d53263e50ced5473c4cbd17317fc23a2cde10aff87e4a09",
+    "physically_rehashed": true
+  },
+  "v1_candidate_comparison_only": {
+    "path": "C:/Users/admin/Downloads/candidate_stage3_update100-002.pt",
+    "bytes": 4031101039,
+    "sha256": "65d5ad2dc2703d527587e0e6ab860d36d4e85ef9f790c1ebc36d7299b4ff23f1",
+    "physically_rehashed": true,
+    "permitted_as_v2_parent": false
+  },
+  "v1_artifacts": {
+    "train_sha256": "5f41490677888ecd074ef298c503cbcedbed0ca4e84a6087d67cbd2a633b8079",
+    "manifest_sha256": "e1f0093eae3234c2a03481299cdad1cacb451c8b054b7f02e24f4055ecca46e1",
+    "resolved_config_sha256": "38760d53fdad5f1ddaeec2070c3fde64da7549a1fb94bf87440a1125911c0ab2",
+    "total_rows": 3200,
+    "duplicate_rows": 1280,
+    "ordinary_rows": 1920
+  },
+  "dev": {"rows": 50400, "sha256": "5a20d0e81c60791f537207635e74d89b1a57c49e371d65d67ab141ab19ef353e", "physically_rehashed": true},
+  "frozen_training_variables": {
+    "seed": 42,
+    "micro_batch_size": 8,
+    "gradient_accumulation_steps": 4,
+    "effective_batch_size": 32,
+    "optimizer_updates": 100,
+    "examples_processed": 3200,
+    "micro_batches_processed": 400,
+    "optimizer": "AdamW",
+    "encoder_learning_rate": 0.000005,
+    "head_learning_rate": 0.0001,
+    "weight_decay": 0.01,
+    "scheduler": "6 percent linear warmup then linear decay",
+    "precision": "bf16",
+    "gradient_checkpointing": true,
+    "max_subword_tokens": 512,
+    "tokenizer": "jcblaise/roberta-tagalog-large",
+    "tokenizer_revision": "acb6b204dfb1afdd7476eae5da234cbcf8899846",
+    "tokenizer_fast": true,
+    "tokenizer_add_prefix_space": true,
+    "label_vocab_size": 1913,
+    "label_vocab_sha256": "f9f585732da3bf7a9a8206ebf0a7edfde48068cef3364967795692ca99cf7664",
+    "hidden_size": 1024,
+    "encoder_vocab_size": 30000,
+    "dropout": 0.1,
+    "duplicate_generator": "duplicate-word-v2-diverse"
+  },
+  "evidence": [
+    "Grammar-Error-Correction/outputs/duplicate_bounded_v1/",
+    "Grammar-Error-Correction/experiments/duplicate_bounded_colab_v1/colab_experiment_config.json",
+    "Grammar-Error-Correction/src/filly_gec/experimental_stage3_continuation.py",
+    "Filly/backend/reports/diverse_duplicate_preparation/continuation_preflight_final_e1.json",
+    "Filly/backend/reports/duplicate_bounded_dev_regression_pass1_preparation.md"
+  ],
+  "evidence_limit": "Training completion derives from preserved V1 candidate/run audit evidence; no training was rerun. Parent, candidate, frozen TRAIN/config/manifest and DEV hashes were independently recomputed.",
+  "final_test_opened": false,
+  "local_optimizer_steps": 0
+}

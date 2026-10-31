@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "experiment_id": "duplicate-bounded-mixed-v2-25dup75ordinary-seed42",
+  "status": "planned_only_no_evaluation_run",
+  "parent_checkpoint_sha256": "4928c916cc27e9a04d53263e50ced5473c4cbd17317fc23a2cde10aff87e4a09",
+  "candidate_checkpoint_sha256": null,
+  "candidate_binding": "After manual Colab training, verify the completed V2 training manifest, candidate hash, original parent hash, V2 TRAIN hash, 3200 examples, 400 microbatches and 100 actual optimizer steps. Create a separate V2 evaluation manifest/envelope; never change V1 identities or substitute V2 into a V1 hash-pinned notebook.",
+  "gate_1": {
+    "purpose": "Focused duplicate generalization and preservation",
+    "frozen_cases": "Filly/backend/reports/duplicate_inference_stress_cases.jsonl",
+    "frozen_cases_sha256": "ae6680ea78851303ac1d9c3fd0ac158d5c89408f734d549e3aac48dafb50be16",
+    "duplicate_cases": 100,
+    "identity_controls": 20,
+    "primary_pass": 1,
+    "tooling_reference": "Filly/backend/scripts/evaluate_duplicate_candidate_adapter.py",
+    "v1_pass1_reference": {"exact": 52, "unseen_exact": 20, "unseen_support": 64, "content_exact": 16, "content_support": 50, "seen_exact": 32, "seen_support": 36, "function_exact": 36, "function_support": 50, "precision": 0.8615384615, "recall": 0.56, "f0_5": 0.7777777778},
+    "decision": "Manual evidence review: proceed to Gate 2 only if duplicate improvement over the original parent remains meaningful. No arbitrary numeric target; lower duplicate scores than V1 may be acceptable. Inspect unchanged identity and natural-repetition controls. Historical duplicate diagnostics remain evaluation-only."
+  },
+  "gate_2": {
+    "purpose": "One-pass ordinary Stage 3 DEV regression",
+    "prerequisite": "Gate 1 meaningful duplicate improvement",
+    "dev_rows": 50400,
+    "dev_sha256": "5a20d0e81c60791f537207635e74d89b1a57c49e371d65d67ab141ab19ef353e",
+    "inference_passes": 1,
+    "frozen_evaluator_manifest": "Grammar-Error-Correction/experiments/duplicate_bounded_dev_regression_v1/duplicate_bounded_dev_regression_pass1_manifest.json",
+    "frozen_evaluator_aggregate_sha256": "a24671d33afccab4c850ec5823650d4a485dcafc5f5dfa16ff8969633d008d0b",
+    "frozen_evaluator_bundle_sha256": "6c0b6b2cd22265d6655be6ca8db93a582877d0470a06492bd797e91bdbb4b676",
+    "normalization": "off",
+    "additional_keep_confidence": 0.2,
+    "minimum_error_probability": 0.5,
+    "sentence_batch_size": 32,
+    "baseline_policy": "Reuse original-parent Pass-1 output only after checking checkpoint, ordered DEV identity, evaluator identity, pass count, thresholds and trace hashes; otherwise rerun parent with the same frozen evaluator. Never reuse the V1 training five-pass parent baseline as Pass-1 decoded-output metrics.",
+    "report": ["precision", "recall", "f0_5", "exact", "TP", "FP", "FN", "existing family and tag groups", "missing_word/$APPEND_t1", "casing", "punctuation", "identity false positives"],
+    "interpretation": "Compare parent, V1 40/60 and V2 25/75. Assess whether ordinary DEV regression is materially reduced while useful duplicate gains remain. No promotion or threshold tuning."
+  },
+  "final_test_opened": false,
+  "evaluations_run_during_preparation": false
+}

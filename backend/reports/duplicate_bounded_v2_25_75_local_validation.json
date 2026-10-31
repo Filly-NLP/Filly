@@ -1,0 +1,50 @@
+{
+  "colab_dry_run_executed_locally": false,
+  "experiment_id": "duplicate-bounded-mixed-v2-25dup75ordinary-seed42",
+  "final_test_opened": false,
+  "focused_and_relevant_existing_tests": {
+    "deselected": 2,
+    "deselected_reason": "fake_model_loop and final_partial_accumulation execute optimizer steps; excluded to obey no-local-optimization constraint",
+    "duration_seconds": 10.17,
+    "failures": 0,
+    "passed": 31,
+    "python_environment": "GEG Python 3.14 / PyArrow 25; training handoff retains V1 pinned dependencies",
+    "runner": "Grammar-Error-Generator/.venv/Scripts/python.exe -B -m pytest",
+    "subtests_passed": 7,
+    "test_files": [
+      "test_duplicate_mixer.py",
+      "test_duplicate_colab_runtime.py",
+      "test_bounded_sampling_provenance.py",
+      "test_experimental_stage3_continuation.py",
+      "test_duplicate_bounded_v2_dataset.py",
+      "test_duplicate_colab_runtime_v2.py",
+      "test_duplicate_bounded_v2_safety.py"
+    ]
+  },
+  "local_optimizer_steps": 0,
+  "native_v1_v2_unchanged_function_ast": {
+    "_instantiate_parent_model": true,
+    "_model_inputs": true,
+    "_seed_everything": true,
+    "_train_bounded_updates": true,
+    "_validate_parent_payload": true
+  },
+  "original_parent_sha256_after_preparation": "4928c916cc27e9a04d53263e50ced5473c4cbd17317fc23a2cde10aff87e4a09",
+  "production_checkpoint_unchanged": true,
+  "python": "3.12.2 (tags/v3.12.2:6abddd9, Feb  6 2024, 21:26:36) [MSC v.1937 64 bit (AMD64)]",
+  "run_config_ast_diff": {
+    "all_other_ast_nodes_identical": true,
+    "only_change": "runner identifier names filly_gec.experimental_stage3_continuation_v2 instead of V1 module"
+  },
+  "unique_pair_ids": 3200,
+  "v1_frozen_files_unchanged": {
+    "duplicate_bounded_mixed_v1.parquet": "5f41490677888ecd074ef298c503cbcedbed0ca4e84a6087d67cbd2a633b8079",
+    "duplicate_bounded_mixed_v1_manifest.json": "e1f0093eae3234c2a03481299cdad1cacb451c8b054b7f02e24f4055ecca46e1",
+    "duplicate_bounded_mixed_v1_resolved_config.json": "38760d53fdad5f1ddaeec2070c3fde64da7549a1fb94bf87440a1125911c0ab2",
+    "duplicate_bounded_v1.parquet": "ee86f92d7aa9de530164e075e91a93581ed25d8a7095ecbc6098717c78632d6f",
+    "duplicate_bounded_v1_distribution.csv": "5844f4f3d1fab38c8ac5fb019c431ebbd115d8b75c334db491f32068a6310b0d",
+    "stage3_replay_bounded_v1.parquet": "be49b7ecfdbcee00554c9bebbf59ccaa5983d94ebc87eadc02b1ebaa402be5a8"
+  },
+  "v1_ordinary_rows_preserved_identically": 1920,
+  "v2_rows": 3200
+}

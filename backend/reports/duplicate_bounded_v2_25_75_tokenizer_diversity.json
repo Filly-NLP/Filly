@@ -1,0 +1,21 @@
+{
+  "add_prefix_space": true,
+  "definition": "Duplicated word in isolation, pretokenized single-word input, no special tokens; original operation word case preserved. Contextual sentence tokenization is validated in Colab preflight.",
+  "experiment_id": "duplicate-bounded-mixed-v2-25dup75ordinary-seed42",
+  "fast": true,
+  "final_test_opened": false,
+  "multi_subword_rows": 107,
+  "row_subword_piece_counts": {
+    "1": 693,
+    "2": 70,
+    "3": 27,
+    "4": 7,
+    "5": 2,
+    "6": 1
+  },
+  "single_subword_rows": 693,
+  "tokenizer_model": "jcblaise/roberta-tagalog-large",
+  "tokenizer_revision": "acb6b204dfb1afdd7476eae5da234cbcf8899846",
+  "training_or_optimizer_called": false,
+  "unique_forms": 428
+}
