@@ -12,6 +12,7 @@ import hashlib
 import json
 import logging
 import os
+import re
 import threading
 from dataclasses import dataclass, replace
 from pathlib import Path
@@ -20,6 +21,7 @@ from typing import TYPE_CHECKING, Any, Mapping
 from app.services.gec_checkpoint.tokenizer import tokenize_with_offsets
 from app.services.gec_checkpoint.transforms import (
     KEEP,
+    UnsupportedEditLabel,
     _raw_text_patches,
     apply_labels_to_text,
     validate_label_form,
@@ -64,6 +66,17 @@ class GECChange:
 
 
 @dataclass(frozen=True, slots=True)
+class GECRejectedPrediction:
+    """One rejected prediction; token_index addresses pass.input_tokens globally."""
+
+    token_index: int
+    source_token: str
+    predicted_label: str
+    effective_label: str
+    reason: str
+
+
+@dataclass(frozen=True, slots=True)
 class GECIteration:
     """Inputs, labels, and exact output for one model pass."""
 
@@ -75,6 +88,7 @@ class GECIteration:
     labels: tuple[str, ...]
     changes: tuple[GECChange, ...]
     model_invoked: bool = True
+    rejected_predictions: tuple[GECRejectedPrediction, ...] = ()
 
 
 @dataclass(frozen=True, slots=True)
@@ -459,6 +473,208 @@ def _change_records(
     return tuple(changes)
 
 
+def _merge_width(label: str) -> int | None:
+    """Read a concrete merge width without changing strict transform behavior."""
+    if not (label.startswith("$MERGE_HYPHEN@") or label.startswith("$MERGE_SPACE@")):
+        return None
+    if label.count("@") != 1:
+        return None
+    value = label.rsplit("@", 1)[1]
+    if re.fullmatch(r"-?(?:0|[1-9][0-9]*)", value) is None:
+        return None
+    return int(value)
+
+
+def _prediction_operation_groups(
+    source_tokens: tuple[str, ...], labels: tuple[str, ...]
+) -> tuple[tuple[int, ...], ...]:
+    """Group model slots that strict replay consumes as one logical operation."""
+    count = len(source_tokens)
+    structurally_valid_merges: dict[int, tuple[int, ...]] = {}
+    for index, label in enumerate(labels):
+        width = _merge_width(label)
+        if width is None or width < 2 or index + width > count:
+            continue
+        consumed = tuple(range(index + 1, index + width))
+        if all(labels[slot] == "$DELETE" for slot in consumed):
+            structurally_valid_merges[index] = consumed
+    reserved_deletions = {
+        slot for consumed in structurally_valid_merges.values() for slot in consumed
+    }
+
+    groups: list[tuple[int, ...]] = []
+    assigned: set[int] = set()
+    for index, label in enumerate(labels):
+        if label == KEEP or index in assigned:
+            continue
+
+        width = _merge_width(label)
+        if width is not None and not (label.startswith("$MERGE_HYPHEN@") and width == 0):
+            if index in structurally_valid_merges:
+                deletions = structurally_valid_merges[index]
+            else:
+                # A malformed/out-of-range merge still owns its available
+                # predicted DELETE neighbors. Other labels in its intended span
+                # remain intact, as do DELETEs owned by a valid nested merge.
+                stop = min(count, index + max(width, 1)) if width > 0 else index + 1
+                deletions = tuple(
+                    slot for slot in range(index + 1, stop)
+                    if labels[slot] == "$DELETE" and slot not in reserved_deletions
+                )
+            group = (index, *deletions)
+        elif label.startswith("$MERGE_HYPHEN@") and width == 0:
+            group = (index,)
+        elif (
+            (label.startswith("$ADD_PUNC_") and "@gap:" in label)
+            or (index == 0 and label.startswith("$REPLACE_") and "@gaps:" in label)
+        ):
+            end = index + 1
+            while end < count and labels[end] == "$DELETE":
+                end += 1
+            group = tuple(range(index, end))
+        else:
+            group = (index,)
+
+        group = tuple(slot for slot in group if labels[slot] != KEEP and slot not in assigned)
+        if group:
+            groups.append(group)
+            assigned.update(group)
+
+    return tuple(groups)
+
+
+def _labels_for_operations(
+    raw_labels: tuple[str, ...], groups: tuple[tuple[int, ...], ...]
+) -> tuple[str, ...]:
+    labels = [KEEP] * len(raw_labels)
+    for group in groups:
+        for index in group:
+            labels[index] = raw_labels[index]
+    return tuple(labels)
+
+
+def _failing_operation_subset(
+    text: str,
+    raw_labels: tuple[str, ...],
+    groups: tuple[tuple[int, ...], ...],
+) -> tuple[tuple[int, ...], ...]:
+    """Find a deterministic minimal set behind a raw-patch interaction failure."""
+    current = list(groups)
+
+    def failure(operations: list[tuple[int, ...]]) -> UnsupportedEditLabel | None:
+        try:
+            apply_labels_to_text(text, _labels_for_operations(raw_labels, tuple(operations)))
+        except UnsupportedEditLabel as exc:
+            return exc
+        return None
+
+    partitions = 2
+    while len(current) > 1:
+        chunk_count = min(partitions, len(current))
+        chunks = [current[i::chunk_count] for i in range(chunk_count)]
+        reduced = False
+        for chunk in chunks:
+            if failure(chunk) is not None:
+                current = chunk
+                partitions = max(chunk_count - 1, 2)
+                reduced = True
+                break
+        if reduced:
+            continue
+        for omitted in range(chunk_count):
+            complement = [
+                operation
+                for chunk_index, chunk in enumerate(chunks)
+                if chunk_index != omitted
+                for operation in chunk
+            ]
+            if complement and failure(complement) is not None:
+                current = complement
+                partitions = max(chunk_count - 1, 2)
+                reduced = True
+                break
+        if not reduced:
+            if chunk_count == len(current):
+                break
+            partitions = min(len(current), chunk_count * 2)
+    return tuple(current)
+
+
+def _sanitize_predicted_labels(
+    text: str, predicted_labels: tuple[str, ...]
+) -> tuple[tuple[str, ...], str, tuple[GECRejectedPrediction, ...]]:
+    """Replay predictions strictly, retrying only after rejecting invalid ops."""
+    try:
+        output = apply_labels_to_text(text, predicted_labels)
+        return predicted_labels, output, ()
+    except UnsupportedEditLabel:
+        pass
+
+    tokens = tokenize_with_offsets(text).tokens
+    if len(tokens) != len(predicted_labels):
+        # Length mismatches are contract/programming errors, not edit recovery.
+        raise ValueError(
+            f"expected one label per source token, got {len(tokens)} tokens and "
+            f"{len(predicted_labels)} labels"
+        )
+
+    groups = _prediction_operation_groups(tokens, predicted_labels)
+    effective = list(predicted_labels)
+    rejected_reasons: dict[int, str] = {}
+
+    for group in groups:
+        isolated = _labels_for_operations(predicted_labels, (group,))
+        try:
+            apply_labels_to_text(text, isolated)
+        except UnsupportedEditLabel as exc:
+            for index in group:
+                effective[index] = KEEP
+                rejected_reasons[index] = str(exc)
+
+    remaining_groups = tuple(
+        tuple(index for index in group if effective[index] != KEEP)
+        for group in groups
+    )
+    remaining_groups = tuple(group for group in remaining_groups if group)
+
+    while True:
+        current = tuple(effective)
+        try:
+            output = apply_labels_to_text(text, current)
+            break
+        except UnsupportedEditLabel as exc:
+            if not remaining_groups:
+                raise
+            failing = _failing_operation_subset(text, predicted_labels, remaining_groups)
+            if not failing:
+                raise exc
+            # When several individually executable operations conflict, retain
+            # the earlier source operations and reject one deterministic group.
+            # Retrying can reveal a second independent conflict without losing
+            # every edit in the first minimal failing set.
+            rejected_groups = (max(failing, key=lambda group: group[0]),)
+            failing_indexes = {index for group in rejected_groups for index in group}
+            for index in failing_indexes:
+                effective[index] = KEEP
+                rejected_reasons[index] = str(exc)
+            remaining_groups = tuple(
+                group for group in remaining_groups
+                if group not in rejected_groups
+            )
+
+    rejected = tuple(
+        GECRejectedPrediction(
+            token_index=index,
+            source_token=tokens[index],
+            predicted_label=predicted_labels[index],
+            effective_label=KEEP,
+            reason=rejected_reasons[index],
+        )
+        for index in sorted(rejected_reasons)
+    )
+    return tuple(effective), output, rejected
+
+
 class GECService:
     """Load the selected checkpoint once and run its exact label decoder."""
 
@@ -583,13 +799,22 @@ class GECService:
         output_sentences = list(sentence_texts)
         labels: list[str] = []
         changes: list[GECChange] = []
+        rejected_predictions: list[GECRejectedPrediction] = []
         for (sentence_index, tokens), prediction in zip(model_inputs, predictions):
             sentence = sentence_texts[sentence_index]
-            output_sentences[sentence_index] = apply_labels_to_text(sentence, prediction.labels)
-            labels.extend(prediction.labels)
+            effective_labels, corrected_sentence, local_rejections = _sanitize_predicted_labels(
+                sentence, prediction.labels
+            )
+            output_sentences[sentence_index] = corrected_sentence
+            label_offset = len(labels)
+            labels.extend(effective_labels)
+            rejected_predictions.extend(
+                replace(rejection, token_index=label_offset + rejection.token_index)
+                for rejection in local_rejections
+            )
             local_changes = _change_records(
                 sentence,
-                prediction.labels,
+                effective_labels,
                 prediction.detection_error_probabilities,
                 iteration=iteration,
             )
@@ -614,6 +839,7 @@ class GECService:
             labels=tuple(labels),
             changes=tuple(changes),
             model_invoked=True,
+            rejected_predictions=tuple(rejected_predictions),
         )
         return iteration_result, tuple(output_sentences)
 
@@ -647,6 +873,7 @@ class GECService:
         gaps = layout.gaps
         current = text
         passes: list[GECIteration] = []
+        rejected_predictions: list[dict[str, Any]] = []
         # Empty input has no inference stages. Once nonempty text is accepted,
         # every scheduled stage is recorded, including identity stages after a deletion.
         if not text:
@@ -668,7 +895,21 @@ class GECService:
             )
             passes.append(result)
             current = result.output_text
+            rejected_predictions.extend(
+                {
+                    "iteration": iteration,
+                    "token_index": rejection.token_index,
+                    "source_token": rejection.source_token,
+                    "predicted_label": rejection.predicted_label,
+                    "effective_label": rejection.effective_label,
+                    "reason": rejection.reason,
+                }
+                for rejection in result.rejected_predictions
+            )
 
+        result_metadata = dict(self.metadata)
+        if rejected_predictions:
+            result_metadata["rejected_predictions"] = rejected_predictions
         return GECResult(
             original_text=text,
             corrected_text=current,
@@ -676,7 +917,7 @@ class GECService:
             iteration_outputs=tuple(result.output_text for result in passes),
             passes=tuple(passes),
             changes=tuple(change for result in passes for change in result.changes),
-            metadata=dict(self.metadata),
+            metadata=result_metadata,
         )
 
     def check(self, text: str) -> list[GrammarCorrectionItem]:
