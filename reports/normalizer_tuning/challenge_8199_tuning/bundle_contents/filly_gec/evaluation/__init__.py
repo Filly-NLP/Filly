@@ -1,0 +1,1 @@
+"""Minimal canonical scorer package."""
