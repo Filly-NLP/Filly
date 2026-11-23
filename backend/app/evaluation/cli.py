@@ -317,6 +317,7 @@ def _evaluate(args: argparse.Namespace) -> int:
         normalizer_service = get_normalizer(
             rules_path=settings.NORMALIZER_RULES_PATH,
             vocabulary_path=settings.NORMALIZER_VOCAB_PATH,
+            minimum_token_length_for_dld2=settings.NORMALIZER_MINIMUM_TOKEN_LENGTH_FOR_DLD2,
         )
 
     def gec(text: str) -> str:

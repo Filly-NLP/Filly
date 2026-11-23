@@ -39,6 +39,11 @@ class Settings(BaseSettings):
         default=BASE_DIR / "artifacts" / "normalizer" / "vocabulary.txt",
         validation_alias="NORMALIZER_VOCAB_PATH",
     )
+    NORMALIZER_MINIMUM_TOKEN_LENGTH_FOR_DLD2: int | None = Field(
+        default=None,
+        ge=2,
+        validation_alias="NORMALIZER_MINIMUM_TOKEN_LENGTH_FOR_DLD2",
+    )
     GECTOR_MODEL_PATH: Path = Field(
         default=BASE_DIR.parent / "best.pt",
         validation_alias="GECTOR_MODEL_PATH",

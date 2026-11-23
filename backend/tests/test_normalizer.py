@@ -161,6 +161,38 @@ def test_maximum_edit_distance_gates_only_candidates_over_the_limit():
         FilipinoNormalizer(max_edit_distance=-1)
 
 
+def test_optional_minimum_length_for_distance_two_preserves_legacy_and_gates_short_text():
+    legacy = FilipinoNormalizer()
+    conservative = FilipinoNormalizer(minimum_token_length_for_dld2=4)
+
+    assert legacy.normalize_word("ntn") == "ta"
+    assert conservative.normalize_word("ntn") == "ntn"
+    assert conservative.normalize_word("tlga") == "talaga"
+    assert conservative.normalize_word("kc") == "ka"
+    assert legacy.normalize_word("ntn") == "ta"
+
+    normalized, changes = conservative.normalize_text("ntn, tlga; kc! naol")
+    assert normalized == "ntn, talaga; ka! sana all"
+    assert [(change.word, change.suggestion) for change in changes] == [
+        ("tlga", "talaga"),
+        ("kc", "ka"),
+        ("naol", "sana all"),
+    ]
+
+
+def test_minimum_length_for_distance_two_is_validated_and_cached(monkeypatch):
+    for invalid in (0, 1, True, 4.0):
+        with pytest.raises(ValueError, match="minimum_token_length_for_dld2"):
+            FilipinoNormalizer(minimum_token_length_for_dld2=invalid)
+
+    monkeypatch.setattr(normalizer_service, "_normalizer", None)
+    configured = normalizer_service.get_normalizer(minimum_token_length_for_dld2=4)
+    assert configured.minimum_token_length_for_dld2 == 4
+    assert normalizer_service.get_normalizer(minimum_token_length_for_dld2=4) is configured
+    with pytest.raises(RuntimeError, match="different resource paths"):
+        normalizer_service.get_normalizer(minimum_token_length_for_dld2=5)
+
+
 def test_sentence_edits_preserve_punctuation_case_and_original_offsets():
     normalizer = FilipinoNormalizer()
 

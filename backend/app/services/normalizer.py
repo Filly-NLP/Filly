@@ -126,13 +126,20 @@ class FilipinoNormalizer:
         metadata_path: Path | str | None = None,
         curated_mappings_path: Path | str | None = None,
         max_edit_distance: int | None = 2,
+        minimum_token_length_for_dld2: int | None = None,
         use_curated_mappings: bool = True,
     ):
         if max_edit_distance is not None and max_edit_distance < 0:
             raise ValueError("max_edit_distance must be non-negative or None")
+        if minimum_token_length_for_dld2 is not None and (
+            type(minimum_token_length_for_dld2) is not int
+            or minimum_token_length_for_dld2 < 2
+        ):
+            raise ValueError("minimum_token_length_for_dld2 must be at least 2 or None")
         if type(use_curated_mappings) is not bool:
             raise ValueError("use_curated_mappings must be a bool")
         self.max_edit_distance = max_edit_distance
+        self.minimum_token_length_for_dld2 = minimum_token_length_for_dld2
         self.use_curated_mappings = use_curated_mappings
         rules_path, vocabulary_path, metadata_path, curated_mappings_path = _resolve_artifact_paths(
             artifact_dir,
@@ -291,6 +298,12 @@ class FilipinoNormalizer:
             self.max_edit_distance is not None and distance > self.max_edit_distance
         ):
             return word, None
+        if (
+            self.minimum_token_length_for_dld2 is not None
+            and len(lowered) < self.minimum_token_length_for_dld2
+            and distance > 1
+        ):
+            return word, None
         return best.strip(), distance
 
     def _normalize_lowercase(self, word: str) -> tuple[str, Optional[int]]:
@@ -438,6 +451,7 @@ def get_normalizer(
     curated_mappings_path: Path | str | None = None,
     artifact_dir: Path | str = _ARTIFACT_DIR,
     max_edit_distance: int | None = 2,
+    minimum_token_length_for_dld2: int | None = None,
 ) -> FilipinoNormalizer:
     global _normalizer
     requested_paths = _resolve_artifact_paths(
@@ -447,7 +461,11 @@ def get_normalizer(
         metadata_path,
         curated_mappings_path,
     )
-    requested_signature = (*requested_paths, max_edit_distance)
+    requested_signature = (
+        *requested_paths,
+        max_edit_distance,
+        minimum_token_length_for_dld2,
+    )
     if _normalizer is None:
         _normalizer = FilipinoNormalizer(
             artifact_dir,
@@ -456,6 +474,7 @@ def get_normalizer(
             metadata_path=metadata_path,
             curated_mappings_path=curated_mappings_path,
             max_edit_distance=max_edit_distance,
+            minimum_token_length_for_dld2=minimum_token_length_for_dld2,
         )
         logger.info(
             "Filipino normalizer initialized with %d automatic rules, %d curated rules, and %d vocabulary entries",
@@ -467,7 +486,12 @@ def get_normalizer(
         any(value is not None for value in (rules_path, vocabulary_path, metadata_path, curated_mappings_path))
         or Path(artifact_dir).resolve() != _ARTIFACT_DIR.resolve()
         or max_edit_distance != 2
+        or minimum_token_length_for_dld2 is not None
     ):
-        if requested_signature != (*_normalizer._resource_signature, _normalizer.max_edit_distance):
-            raise RuntimeError("Normalizer is already loaded with different resource paths")
+        if requested_signature != (
+            *_normalizer._resource_signature,
+            _normalizer.max_edit_distance,
+            _normalizer.minimum_token_length_for_dld2,
+        ):
+            raise RuntimeError("Normalizer is already loaded with different resource paths or configuration")
     return _normalizer

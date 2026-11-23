@@ -49,6 +49,7 @@ async def lifespan(app: FastAPI):
     normalizer = get_normalizer(
         rules_path=settings.NORMALIZER_RULES_PATH,
         vocabulary_path=settings.NORMALIZER_VOCAB_PATH,
+        minimum_token_length_for_dld2=settings.NORMALIZER_MINIMUM_TOKEN_LENGTH_FOR_DLD2,
     )
     requested_device = None if settings.DEVICE.lower() == "auto" else settings.DEVICE.lower()
     gec_service = get_gec_service(device=requested_device)
