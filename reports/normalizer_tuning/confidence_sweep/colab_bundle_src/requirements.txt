@@ -1,0 +1,5 @@
+# Keep Colab's preinstalled CUDA-enabled PyTorch. This pins the inference runtime.
+transformers==5.22.1
+huggingface_hub==1.31.0
+pyarrow==26.0.1
+numpy==2.2.6

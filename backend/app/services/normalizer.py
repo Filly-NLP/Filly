@@ -16,7 +16,7 @@ import re
 import unicodedata
 from functools import lru_cache
 from pathlib import Path
-from typing import Optional
+from typing import Callable, Optional
 
 from app.schemas.schemas import NormalizationItem
 
@@ -128,6 +128,8 @@ class FilipinoNormalizer:
         max_edit_distance: int | None = 2,
         minimum_token_length_for_dld2: int | None = None,
         use_curated_mappings: bool = True,
+        confidence_min_dld_margin: int | None = None,
+        diagnostic_callback: Callable[[dict[str, object]], None] | None = None,
     ):
         if max_edit_distance is not None and max_edit_distance < 0:
             raise ValueError("max_edit_distance must be non-negative or None")
@@ -136,10 +138,18 @@ class FilipinoNormalizer:
             or minimum_token_length_for_dld2 < 2
         ):
             raise ValueError("minimum_token_length_for_dld2 must be at least 2 or None")
+        if confidence_min_dld_margin is not None and (
+            type(confidence_min_dld_margin) is not int or confidence_min_dld_margin < 0
+        ):
+            raise ValueError("confidence_min_dld_margin must be a non-negative integer or None")
+        if diagnostic_callback is not None and not callable(diagnostic_callback):
+            raise ValueError("diagnostic_callback must be callable or None")
         if type(use_curated_mappings) is not bool:
             raise ValueError("use_curated_mappings must be a bool")
         self.max_edit_distance = max_edit_distance
         self.minimum_token_length_for_dld2 = minimum_token_length_for_dld2
+        self.confidence_min_dld_margin = confidence_min_dld_margin
+        self.diagnostic_callback = diagnostic_callback
         self.use_curated_mappings = use_curated_mappings
         rules_path, vocabulary_path, metadata_path, curated_mappings_path = _resolve_artifact_paths(
             artifact_dir,
@@ -263,9 +273,60 @@ class FilipinoNormalizer:
 
         return dict(generate(word))
 
+    def _emit_automatic_diagnostic(
+        self,
+        word: str,
+        *,
+        candidates: list[dict[str, object]] | None = None,
+        reason: str,
+        best_candidate: str | None = None,
+        best_dld: int | None = None,
+        runner_up_candidate: str | None = None,
+        runner_up_dld: int | None = None,
+        eligible: bool = False,
+    ) -> None:
+        callback = self.diagnostic_callback
+        if callback is None:
+            return
+        margin = (
+            runner_up_dld - best_dld
+            if runner_up_dld is not None and best_dld is not None
+            else None
+        )
+        short_gate_permits = (
+            None
+            if best_dld is None
+            else len(word.lower()) >= 5 or best_dld <= 1
+        )
+        callback(
+            {
+                "original_token": word,
+                "token_length": len(word),
+                "candidate_count": len(candidates or []),
+                "ranked_candidates": candidates or [],
+                "best_candidate": best_candidate,
+                "best_dld": best_dld,
+                "runner_up_candidate": runner_up_candidate,
+                "runner_up_dld": runner_up_dld,
+                "dld_margin": margin,
+                "best_tied": margin == 0 if margin is not None else False,
+                "short_lt5_ed1_permits": short_gate_permits,
+                "eligible": eligible,
+                "action": "normalize" if eligible else "keep",
+                "decision_reason": reason,
+            }
+        )
+
     def _normalize_automatic(self, word: str) -> tuple[str, Optional[int]]:
         lowered = word.lower()
-        if len(lowered) < 2 or len(lowered) > 128 or lowered in self.vocabulary:
+        if len(lowered) < 2:
+            self._emit_automatic_diagnostic(word, reason="token_too_short")
+            return word, None
+        if len(lowered) > 128:
+            self._emit_automatic_diagnostic(word, reason="token_too_long")
+            return word, None
+        if lowered in self.vocabulary:
+            self._emit_automatic_diagnostic(word, reason="original_in_vocabulary")
             return word, None
 
         candidates = self._collect_candidates(
@@ -284,26 +345,112 @@ class FilipinoNormalizer:
             # The research implementation falls back to the entire vocabulary
             # here. For production text, that can rewrite unrelated unknowns;
             # an unsupported token therefore stays unchanged.
+            self._emit_automatic_diagnostic(word, reason="no_viable_candidates")
             return word, None
 
-        # ``min`` is stable, so tied distances keep candidate insertion order
-        # while each candidate's distance is computed only once.
-        best = matches[0]
-        distance = damerau_levenshtein_distance(lowered, best)
-        for candidate in matches[1:]:
-            candidate_distance = damerau_levenshtein_distance(lowered, candidate)
-            if candidate_distance < distance:
-                best, distance = candidate, candidate_distance
-        if best == lowered or (
+        ranked_candidates: list[dict[str, object]] | None = None
+        diagnostics_candidates: list[dict[str, object]] | None = None
+        runner_up: str | None = None
+        runner_up_distance: int | None = None
+        if self.confidence_min_dld_margin is None and self.diagnostic_callback is None:
+            # Preserve the original production path when the opt-in confidence
+            # feature and diagnostics are both disabled.
+            best = matches[0]
+            distance = damerau_levenshtein_distance(lowered, best)
+            for candidate in matches[1:]:
+                candidate_distance = damerau_levenshtein_distance(lowered, candidate)
+                if candidate_distance < distance:
+                    best, distance = candidate, candidate_distance
+        else:
+            # Keep the original insertion order as the deterministic
+            # tie-breaker. Rule weights are logged as pruning evidence only.
+            ranked_candidates = [
+                {
+                    "candidate": candidate,
+                    "dld": damerau_levenshtein_distance(lowered, candidate),
+                    "rule_weight": candidates[candidate],
+                    "_insertion_order": index,
+                }
+                for index, candidate in enumerate(matches)
+            ]
+            ranked_candidates.sort(key=lambda item: (item["dld"], item["_insertion_order"]))
+            best_record = ranked_candidates[0]
+            best = str(best_record["candidate"])
+            distance = int(best_record["dld"])
+            runner_up_record = ranked_candidates[1] if len(ranked_candidates) > 1 else None
+            runner_up = str(runner_up_record["candidate"]) if runner_up_record is not None else None
+            runner_up_distance = int(runner_up_record["dld"]) if runner_up_record is not None else None
+            if self.diagnostic_callback is not None:
+                diagnostics_candidates = [
+                    {key: value for key, value in item.items() if key != "_insertion_order"}
+                    | {"rank": rank}
+                    for rank, item in enumerate(ranked_candidates, start=1)
+                ]
+
+        if best == lowered:
+            self._emit_automatic_diagnostic(
+                word,
+                candidates=diagnostics_candidates,
+                reason="best_is_original",
+                best_candidate=best,
+                best_dld=distance,
+                runner_up_candidate=runner_up,
+                runner_up_dld=runner_up_distance,
+            )
+            return word, None
+        if (
             self.max_edit_distance is not None and distance > self.max_edit_distance
         ):
+            self._emit_automatic_diagnostic(
+                word,
+                candidates=diagnostics_candidates,
+                reason="max_edit_distance",
+                best_candidate=best,
+                best_dld=distance,
+                runner_up_candidate=runner_up,
+                runner_up_dld=runner_up_distance,
+            )
             return word, None
         if (
             self.minimum_token_length_for_dld2 is not None
             and len(lowered) < self.minimum_token_length_for_dld2
             and distance > 1
         ):
+            self._emit_automatic_diagnostic(
+                word,
+                candidates=diagnostics_candidates,
+                reason="short_lt5_ed1",
+                best_candidate=best,
+                best_dld=distance,
+                runner_up_candidate=runner_up,
+                runner_up_dld=runner_up_distance,
+            )
             return word, None
+        if (
+            self.confidence_min_dld_margin is not None
+            and runner_up_distance is not None
+            and runner_up_distance - distance < self.confidence_min_dld_margin
+        ):
+            self._emit_automatic_diagnostic(
+                word,
+                candidates=diagnostics_candidates,
+                reason="confidence_margin",
+                best_candidate=best,
+                best_dld=distance,
+                runner_up_candidate=runner_up,
+                runner_up_dld=runner_up_distance,
+            )
+            return word, None
+        self._emit_automatic_diagnostic(
+            word,
+            candidates=diagnostics_candidates,
+            reason="accepted",
+            best_candidate=best,
+            best_dld=distance,
+            runner_up_candidate=runner_up,
+            runner_up_dld=runner_up_distance,
+            eligible=True,
+        )
         return best.strip(), distance
 
     def _normalize_lowercase(self, word: str) -> tuple[str, Optional[int]]:
