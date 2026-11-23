@@ -261,10 +261,6 @@ def build(candidate_path: Path, candidate_manifest_path: Path, *, dry_run: bool 
         "normalizer_included": False,
         "test_v2_accessed": False,
     }
-    short_hash = candidate_digest[:12]
-    zip_path = HERE / f"filly_normalizer_confidence_sweep_8199_{short_hash}_bundle.zip"
-    notebook_path = HERE / f"FILLY_NORMALIZER_CONFIDENCE_SWEEP_8199_{short_hash}.ipynb"
-    build_manifest_path = HERE / f"bundle_build_manifest_{short_hash}.json"
     if dry_run:
         with tempfile.TemporaryDirectory(prefix="confidence_bundle_dryrun_", dir=HERE) as temporary:
             temp_root = Path(temporary)
@@ -306,35 +302,57 @@ def build(candidate_path: Path, candidate_manifest_path: Path, *, dry_run: bool 
             "candidate_full_regeneration_verified": manifest.get("candidate_full_regeneration_verified") is True,
             "test_v2_accessed": False,
         }
-    if zip_path.exists() or notebook_path.exists() or build_manifest_path.exists():
-        raise FileExistsError("refusing to overwrite an existing confidence bundle or companion notebook")
     with tempfile.TemporaryDirectory(prefix="confidence_bundle_", dir=HERE) as temporary:
-        stage = Path(temporary) / "stage"
+        temp_root = Path(temporary)
+        stage = temp_root / "stage"
         stage.mkdir()
         for name, path in mapping.items():
             target = stage / Path(*PurePosixPath(name).parts)
             target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(path, target)
         (stage / "bundle_file_manifest.json").write_bytes(stable_json(bundle_manifest))
-        bundle_sha = _write_deterministic_zip(zip_path, stage, bundle_manifest)
-    write_notebook(notebook_path, bundle_sha)
-    result = {
-        "status": "CONFIDENCE_SWEEP_COLAB_BUNDLE_FROZEN",
-        "bundle_zip": str(zip_path), "bundle_sha256": sha256(zip_path),
-        "companion_notebook": str(notebook_path), "companion_notebook_sha256": sha256(notebook_path),
-        "candidate_artifact_sha256": candidate_digest,
-        "candidate_rows": len(candidates), "candidate_count": len({row["candidate_name"] for row in candidates}),
-        "rows_per_candidate": 8199,
-        "historical_and_prior_cache_strings": len(cache),
-        "cache_ambiguous_strings_excluded": ambiguous,
-        "candidate_rows_reusable_before_stage3": len(reusable),
-        "candidate_rows_unresolved_before_stage3": len(candidates) - len(reusable),
-        "unique_unresolved_full_strings": len(unresolved_full_strings),
-        "expected_unique_unresolved_sentence_forms": len(projected_sentence_tokens),
-        "expected_stage3_forward_sentence_inputs": expected_forward_sentence_inputs,
-        "test_v2_accessed": False,
-    }
-    build_manifest_path.write_bytes(stable_json(result))
+        temp_zip = temp_root / "bundle.zip"
+        bundle_sha = _write_deterministic_zip(temp_zip, stage, bundle_manifest)
+        # The notebook pins the bundle's own SHA-256 and embeds the ZIP basename
+        # from that digest. Keep all published basenames consistent with it.
+        short_hash = bundle_sha[:12]
+        zip_path = HERE / f"filly_normalizer_confidence_sweep_8199_{short_hash}_bundle.zip"
+        notebook_path = HERE / f"FILLY_NORMALIZER_CONFIDENCE_SWEEP_8199_{short_hash}.ipynb"
+        build_manifest_path = HERE / f"bundle_build_manifest_{short_hash}.json"
+        destinations = (zip_path, notebook_path, build_manifest_path)
+        if any(path.exists() for path in destinations):
+            raise FileExistsError(
+                "refusing to overwrite an existing confidence bundle, companion notebook, or build manifest"
+            )
+
+        temp_notebook = temp_root / "companion.ipynb"
+        write_notebook(temp_notebook, bundle_sha)
+        if zip_path.name not in temp_notebook.read_text(encoding="utf-8"):
+            raise ValueError("companion notebook does not reference the bundle's SHA-prefixed basename")
+        result = {
+            "status": "CONFIDENCE_SWEEP_COLAB_BUNDLE_FROZEN",
+            "bundle_zip": str(zip_path), "bundle_sha256": bundle_sha,
+            "companion_notebook": str(notebook_path), "companion_notebook_sha256": sha256(temp_notebook),
+            "candidate_artifact_sha256": candidate_digest,
+            "candidate_rows": len(candidates), "candidate_count": len({row["candidate_name"] for row in candidates}),
+            "rows_per_candidate": 8199,
+            "historical_and_prior_cache_strings": len(cache),
+            "cache_ambiguous_strings_excluded": ambiguous,
+            "candidate_rows_reusable_before_stage3": len(reusable),
+            "candidate_rows_unresolved_before_stage3": len(candidates) - len(reusable),
+            "unique_unresolved_full_strings": len(unresolved_full_strings),
+            "expected_unique_unresolved_sentence_forms": len(projected_sentence_tokens),
+            "expected_stage3_forward_sentence_inputs": expected_forward_sentence_inputs,
+            "test_v2_accessed": False,
+        }
+        temp_build_manifest = temp_root / "build_manifest.json"
+        temp_build_manifest.write_bytes(stable_json(result))
+
+        # Exclusive creation prevents an accidental overwrite if another build
+        # publishes one of these hash-addressed outputs concurrently.
+        for source, destination in zip((temp_zip, temp_notebook, temp_build_manifest), destinations):
+            with source.open("rb") as input_file, destination.open("xb") as output_file:
+                shutil.copyfileobj(input_file, output_file)
     return result
 
 
