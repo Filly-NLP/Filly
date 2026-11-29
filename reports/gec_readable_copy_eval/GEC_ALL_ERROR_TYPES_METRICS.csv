@@ -1,0 +1,50 @@
+level,error_family,generation_tag,expected_gec_tag,historical_expected_N,N,exact_match_count,exact_match_rate,intended_correct_count,intended_correct_rate,changed_input_count,changed_input_rate,unchanged_count,unchanged_rate,wrong_correction_count,collateral_edit_count,collateral_edit_rate,pass_1_correct,final_pass_correct,multi_pass_degradation,edit_metric_evaluated_N,edit_metric_unavailable_N,edit_precision,edit_recall,edit_f0_5,notes,status
+tag,ng_nang,$REPLACE_nang,$REPLACE_nang,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,not evaluated,NOT_EVALUATED
+tag,ng_nang,$REPLACE_ng,$REPLACE_ng,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,not evaluated,NOT_EVALUATED
+tag,enclitic,$REPLACE_daw,$REPLACE_daw,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,not evaluated,NOT_EVALUATED
+tag,enclitic,$REPLACE_din,$REPLACE_din,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,not evaluated,NOT_EVALUATED
+tag,enclitic,$REPLACE_dito,$REPLACE_dito,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,not evaluated,NOT_EVALUATED
+tag,enclitic,$REPLACE_diyan,$REPLACE_diyan,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,not evaluated,NOT_EVALUATED
+tag,enclitic,$REPLACE_doon,$REPLACE_doon,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,not evaluated,NOT_EVALUATED
+tag,enclitic,$REPLACE_raw,$REPLACE_raw,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,not evaluated,NOT_EVALUATED
+tag,enclitic,$REPLACE_rin,$REPLACE_rin,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,not evaluated,NOT_EVALUATED
+tag,enclitic,$REPLACE_roon,$REPLACE_roon,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,not evaluated,NOT_EVALUATED
+tag,enclitic,$REPLACE_rito,$REPLACE_rito,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,not evaluated,NOT_EVALUATED
+tag,enclitic,$REPLACE_riyan,$REPLACE_riyan,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,not evaluated,NOT_EVALUATED
+tag,hyphen,$MERGE_HYPHEN,$MERGE_HYPHEN,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,not evaluated,NOT_EVALUATED
+tag,hyphen,$TRANSFORM_INSERT_HYPHEN,$TRANSFORM_INSERT_HYPHEN,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,not evaluated,NOT_EVALUATED
+tag,hyphen,$TRANSFORM_SPLIT_HYPHEN,$TRANSFORM_SPLIT_HYPHEN,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,not evaluated,NOT_EVALUATED
+tag,space,$MERGE_SPACE,$TRANSFORM_SPLIT_SPACE,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,not evaluated,NOT_EVALUATED
+tag,space,$TRANSFORM_SPLIT_SPACE,$MERGE_SPACE,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,not evaluated,NOT_EVALUATED
+tag,duplicate_word,$DELETE,$DELETE,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,not evaluated,NOT_EVALUATED
+tag,morphology,$TRANSFORM_VERB_BASE,$TRANSFORM_VERB_BASE,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,not evaluated,NOT_EVALUATED
+tag,morphology,$TRANSFORM_VERB_COMPACT,$TRANSFORM_VERB_COMPACT,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,not evaluated,NOT_EVALUATED
+tag,morphology,$TRANSFORM_VERB_COMPOBJ,$TRANSFORM_VERB_COMPOBJ,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,not evaluated,NOT_EVALUATED
+tag,morphology,$TRANSFORM_VERB_CONTACT,$TRANSFORM_VERB_CONTACT,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,not evaluated,NOT_EVALUATED
+tag,morphology,$TRANSFORM_VERB_CONTOBJ,$TRANSFORM_VERB_CONTOBJ,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,not evaluated,NOT_EVALUATED
+tag,morphology,$TRANSFORM_VERB_INCACT,$TRANSFORM_VERB_INCACT,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,not evaluated,NOT_EVALUATED
+tag,morphology,$TRANSFORM_VERB_INCOBJ,$TRANSFORM_VERB_INCOBJ,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,not evaluated,NOT_EVALUATED
+tag,morphology,$TRANSFORM_VERB_RECCOMP,$TRANSFORM_VERB_RECCOMP,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,not evaluated,NOT_EVALUATED
+tag,punctuation,$ADD_PUNC_EMARK,$ADD_PUNC_EMARK,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,not evaluated,NOT_EVALUATED
+tag,punctuation,$ADD_PUNC_PERIOD,$ADD_PUNC_PERIOD,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,not evaluated,NOT_EVALUATED
+tag,punctuation,$ADD_PUNC_QMARK,$ADD_PUNC_QMARK,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,not evaluated,NOT_EVALUATED
+tag,punctuation,$CHANGE_PUNC_EMARK,$CHANGE_PUNC_EMARK,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,not evaluated,NOT_EVALUATED
+tag,punctuation,$CHANGE_PUNC_PERIOD,$CHANGE_PUNC_PERIOD,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,not evaluated,NOT_EVALUATED
+tag,punctuation,$CHANGE_PUNC_QMARK,$CHANGE_PUNC_QMARK,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,not evaluated,NOT_EVALUATED
+tag,casing,$TRANSFORM_CASE_CAPITAL,$TRANSFORM_CASE_CAPITAL,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,not evaluated,NOT_EVALUATED
+tag,casing,$TRANSFORM_CASE_LOWER,$TRANSFORM_CASE_LOWER,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,not evaluated,NOT_EVALUATED
+tag,missing_word,$APPEND_t1,$APPEND_<target payload>,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,not evaluated,NOT_EVALUATED
+tag,pronoun,$REPLACE_nila,$REPLACE_nila,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,not evaluated,NOT_EVALUATED
+tag,pronoun,$REPLACE_niya,$REPLACE_niya,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,not evaluated,NOT_EVALUATED
+tag,pronoun,$REPLACE_sila,$REPLACE_sila,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,not evaluated,NOT_EVALUATED
+tag,pronoun,$REPLACE_siya,$REPLACE_siya,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,not evaluated,NOT_EVALUATED
+family,casing,,,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,family roll-up; tag-level rows are authoritative,NOT_EVALUATED
+family,duplicate_word,,,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,family roll-up; tag-level rows are authoritative,NOT_EVALUATED
+family,enclitic,,,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,family roll-up; tag-level rows are authoritative,NOT_EVALUATED
+family,hyphen,,,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,family roll-up; tag-level rows are authoritative,NOT_EVALUATED
+family,missing_word,,,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,family roll-up; tag-level rows are authoritative,NOT_EVALUATED
+family,morphology,,,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,family roll-up; tag-level rows are authoritative,NOT_EVALUATED
+family,ng_nang,,,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,family roll-up; tag-level rows are authoritative,NOT_EVALUATED
+family,pronoun,,,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,family roll-up; tag-level rows are authoritative,NOT_EVALUATED
+family,punctuation,,,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,family roll-up; tag-level rows are authoritative,NOT_EVALUATED
+family,space,,,,0,0,,0,,0,,0,,0,0,,0,0,0,0,0,,,,family roll-up; tag-level rows are authoritative,NOT_EVALUATED

@@ -1,0 +1,674 @@
+﻿[
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\app\\main.py",
+        "before":  "acaa11d78822c617af929ae84f5bd913bef0499d387cc67f3458e24ce988903a",
+        "after":  "acaa11d78822c617af929ae84f5bd913bef0499d387cc67f3458e24ce988903a",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\app\\__init__.py",
+        "before":  "4aef4b65ac2978725f40d2eea1deb16cee73bcce7ceb94e46602e9ebfdcbfaac",
+        "after":  "4aef4b65ac2978725f40d2eea1deb16cee73bcce7ceb94e46602e9ebfdcbfaac",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\app\\api\\endpoints.py",
+        "before":  "608ccdaf07a60d71383247eee3656d21c09a483ff057d41e9cf3db1e5b51ebf4",
+        "after":  "608ccdaf07a60d71383247eee3656d21c09a483ff057d41e9cf3db1e5b51ebf4",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\app\\api\\__init__.py",
+        "before":  "f856eb581296734fd6e8e5f33bcbbcf79de9afcf8bea35391a914e744916761e",
+        "after":  "f856eb581296734fd6e8e5f33bcbbcf79de9afcf8bea35391a914e744916761e",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\app\\core\\config.py",
+        "before":  "86e178a37ac7533bc0762e2b81d5fa1ed9405ea47900b324cc68d04807ff518c",
+        "after":  "86e178a37ac7533bc0762e2b81d5fa1ed9405ea47900b324cc68d04807ff518c",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\app\\core\\__init__.py",
+        "before":  "ae0fa282da6960a402036e3a3feeee481f8549a093ce0b90ab957dc93722ab76",
+        "after":  "ae0fa282da6960a402036e3a3feeee481f8549a093ce0b90ab957dc93722ab76",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\app\\database\\database.py",
+        "before":  "a908e3dddf5eb76d381bd2aa8425ed001e4490360fef3b2853a1c94b2b640f15",
+        "after":  "a908e3dddf5eb76d381bd2aa8425ed001e4490360fef3b2853a1c94b2b640f15",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\app\\database\\__init__.py",
+        "before":  "bc7e0074e27b5a1efa3a47dd5b22b52755b8e24c81e3d0d4c13ffb9ec572aaf3",
+        "after":  "bc7e0074e27b5a1efa3a47dd5b22b52755b8e24c81e3d0d4c13ffb9ec572aaf3",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\app\\models\\models.py",
+        "before":  "6ef4a3e978e12ea2dc93e442de000b4b98fdb7d297c349cfd70a93e8f9e3482d",
+        "after":  "6ef4a3e978e12ea2dc93e442de000b4b98fdb7d297c349cfd70a93e8f9e3482d",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\app\\models\\__init__.py",
+        "before":  "7049ae034accbcc6e842d2eea333f9960703c51eba3a38bbdabc33944b6bd2a8",
+        "after":  "7049ae034accbcc6e842d2eea333f9960703c51eba3a38bbdabc33944b6bd2a8",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\app\\schemas\\schemas.py",
+        "before":  "e2fd62e899ca593f5b7777898f5c5a9572822e38e39f7c54e5028e5fde2c5be8",
+        "after":  "e2fd62e899ca593f5b7777898f5c5a9572822e38e39f7c54e5028e5fde2c5be8",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\app\\services\\alignment.py",
+        "before":  "953628aa0317d4ccbd64171d236cb1724df1c487bea13e745060297e62535c74",
+        "after":  "953628aa0317d4ccbd64171d236cb1724df1c487bea13e745060297e62535c74",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\app\\services\\filly_pipeline.py",
+        "before":  "da70511190c9c6e15c9ae3ce55eb3d54f90792166091cf15d87bac566dcf1061",
+        "after":  "da70511190c9c6e15c9ae3ce55eb3d54f90792166091cf15d87bac566dcf1061",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\app\\services\\gec.py",
+        "before":  "4f0cdd322aef463d0c88ec3bebe2ed4959a1e2bb0cab8c0c74927f5dbe952357",
+        "after":  "4f0cdd322aef463d0c88ec3bebe2ed4959a1e2bb0cab8c0c74927f5dbe952357",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\app\\services\\normalizer.py",
+        "before":  "ab6621a1295800b166fedb84bb8c7f37402ac1ea718d8e50a57815912e0000a2",
+        "after":  "ab6621a1295800b166fedb84bb8c7f37402ac1ea718d8e50a57815912e0000a2",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\app\\services\\__init__.py",
+        "before":  "15dad1d8cf2ac9723d0f22ec589e51bb91fbac3961ae12a275dda52ed52bcfd0",
+        "after":  "15dad1d8cf2ac9723d0f22ec589e51bb91fbac3961ae12a275dda52ed52bcfd0",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\app\\services\\gector\\configuration.py",
+        "before":  "40e8c0bdd64d5a7db16167a5f9ac123cb1ace2f688e5a9f7d9ee0cf13b8a0692",
+        "after":  "40e8c0bdd64d5a7db16167a5f9ac123cb1ace2f688e5a9f7d9ee0cf13b8a0692",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\app\\services\\gector\\dataset.py",
+        "before":  "1895a879a2e66970f6222689fd229569702d81740a16be151fc41d35d275e92a",
+        "after":  "1895a879a2e66970f6222689fd229569702d81740a16be151fc41d35d275e92a",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\app\\services\\gector\\modeling.py",
+        "before":  "a69cc128199f6564950a1b7861ac72a26c5780d2f18e1139af5cb775c939d5cd",
+        "after":  "a69cc128199f6564950a1b7861ac72a26c5780d2f18e1139af5cb775c939d5cd",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\app\\services\\gector\\predict.py",
+        "before":  "af34be16bc9c1892d43e5f2e00e5770e5255979e910ee0fe9ef03dbdaf1dce4d",
+        "after":  "af34be16bc9c1892d43e5f2e00e5770e5255979e910ee0fe9ef03dbdaf1dce4d",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\app\\services\\gector\\predict_verbose.py",
+        "before":  "1dc9f2cf9c0afa62294f53156008f95e97b0422e1fbb4af97f7abc7effd88912",
+        "after":  "1dc9f2cf9c0afa62294f53156008f95e97b0422e1fbb4af97f7abc7effd88912",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\app\\services\\gector\\utils.py",
+        "before":  "a72dec950bf08a3ac0e95d610aa022bb0de11ed5cd324f0d8b73d6be30b18d26",
+        "after":  "a72dec950bf08a3ac0e95d610aa022bb0de11ed5cd324f0d8b73d6be30b18d26",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\app\\services\\gector\\vocab.py",
+        "before":  "f4ee559d12c12fe73851af7dd0db32d47e8adf375012525786f265ec7dc629e8",
+        "after":  "f4ee559d12c12fe73851af7dd0db32d47e8adf375012525786f265ec7dc629e8",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\app\\services\\gector\\__init__.py",
+        "before":  "c8b2450392acca7e54d3bb40b84ea0b53b993a82d787845ccbde47e48c73d6b1",
+        "after":  "c8b2450392acca7e54d3bb40b84ea0b53b993a82d787845ccbde47e48c73d6b1",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\app\\services\\gector\\cli\\predict.py",
+        "before":  "d47fe2a943b3c3d91aff6cff5d1c2d80ca85e00f1426476ccc3b5f27c0892e9d",
+        "after":  "d47fe2a943b3c3d91aff6cff5d1c2d80ca85e00f1426476ccc3b5f27c0892e9d",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\app\\services\\gector\\cli\\predict_tweak.py",
+        "before":  "8bbf4c27f3ad31a9e52378416b73cda1ac590b1938bcbc5336fc86dd55ad3b25",
+        "after":  "8bbf4c27f3ad31a9e52378416b73cda1ac590b1938bcbc5336fc86dd55ad3b25",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\app\\services\\gec_checkpoint\\balarila_registry.py",
+        "before":  "05d54c294376c278ec26aa036df0f2d4a6fad9f990d1ab4bf2bbd4bffb859590",
+        "after":  "05d54c294376c278ec26aa036df0f2d4a6fad9f990d1ab4bf2bbd4bffb859590",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\app\\services\\gec_checkpoint\\losses.py",
+        "before":  "416d7f6efb12b356585fd2b4e317f8bb89b0b0da70f2be6eadda4179c849951f",
+        "after":  "416d7f6efb12b356585fd2b4e317f8bb89b0b0da70f2be6eadda4179c849951f",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\app\\services\\gec_checkpoint\\model.py",
+        "before":  "d074fc4208142dc7aa1f4c7b7c198cc7c33d49c998b006a28f0ceae18eab0f42",
+        "after":  "d074fc4208142dc7aa1f4c7b7c198cc7c33d49c998b006a28f0ceae18eab0f42",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\app\\services\\gec_checkpoint\\predictor.py",
+        "before":  "c3872636118bd9444a062df0fe1e70cdeaef9a5435135719346f32578ad61cd3",
+        "after":  "c3872636118bd9444a062df0fe1e70cdeaef9a5435135719346f32578ad61cd3",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\app\\services\\gec_checkpoint\\segmentation.py",
+        "before":  "bfb2768b0cb139bdeafefa8a53950353303d563a405f452e5cbc9dff71d30011",
+        "after":  "bfb2768b0cb139bdeafefa8a53950353303d563a405f452e5cbc9dff71d30011",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\app\\services\\gec_checkpoint\\tokenizer.py",
+        "before":  "01d3acce69397dfe5753f9151631f73f1447caaf8a05d17ddfdc29bf6f6ec0c9",
+        "after":  "01d3acce69397dfe5753f9151631f73f1447caaf8a05d17ddfdc29bf6f6ec0c9",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\app\\services\\gec_checkpoint\\transforms.py",
+        "before":  "d016880ca5f179618cfb00277647537c8d7c35cae1f4d178f48d16d23dc76fcd",
+        "after":  "d016880ca5f179618cfb00277647537c8d7c35cae1f4d178f48d16d23dc76fcd",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\app\\services\\gec_checkpoint\\__init__.py",
+        "before":  "d47a920fc39d84bc9163c1c2e1630c00802955befd018c3d8148c0ea9bf4b5bc",
+        "after":  "d47a920fc39d84bc9163c1c2e1630c00802955befd018c3d8148c0ea9bf4b5bc",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\artifacts\\normalizer\\curated_mappings.json",
+        "before":  "e93b86277d628765b4a3afd55220cf9535bdbb5cca9a87b145b2593d54bd608f",
+        "after":  "e93b86277d628765b4a3afd55220cf9535bdbb5cca9a87b145b2593d54bd608f",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\artifacts\\normalizer\\metadata.json",
+        "before":  "b4deb23d50755ca5fd11bb9972414e4d9812b5ee36cff4a16668502c30aa4b71",
+        "after":  "b4deb23d50755ca5fd11bb9972414e4d9812b5ee36cff4a16668502c30aa4b71",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\artifacts\\normalizer\\rules.json",
+        "before":  "90a255b552f86a5a12d5f1651213d85e903573d3b32147a9a987adabd3f26138",
+        "after":  "90a255b552f86a5a12d5f1651213d85e903573d3b32147a9a987adabd3f26138",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\artifacts\\normalizer\\vocabulary.txt",
+        "before":  "31a2d2af1e0bff834778bffbdd297ad416ee6770056c1a992dc942b57f31b58c",
+        "after":  "31a2d2af1e0bff834778bffbdd297ad416ee6770056c1a992dc942b57f31b58c",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\cli.py",
+        "before":  "5a193da3e457f504c9a66d22ae61932186cf14e552cce3ea8fa6b885a83dbc1d",
+        "after":  "5a193da3e457f504c9a66d22ae61932186cf14e552cce3ea8fa6b885a83dbc1d",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\hf_tokenizer.py",
+        "before":  "4a007e6b060f5781f6756d82044493177d3e933993095552221bf37c546b1bae",
+        "after":  "4a007e6b060f5781f6756d82044493177d3e933993095552221bf37c546b1bae",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\model_integration.py",
+        "before":  "58e86f159b08941a7072160e63d923ea152826ce14e682177e3774e84e9bd226",
+        "after":  "58e86f159b08941a7072160e63d923ea152826ce14e682177e3774e84e9bd226",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\__init__.py",
+        "before":  "4eacd977e20638e19bcfcf6fcfcd60cdccad6e3804e5be0c3a2b3a569109cd47",
+        "after":  "4eacd977e20638e19bcfcf6fcfcd60cdccad6e3804e5be0c3a2b3a569109cd47",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\data\\contract.py",
+        "before":  "ab62973c42c1c28aae6f66f322261f40c168966026eab84c23b3ca3a1e392420",
+        "after":  "ab62973c42c1c28aae6f66f322261f40c168966026eab84c23b3ca3a1e392420",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\data\\manifests.py",
+        "before":  "7da807cbf6cbf614d75d443ca4cb8b4add12b8e855b47af3a23a689194258646",
+        "after":  "7da807cbf6cbf614d75d443ca4cb8b4add12b8e855b47af3a23a689194258646",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\data\\__init__.py",
+        "before":  "d9ccd80bff7cb3c361b47d9053b07ed411f396f6d0cc97bf26d20d22ec806bfe",
+        "after":  "d9ccd80bff7cb3c361b47d9053b07ed411f396f6d0cc97bf26d20d22ec806bfe",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\evaluation\\calibration.py",
+        "before":  "b505966215a5c35bfe25fe3d0e5971547676c40bee5e1649f745884c25ff2427",
+        "after":  "b505966215a5c35bfe25fe3d0e5971547676c40bee5e1649f745884c25ff2427",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\evaluation\\calibration_producer.py",
+        "before":  "422d66e6fc2d674a89b7f36695d7356f79f3f1d5a01a5235f00db8c82f58057e",
+        "after":  "422d66e6fc2d674a89b7f36695d7356f79f3f1d5a01a5235f00db8c82f58057e",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\evaluation\\edit_metrics.py",
+        "before":  "0359adb921904a355795702d9a2c74d8d7a1ca00582e644cd3bdb3982e46e8e4",
+        "after":  "0359adb921904a355795702d9a2c74d8d7a1ca00582e644cd3bdb3982e46e8e4",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\evaluation\\lock.py",
+        "before":  "b4d18f1880ebff0d677c889fff1b004d4d5164bce328e3a935fd578ea7f99d03",
+        "after":  "b4d18f1880ebff0d677c889fff1b004d4d5164bce328e3a935fd578ea7f99d03",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\evaluation\\lock_contract.json",
+        "before":  "8d58b5859a18a8621a43f0389f3b690bf84a985384e531b21819d43b6eeb7bb2",
+        "after":  "8d58b5859a18a8621a43f0389f3b690bf84a985384e531b21819d43b6eeb7bb2",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\evaluation\\reports.py",
+        "before":  "d2325a3f77badf105e74bcf474df81f80369e8a1df2c899c4103459bdb781a94",
+        "after":  "d2325a3f77badf105e74bcf474df81f80369e8a1df2c899c4103459bdb781a94",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\evaluation\\runner.py",
+        "before":  "e86bb47393bebca6aec0308f23769fb22660effc18aecc4ab94886e389a5068f",
+        "after":  "e86bb47393bebca6aec0308f23769fb22660effc18aecc4ab94886e389a5068f",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\evaluation\\streaming.py",
+        "before":  "a065760a01b8a96702b735e6dad8c417d6c9366c507e1e9f17c7d8df15129920",
+        "after":  "a065760a01b8a96702b735e6dad8c417d6c9366c507e1e9f17c7d8df15129920",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\evaluation\\tag_metrics.py",
+        "before":  "9c6d263b1233b739e69f1df8fd2f437259a04ab3515d5b6c3b98f003873e196b",
+        "after":  "9c6d263b1233b739e69f1df8fd2f437259a04ab3515d5b6c3b98f003873e196b",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\evaluation\\__init__.py",
+        "before":  "3c92491903b92a831c4458fa00cdbb08780679c2455c22b54c6e1b0870c2b844",
+        "after":  "3c92491903b92a831c4458fa00cdbb08780679c2455c22b54c6e1b0870c2b844",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\inference\\iterative.py",
+        "before":  "44e6b495af16180b80640d2379a5adf42a819a2eba6f03b4ac5ab9c8f3aeab92",
+        "after":  "44e6b495af16180b80640d2379a5adf42a819a2eba6f03b4ac5ab9c8f3aeab92",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\inference\\predictor.py",
+        "before":  "861ad7bcf9edf6954aab905d0f316b97f8fe39f995280cfeafe2973b6e39a24d",
+        "after":  "861ad7bcf9edf6954aab905d0f316b97f8fe39f995280cfeafe2973b6e39a24d",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\inference\\__init__.py",
+        "before":  "0b8f9c5893a0f95af2712950e6e7756162f0e74ce174d8a6ff5a48efd5a0e1d5",
+        "after":  "0b8f9c5893a0f95af2712950e6e7756162f0e74ce174d8a6ff5a48efd5a0e1d5",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\model\\gector_roberta.py",
+        "before":  "2ffde673c179bd1fb184e83bcc015bd0fb760563e58e1735fd5c2bfbf3aeb6ec",
+        "after":  "2ffde673c179bd1fb184e83bcc015bd0fb760563e58e1735fd5c2bfbf3aeb6ec",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\model\\losses.py",
+        "before":  "f1e7684bb63c753f93874d1b3faa07efda9a4c6117f3a65180e5ecb158bf2467",
+        "after":  "f1e7684bb63c753f93874d1b3faa07efda9a4c6117f3a65180e5ecb158bf2467",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\model\\__init__.py",
+        "before":  "7995b838f04cbf12ece183a46fc881025da1925ab55bc15750b6adfe1564b6e7",
+        "after":  "7995b838f04cbf12ece183a46fc881025da1925ab55bc15750b6adfe1564b6e7",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\tagging\\align.py",
+        "before":  "0bd614080da23efe961d00f3a7be71b7ecfce624f6b07830bcd1520df1f01002",
+        "after":  "0bd614080da23efe961d00f3a7be71b7ecfce624f6b07830bcd1520df1f01002",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\tagging\\balarila_registry.py",
+        "before":  "ed74685cfaa1f9dc52a111ca125e547c37edbb164c9812034138a80d1c414bcf",
+        "after":  "ed74685cfaa1f9dc52a111ca125e547c37edbb164c9812034138a80d1c414bcf",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\tagging\\cache.py",
+        "before":  "f86496322374beb0c8a6aa4fcf6666671816046d3dc71b731d9bfc24f43972fd",
+        "after":  "f86496322374beb0c8a6aa4fcf6666671816046d3dc71b731d9bfc24f43972fd",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\tagging\\dataset.py",
+        "before":  "f0221cd7a92706fad091ae670fc977c1b4919bd9a7ee5b1128902e53bb0e4f23",
+        "after":  "f0221cd7a92706fad091ae670fc977c1b4919bd9a7ee5b1128902e53bb0e4f23",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\tagging\\edits.py",
+        "before":  "62738404557df140527c5476132a850bbd604f5e500424407c98fbb44d61d552",
+        "after":  "62738404557df140527c5476132a850bbd604f5e500424407c98fbb44d61d552",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\tagging\\metadata_compatibility.py",
+        "before":  "febf612efbf83c27775801cbb1e37e444cea27ae6c309f149aeeb2d8937bb781",
+        "after":  "febf612efbf83c27775801cbb1e37e444cea27ae6c309f149aeeb2d8937bb781",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\tagging\\pipeline.py",
+        "before":  "f7eb83dc02ff15cd858872f69a9b1bc2ea0f12aae730f1e532ccfdac2f6c07cd",
+        "after":  "f7eb83dc02ff15cd858872f69a9b1bc2ea0f12aae730f1e532ccfdac2f6c07cd",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\tagging\\roundtrip.py",
+        "before":  "8841de8d10fba3db74ddf91f3c1af749ee5b204e1b67358346e531f793122621",
+        "after":  "8841de8d10fba3db74ddf91f3c1af749ee5b204e1b67358346e531f793122621",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\tagging\\tokenizer.py",
+        "before":  "97780941048728aa165a0b2f28f6bb50405000503238ff044d6ff170f88e146e",
+        "after":  "97780941048728aa165a0b2f28f6bb50405000503238ff044d6ff170f88e146e",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\tagging\\transforms.py",
+        "before":  "36e7ff19c844a997b2ddecfbb3aa14917f737c55b7286ffabf3fb6373150c04d",
+        "after":  "36e7ff19c844a997b2ddecfbb3aa14917f737c55b7286ffabf3fb6373150c04d",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\tagging\\vocab.py",
+        "before":  "daf256ad4eaeaa84cb284a8baf056f59852f3a7198587bf2b81954af5a3a6486",
+        "after":  "daf256ad4eaeaa84cb284a8baf056f59852f3a7198587bf2b81954af5a3a6486",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\tagging\\__init__.py",
+        "before":  "16d576af97ff734d8375845e7b78e2db35a927f043544e6664fba052e53f2f0b",
+        "after":  "16d576af97ff734d8375845e7b78e2db35a927f043544e6664fba052e53f2f0b",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\training\\checkpoint.py",
+        "before":  "87626d75ec0beab6f508b7b7e80ab8e7b58f5e1c0668ce90e81f27ed748b32e6",
+        "after":  "87626d75ec0beab6f508b7b7e80ab8e7b58f5e1c0668ce90e81f27ed748b32e6",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\training\\config.py",
+        "before":  "f4b6efb57c4914b662d708f96854f4a9948a4eff9ffecaf087c3b889de49f205",
+        "after":  "f4b6efb57c4914b662d708f96854f4a9948a4eff9ffecaf087c3b889de49f205",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\training\\gate4_runner.py",
+        "before":  "d715bf8e98cc7d87ae4907e62b10455e1bd73be67d06c9c249ad68ab9ec25c8e",
+        "after":  "d715bf8e98cc7d87ae4907e62b10455e1bd73be67d06c9c249ad68ab9ec25c8e",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\training\\hpo.py",
+        "before":  "9fea5e4bebc0e856dc7d2780e3a5afda238dc7ad2e228285628ad26b5f92f440",
+        "after":  "9fea5e4bebc0e856dc7d2780e3a5afda238dc7ad2e228285628ad26b5f92f440",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\training\\loaders.py",
+        "before":  "269e1d6901d6bf438dd138ead2493d428b2450818a5aa5ee0e883775b5076771",
+        "after":  "269e1d6901d6bf438dd138ead2493d428b2450818a5aa5ee0e883775b5076771",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\training\\persistence.py",
+        "before":  "5d5c136affd57ae4b009f1ed809b9b8b75f5147330a781baffd43ee5db05b164",
+        "after":  "5d5c136affd57ae4b009f1ed809b9b8b75f5147330a781baffd43ee5db05b164",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\training\\pilot_report.py",
+        "before":  "e3a3d6ad7ced73c816389358c8bf06b28444c2e2a38fd8123f914abfc809f13e",
+        "after":  "e3a3d6ad7ced73c816389358c8bf06b28444c2e2a38fd8123f914abfc809f13e",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\training\\runtime.py",
+        "before":  "5732019dc30e7b95432282385ec92363acdc0d852eeb09a96c2dc8b6b6fe90a4",
+        "after":  "5732019dc30e7b95432282385ec92363acdc0d852eeb09a96c2dc8b6b6fe90a4",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\training\\runtime_benchmark.py",
+        "before":  "7fd7dbceb92b69115ae58d35007ee55389fe4a85979b50522a3167c271a22227",
+        "after":  "7fd7dbceb92b69115ae58d35007ee55389fe4a85979b50522a3167c271a22227",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\training\\sampling.py",
+        "before":  "221fa2f72baa6f3a1793bf9342cb7ddbd5e396bcee44ddbd2532055468f6bf45",
+        "after":  "221fa2f72baa6f3a1793bf9342cb7ddbd5e396bcee44ddbd2532055468f6bf45",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\training\\stage2_confirmation.py",
+        "before":  "127302a651a721b6e220dc733da808742b81067a94ef6d48ccfd18baae94de09",
+        "after":  "127302a651a721b6e220dc733da808742b81067a94ef6d48ccfd18baae94de09",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\training\\sweep.py",
+        "before":  "6502598f72917682eb9fccd7209e64be257ca216d1ae1e75754a114b6589d49b",
+        "after":  "6502598f72917682eb9fccd7209e64be257ca216d1ae1e75754a114b6589d49b",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\training\\sweep_artifacts.py",
+        "before":  "f39c043945a4c6978af38d6c2cc879bd3073ba50c4ecd23c12ba7cf638bbc46a",
+        "after":  "f39c043945a4c6978af38d6c2cc879bd3073ba50c4ecd23c12ba7cf638bbc46a",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\training\\telemetry.py",
+        "before":  "34787ad840bfae4d5c60c0905dc029fac4ee450d71b194180152f98dfdd22234",
+        "after":  "34787ad840bfae4d5c60c0905dc029fac4ee450d71b194180152f98dfdd22234",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\training\\trainer.py",
+        "before":  "2f1c2e01f0ce8f9cefb8bbd3b884ecdf35f7fe7018ffb91c9bd2e096bb258adb",
+        "after":  "2f1c2e01f0ce8f9cefb8bbd3b884ecdf35f7fe7018ffb91c9bd2e096bb258adb",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\src\\filly_gec\\training\\__init__.py",
+        "before":  "ddf4a118186d20345dcb5f8a358f0183328618a59b49edfee018f78b23e00bff",
+        "after":  "ddf4a118186d20345dcb5f8a358f0183328618a59b49edfee018f78b23e00bff",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Generator\\resources\\balarila_tags.yaml",
+        "before":  "bdd62bd2bf71d781da50c5b4d500a05315823e9ee9c8a68196fa285259328cca",
+        "after":  "bdd62bd2bf71d781da50c5b4d500a05315823e9ee9c8a68196fa285259328cca",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Generator\\resources\\evaluation_item.schema.json",
+        "before":  "4b6e3dbfa18c60427a2c60fc83dfbac9b5b65b963a4b04ea897576a711f424fa",
+        "after":  "4b6e3dbfa18c60427a2c60fc83dfbac9b5b65b963a4b04ea897576a711f424fa",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Generator\\resources\\normalizer_rule_inventory.schema.json",
+        "before":  "ace59b8a9fe687f6245da8ea185657c53d32c2c4aba188e5f34f19f82c08b1be",
+        "after":  "ace59b8a9fe687f6245da8ea185657c53d32c2c4aba188e5f34f19f82c08b1be",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Generator\\resources\\pilot_review_manifest.schema.json",
+        "before":  "c9bab28b3eab4f203777ea990dadbeafabf08e01276a24cb1ddd71b0bfdbea5d",
+        "after":  "c9bab28b3eab4f203777ea990dadbeafabf08e01276a24cb1ddd71b0bfdbea5d",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Generator\\resources\\prediction_artifact.schema.json",
+        "before":  "40bfe3852e3c7e9ecb0e2cd994018fa58f3fc0f83034b3825056001db8d5b3aa",
+        "after":  "40bfe3852e3c7e9ecb0e2cd994018fa58f3fc0f83034b3825056001db8d5b3aa",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Generator\\resources\\sme_validation_manifest.schema.json",
+        "before":  "667eb756e14472ff723a258cdd83201d4de58cff300beeb7e309fe978e05fc33",
+        "after":  "667eb756e14472ff723a258cdd83201d4de58cff300beeb7e309fe978e05fc33",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Generator\\resources\\table3_states.yaml",
+        "before":  "581cf03a3d1b99ff36a0351eb627132aface5628b7ee0b8f225571ca6808a98e",
+        "after":  "581cf03a3d1b99ff36a0351eb627132aface5628b7ee0b8f225571ca6808a98e",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Generator\\resources\\constructions\\construction_manifest_v1.json",
+        "before":  "8f87125d5b21fe105973bbf4903ab32b0b8927da7c9d95584dfa601aca059f9c",
+        "after":  "8f87125d5b21fe105973bbf4903ab32b0b8927da7c9d95584dfa601aca059f9c",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Generator\\resources\\constructions\\filipino_constructions_v1.parquet",
+        "before":  "8a3f05d7a180e3862da194d6c7613c0f4f098b1d1297f8f51e6067fc4f387967",
+        "after":  "8a3f05d7a180e3862da194d6c7613c0f4f098b1d1297f8f51e6067fc4f387967",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Generator\\resources\\morphology\\morphology_manifest_v1.json",
+        "before":  "bc1b078dcd4955984c0c36b1ee023133e2d97c7962583b831588d3bde6390e0e",
+        "after":  "bc1b078dcd4955984c0c36b1ee023133e2d97c7962583b831588d3bde6390e0e",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Generator\\resources\\morphology\\morphology_mapping_rules_v1.json",
+        "before":  "ae226160566d0124c65bc640ee1d80611607c16045fe77447fd82b98711f7b2e",
+        "after":  "ae226160566d0124c65bc640ee1d80611607c16045fe77447fd82b98711f7b2e",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Generator\\resources\\morphology\\recccomp_rule_evidence.json",
+        "before":  "db8c5e043c9832b683c354bb399744b3ae66ff93dfd5fccd6a81f7d16e465d27",
+        "after":  "db8c5e043c9832b683c354bb399744b3ae66ff93dfd5fccd6a81f7d16e465d27",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Generator\\resources\\morphology\\recccomp_supplement.jsonl",
+        "before":  "e35d09b8329ce1fbfe1a059d2b0b00ac33fb227d9fa9bce3cc94e9ae30f20805",
+        "after":  "e35d09b8329ce1fbfe1a059d2b0b00ac33fb227d9fa9bce3cc94e9ae30f20805",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Generator\\resources\\morphology\\recccomp_supplement.schema.json",
+        "before":  "bb418b23c1d675a0e6e3e6d7c388b4304f626f7db25f4c01a0f7f8deed2b816c",
+        "after":  "bb418b23c1d675a0e6e3e6d7c388b4304f626f7db25f4c01a0f7f8deed2b816c",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Generator\\resources\\morphology\\tagalog_verb_paradigms_v1.parquet",
+        "before":  "77845d0c8b98e2e744ee9a7b733af9a07b1d743bdb01012f033d556bbd4d6ee1",
+        "after":  "77845d0c8b98e2e744ee9a7b733af9a07b1d743bdb01012f033d556bbd4d6ee1",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Generator\\resources\\punctuation\\punctuation_context_v1.parquet",
+        "before":  "90d4596dcdd3c0606de3012ed76f2f4af7cf96e82b7c1132375079c5d8f74757",
+        "after":  "90d4596dcdd3c0606de3012ed76f2f4af7cf96e82b7c1132375079c5d8f74757",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Generator\\resources\\punctuation\\punctuation_manifest_v1.json",
+        "before":  "d876fe3d8af0e8bcca354a84ae4ad0be8237a6dc9d7fb42ab8832df620140faf",
+        "after":  "d876fe3d8af0e8bcca354a84ae4ad0be8237a6dc9d7fb42ab8832df620140faf",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Generator\\resources\\source\\construction_rules_v1.contract.json",
+        "before":  "ed54080b5c791b33803c220f04d80a89b36918854c1274c210539c180bbd0277",
+        "after":  "ed54080b5c791b33803c220f04d80a89b36918854c1274c210539c180bbd0277",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Generator\\resources\\source\\construction_rules_v1.json",
+        "before":  "294cddbe0e0d475eda60ff54b02cff3ef4959254672407b48f2ee0445a1d532d",
+        "after":  "294cddbe0e0d475eda60ff54b02cff3ef4959254672407b48f2ee0445a1d532d",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Generator\\resources\\source\\punctuation_context_v1.contract.json",
+        "before":  "4ca541dcc8b03726ed0cc175e23aa07505e1f25c88ed73ccd91914fe70aab2d3",
+        "after":  "4ca541dcc8b03726ed0cc175e23aa07505e1f25c88ed73ccd91914fe70aab2d3",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Generator\\resources\\source\\punctuation_context_v1.json",
+        "before":  "4f7f3029e63e080aa9d46a6c46f511cf493df5669e62b57ec2b7bacbb9fa7597",
+        "after":  "4f7f3029e63e080aa9d46a6c46f511cf493df5669e62b57ec2b7bacbb9fa7597",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Generator\\config\\allocation_policy.json",
+        "before":  "cbf8a74cb14aeb958ca80948ecc25a5bb89d4886542e529df236b788e0e66666",
+        "after":  "cbf8a74cb14aeb958ca80948ecc25a5bb89d4886542e529df236b788e0e66666",
+        "unchanged":  true
+    },
+    {
+        "path":  "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Generator\\config\\filly.yaml",
+        "before":  "9504a5b4bb3e3023efca47726d641120868b5596036e8a4e350d33a11b568c8a",
+        "after":  "9504a5b4bb3e3023efca47726d641120868b5596036e8a4e350d33a11b568c8a",
+        "unchanged":  true
+    }
+]

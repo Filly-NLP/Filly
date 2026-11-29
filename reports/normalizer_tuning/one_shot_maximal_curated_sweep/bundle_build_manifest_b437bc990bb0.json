@@ -1,0 +1,59 @@
+{
+  "bundle_manifest": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\normalizer_tuning\\one_shot_maximal_curated_sweep\\bundle_build_manifest_b437bc990bb0.json",
+  "bundle_sha256": "b437bc990bb0b72c329d73142482ebc00023265d3b8bae4370918fbd8501321b",
+  "bundle_zip": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\normalizer_tuning\\one_shot_maximal_curated_sweep\\filly_one_shot_maximal_curated_sweep_8199_b437bc990bb0_bundle.zip",
+  "candidate_artifact": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\normalizer_tuning\\one_shot_maximal_curated_sweep\\candidate_normalizer_inputs.parquet",
+  "candidate_artifact_sha256": "26e84969817e16cb4bd71b95a9b21a8823ce2c0f66ad0f80b8f8e2ffbfb53bda",
+  "checkpoint_drive_path": "/content/drive/MyDrive/FILLY_GEC/runs/stage3_train_v2/stage3_train_v2_20261123T054508Z_6c3a645b/training/stage3_train_v2_20261123T054508Z_6c3a645b/epoch_002.pt",
+  "companion_notebook": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\normalizer_tuning\\one_shot_maximal_curated_sweep\\FILLY_ONE_SHOT_MAXIMAL_CURATED_SWEEP_8199_b437bc990bb0.ipynb",
+  "companion_notebook_sha256": "4a35f6f83dccdde12d802ea155c09b650dce4b2d2fae178aa5b3ef5eaf05d979",
+  "drive_destination": "/content/drive/MyDrive/FILLY_GEC/one_shot_maximal_curated_sweep_8199",
+  "expected_result_subfolder": "results/26e84969817e",
+  "maximal_mapping_artifact": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\normalizer_tuning\\one_shot_maximal_curated_sweep\\maximal_mapping_set.json",
+  "maximal_mapping_sha256": "90ca10d6420aa7d4dc0d155d70f6f25339b3c9691f4b9629765c84f3ba357bdb",
+  "reuse_projection": {
+    "ambiguous_or_conflicting_full_strings_excluded": 0,
+    "candidate_A_reusable_rows": 8156,
+    "candidate_A_stage3_sentence_inputs_without_cross_candidate_dedup": 46,
+    "candidate_A_unresolved_rows": 43,
+    "candidate_A_unresolved_sentence_forms": 46,
+    "candidate_A_unresolved_unique_full_strings": 43,
+    "candidate_artifact_sha256": "26e84969817e16cb4bd71b95a9b21a8823ce2c0f66ad0f80b8f8e2ffbfb53bda",
+    "candidate_count": 4,
+    "candidate_rows": 32796,
+    "confidence_cache_hashes": {
+      "candidate_manifest": "86fb15055f4fca6464e01b9b8f3472ddc94ef5d74ffe42466e2f41ffe7241789",
+      "candidates": "b4e272fc43553f8d2e8588f5979ad9919a66cf3bbf72c30b653ea626dea44ccb",
+      "output_manifest": "0176bb69d54d988417a95d7254afce4bb7188487b266acdc7d2682ff9c1ce886",
+      "outputs": "9884d7ba9fd21f293cd8dcb5eb1dcd82351a472ddd92937c8ca61de5c4dc27cd"
+    },
+    "expected_stage3_forward_sentence_inputs": 4347,
+    "expected_unique_unresolved_sentence_forms": 4347,
+    "reusable_rows": 26553,
+    "reusable_rows_by_candidate": {
+      "candidate_A_reviewed_curated_strong": 8156,
+      "candidate_B_strong_one_auto_per_sentence": 7874,
+      "candidate_C_strong_maximal_curated": 5595,
+      "candidate_D_maximal_curated_one_total_per_sentence": 4928
+    },
+    "unique_unresolved_full_strings": 4213,
+    "unresolved_rows": 6243,
+    "unresolved_rows_by_candidate": {
+      "candidate_A_reviewed_curated_strong": 43,
+      "candidate_B_strong_one_auto_per_sentence": 325,
+      "candidate_C_strong_maximal_curated": 2604,
+      "candidate_D_maximal_curated_one_total_per_sentence": 3271
+    },
+    "validated_confidence_prediction_rows": 32796,
+    "validated_prior_prediction_rows_total": 65592,
+    "validated_short_token_prediction_rows": 32796
+  },
+  "reviewed_curated_prediction_reuse": {
+    "available_locally": false,
+    "expected_drive_path": "MyDrive/FILLY_GEC/curated_mapping_sweep_8199/results/16a7bdd6bd41/candidate_gec_outputs.parquet",
+    "expected_output_sha256": "bc317937bd48b8df4bc79d4dbab3b069c388fc87483760d39b509f70ea72ec3f",
+    "reconstructed_or_substituted": false
+  },
+  "status": "ONE_SHOT_MAXIMAL_CURATED_SWEEP_COLAB_BUNDLE_FROZEN",
+  "test_v2_accessed": false
+}

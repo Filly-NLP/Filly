@@ -1,0 +1,91 @@
+{
+  "anchor_exact_reproduction_mismatches": 0,
+  "anchor_exact_reproduction_rows": 8199,
+  "candidate": {
+    "candidate_complexity": 0,
+    "candidate_name": "candidate_anchor_short_lt5_ed1",
+    "configuration": {
+      "confidence_min_dld_margin": null,
+      "max_edit_distance": 2,
+      "minimum_token_length_for_dld2": 5,
+      "use_curated_mappings": true
+    }
+  },
+  "candidate_artifact_rows": 8199,
+  "candidate_output_sha256": "64b8a36a853f4fefe4e5334cc804d516964ff68a73427aa92db96aed2d2f9351",
+  "challenge_name": "mock_defense_synthetic_challenge_8199",
+  "checkpoint_sha256": "90342b41f6971794baabfda31ffb5aea9f091f5c702b4f3de6c383eb257a4449",
+  "counts": {
+    "accepted_automatic_corrections": 6335,
+    "anchor_gate_abstentions": 3070,
+    "automatic_attempts": 218345,
+    "changed_curated_mapping_hits": 2463,
+    "changed_sentences": 6106,
+    "changed_tokens": 8798,
+    "confidence_abstentions": 0,
+    "curated_mapping_hits": 2463,
+    "no_best_candidate_cases": 194060,
+    "no_viable_candidate_cases": 27087,
+    "single_candidate_cases": 12420,
+    "tied_candidate_abstentions": 0
+  },
+  "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+  "input_prepared_challenge_sha256": "29cfa780f3ae451ebc30181f2e1e116cea3d25780a857419094bc5a52f0aba3f",
+  "metric_scope": "normalizer feature distributions and sentence-level association only",
+  "normalizer_artifact_sha256": {
+    "curated_mappings.json": "e93b86277d628765b4a3afd55220cf9535bdbb5cca9a87b145b2593d54bd608f",
+    "metadata.json": "b4deb23d50755ca5fd11bb9972414e4d9812b5ee36cff4a16668502c30aa4b71",
+    "rules.json": "90a255b552f86a5a12d5f1651213d85e903573d3b32147a9a987adabd3f26138",
+    "vocabulary.txt": "31a2d2af1e0bff834778bffbdd297ad416ee6770056c1a992dc942b57f31b58c"
+  },
+  "normalizer_source_sha256": {
+    "generate_confidence.py": "ed0288c015cef06f5f7d33fec64906da040064c592a3b95039bc31221f731100",
+    "normalizer.py": "2c73a835e151eb7d62d8fc9ce562f57e0ed17ce24ec44eb6f91500d3c2e3a402"
+  },
+  "output_files": {
+    "anchor_attempt_diagnostics.csv": {
+      "rows": 218345,
+      "sha256": "48776c8645305fa4bf6899ce73fc85a273bd174e8e72ffde4e900be8556e3760"
+    },
+    "anchor_diagnostic_groups.csv": {
+      "rows": 8,
+      "sha256": "78fea45390711b7adbe18585708a80f455e85c9f7ea2c91f1a55b49c166c18ec"
+    },
+    "anchor_diagnostic_outputs.parquet": {
+      "rows": 8199,
+      "sha256": "64b8a36a853f4fefe4e5334cc804d516964ff68a73427aa92db96aed2d2f9351"
+    },
+    "anchor_margin_distribution.csv": {
+      "rows": 6,
+      "sha256": "92a3efbbba32698f274e17874e50959585c4898ab4d5df21cf1331e2cfff105b"
+    },
+    "downstream_sentence_associations.csv": {
+      "rows": 6,
+      "sha256": "686f65af6d13d19bb43aaac340769df4b720b9bf384b82fcd442680f789ab28a"
+    }
+  },
+  "rows": 8199,
+  "sample_id_order_sha256": "7195292eede4be96a0463961bb904ceb47d0affe0afeb734fa873509443f7581",
+  "source_dataset_sha256": "c9b984f0e986907a6dc0c993a75bc28a2f63238a18d2fcae68416ffc8330ce91",
+  "status": "CONFIDENCE_DIAGNOSTICS_COMPLETE",
+  "threshold_projection": [
+    {
+      "anchor_eligible_attempts": 6335,
+      "minimum_dld_margin": 1,
+      "projected_confidence_abstentions": 1143,
+      "projected_retained_anchor_changes": 5192
+    },
+    {
+      "anchor_eligible_attempts": 6335,
+      "minimum_dld_margin": 2,
+      "projected_confidence_abstentions": 3258,
+      "projected_retained_anchor_changes": 3077
+    },
+    {
+      "anchor_eligible_attempts": 6335,
+      "minimum_dld_margin": 3,
+      "projected_confidence_abstentions": 3953,
+      "projected_retained_anchor_changes": 2382
+    }
+  ]
+}

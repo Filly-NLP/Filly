@@ -190,6 +190,20 @@ def _gec_edits(changes: Iterable[Any]) -> list[_Edit]:
     return edits
 
 
+def _postprocessing_edits(changes: Iterable[Any]) -> list[_Edit]:
+    """Map deterministic output edits without exposing them as suggestions."""
+    return [
+        _Edit(
+            start=change.start,
+            end=change.end,
+            original=change.original,
+            replacement=change.replacement,
+            source="postprocessing",
+        )
+        for change in changes
+    ]
+
+
 @dataclass(slots=True)
 class _EditGroup:
     start: int
@@ -222,6 +236,7 @@ def compose_suggestions(
     corrected_text: str,
     normalization_changes: Iterable[Any],
     gec_passes: Iterable[Any],
+    postprocessing_changes: Iterable[Any] = (),
 ) -> list[SuggestionResponse]:
     """Compose verified stage edits into non-overlapping original-text edits.
 
@@ -253,8 +268,12 @@ def compose_suggestions(
             if alignment.text != stage_pass.output_text:
                 raise _AlignmentError("GEC pass output does not match replayed edits")
             gec_provenance.extend(mapped)
+        # Final deterministic postprocessing participates in text alignment so
+        # earlier suggestions include its result, but it creates no separate
+        # user-facing recommendation or raw GEC tag.
+        alignment.apply(_postprocessing_edits(postprocessing_changes))
         if alignment.text != corrected_text:
-            raise _AlignmentError("corrected text does not equal the final GEC pass output")
+            raise _AlignmentError("corrected text does not equal the replayed pipeline output")
     except (AttributeError, TypeError, _AlignmentError):
         # Do not attach GEC provenance to text that the trace cannot prove.
         alignment = normalized_alignment.copy()

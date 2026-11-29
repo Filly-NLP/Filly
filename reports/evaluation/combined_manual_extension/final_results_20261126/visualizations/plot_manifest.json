@@ -1,0 +1,43 @@
+{
+  "candidate": "Candidate D",
+  "scorer_manifest": "score_outputs/evaluation_manifest.json",
+  "inference_input_sha256": "0bfeb9b9d827c9c865fc405b69b701b580386a93575a296338fa33a6bb2bdb35",
+  "score_input_hashes": {
+    "aggregate_metrics.csv": "a791f9d05886de9a1e9516b339e76b5436f4391a66808fc63b5e194c16a2dda1",
+    "per_family_metrics.csv": "5e47bbcc09fbc9ca75f73c82fc106cd6d643e8bf53bfef061be19f4f07394cb9",
+    "per_tag_metrics.csv": "4a6c5677e485261f5a8dd23ce9880b5d948d32fa12bfc0e08ee5ace43445fcc6"
+  },
+  "plot_hashes": {
+    "figure_01_normalized_vs_raw.png": "d3bcd8b4a5c55de0ae80f2a438ea693bd757e9e540b9c00df7bcdaab5e0bfac6",
+    "figure_02_f05_by_noise.png": "e3d71f2ba8e7c927616d6c70ed22fdd92f72417db2c5022fc413b20942461a01",
+    "figure_03_data_strata.png": "c0f9328596af2c977c248d2be1bd877721e1ca8cf010550a7634de8a139c900b",
+    "figure_04_gec_family_f05.png": "56db9d9c7c3f7bc022ee58c0a89efa587bf0198e3f73b57873e60c1e0d758771",
+    "figure_05_registered_tag_f05.png": "77ea71983d239af9277eea402ff69b89d0914400cf451766c34088d6e4775888",
+    "all_figures.pdf": "f6535a77e954398039c859b7ed3c09fba15286eef0cd2ef89f6c149f14775ac6"
+  },
+  "plotting": {
+    "matplotlib": "3.11.0",
+    "numpy": "2.4.1",
+    "python": "3.14.2",
+    "dpi": 300
+  },
+  "definitions": {
+    "F0.5": "1.25*TP/(1.25*TP + 0.25*FN + FP)",
+    "ERR": "100*(E_before-E_after)/E_before",
+    "common_source": "NORM and RAW are scored on the same non-normalized source cohort against their shared reference targets",
+    "family_and_tag": "GEC-stage input-to-target operation alignment; canonical registered labels only for the tag figure; exact duplicate rows removed only after asserting identical values"
+  },
+  "support_contract": {
+    "pooled": 9099,
+    "manual_extension": 900,
+    "synthetic_tuning": 8199,
+    "each_pooled_noise_type": 3033
+  },
+  "limitations": [
+    "Pooled rows combine 8,199 synthetic tuning examples and 900 manual-extension examples; they do not form an independent held-out test set.",
+    "Synthetic examples were used during Candidate D tuning.",
+    "Family and tag figures show GEC-stage alignment metrics, not end-to-end metrics.",
+    "Registered-tag metrics exclude unregistered fallback labels; the per-tag table collapses any @ suffix to the registered base label.",
+    "The figures are descriptive and make no causal or inferential claim."
+  ]
+}

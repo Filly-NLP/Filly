@@ -1,0 +1,2432 @@
+{
+  "note": "Risk flags are retained from the prior inventory and runtime vocabulary evidence. The branch is a tuning upper bound and is not production-safe by default.",
+  "risk_surface_count": 46,
+  "risk_surfaces": [
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "ako": 20
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "ako",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "aku",
+      "case_insensitive_reference_target_set": [
+        "ako"
+      ],
+      "categories": [
+        "spelling_variation"
+      ],
+      "category": "spelling_variation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "INCLUDED_MAXIMAL",
+      "noisy_surface": "aku",
+      "prior_rejection_reason": "Rejected: possible English/common lexical form; context-dependent and unsafe as a global form mapping.",
+      "prior_review_records": [
+        {
+          "canonical_form": "ako",
+          "category": "SPELLING_VARIATION",
+          "reason": "Rejected: possible English/common lexical form; context-dependent and unsafe as a global form mapping.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "aku": 20
+      },
+      "reference_aligned_support": 20,
+      "reference_consistency": "CONSISTENT",
+      "reference_targets": {
+        "ako": 20
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "possible_valid_lexical_or_english_item",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": false,
+      "source_may_be_personal_name_or_acronym": false,
+      "source_may_be_valid_lexical_item": true,
+      "support": 20,
+      "unique_contexts": 20,
+      "unique_full_sentence_contexts": 20
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "narito": 1
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "narito",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "andito",
+      "case_insensitive_reference_target_set": [
+        "narito"
+      ],
+      "categories": [
+        "spelling_variation"
+      ],
+      "category": "spelling_variation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "INCLUDED_MAXIMAL",
+      "noisy_surface": "andito",
+      "prior_rejection_reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+      "prior_review_records": [
+        {
+          "canonical_form": "narito",
+          "category": "SPELLING_VARIATION",
+          "reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "andito": 1
+      },
+      "reference_aligned_support": 1,
+      "reference_consistency": "CONSISTENT",
+      "reference_targets": {
+        "narito": 1
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "source_in_runtime_vocabulary",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": true,
+      "source_may_be_personal_name_or_acronym": false,
+      "source_may_be_valid_lexical_item": true,
+      "support": 1,
+      "unique_contexts": 1,
+      "unique_full_sentence_contexts": 1
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "ba": 19
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "ba",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "b",
+      "case_insensitive_reference_target_set": [
+        "ba"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "category": "abbreviation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "INCLUDED_MAXIMAL",
+      "noisy_surface": "b",
+      "prior_rejection_reason": "Rejected: possible English/common lexical form; context-dependent and unsafe as a global form mapping.",
+      "prior_review_records": [
+        {
+          "canonical_form": "ba",
+          "category": "ABBREVIATION",
+          "reason": "Rejected: possible English/common lexical form; context-dependent and unsafe as a global form mapping.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "b": 19
+      },
+      "reference_aligned_support": 19,
+      "reference_consistency": "CONSISTENT",
+      "reference_targets": {
+        "ba": 19
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "possible_valid_lexical_or_english_item",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": false,
+      "source_may_be_personal_name_or_acronym": false,
+      "source_may_be_valid_lexical_item": true,
+      "support": 19,
+      "unique_contexts": 19,
+      "unique_full_sentence_contexts": 19
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "si": 136
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "si",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "c",
+      "case_insensitive_reference_target_set": [
+        "si"
+      ],
+      "categories": [
+        "spelling_variation"
+      ],
+      "category": "spelling_variation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "INCLUDED_MAXIMAL",
+      "noisy_surface": "c",
+      "prior_rejection_reason": "Rejected: possible English/common lexical form; context-dependent and unsafe as a global form mapping.",
+      "prior_review_records": [
+        {
+          "canonical_form": "si",
+          "category": "SPELLING_VARIATION",
+          "reason": "Rejected: possible English/common lexical form; context-dependent and unsafe as a global form mapping.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "c": 136
+      },
+      "reference_aligned_support": 136,
+      "reference_consistency": "CONSISTENT",
+      "reference_targets": {
+        "si": 136
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "possible_valid_lexical_or_english_item",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": false,
+      "source_may_be_personal_name_or_acronym": false,
+      "source_may_be_valid_lexical_item": true,
+      "support": 136,
+      "unique_contexts": 136,
+      "unique_full_sentence_contexts": 136
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "siya": 136
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "siya",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "cia",
+      "case_insensitive_reference_target_set": [
+        "siya"
+      ],
+      "categories": [
+        "spelling_variation"
+      ],
+      "category": "spelling_variation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "INCLUDED_MAXIMAL",
+      "noisy_surface": "cia",
+      "prior_rejection_reason": "Rejected: the live curated matcher is case-insensitive/casefolded, so it would also rewrite the well-known acronym CIA. Tuning references contain lowercase only and provide no safe uppercase boundary.",
+      "prior_review_records": [
+        {
+          "canonical_form": "siya",
+          "category": "SPELLING_VARIATION",
+          "reason": "Rejected: the live curated matcher is case-insensitive/casefolded, so it would also rewrite the well-known acronym CIA. Tuning references contain lowercase only and provide no safe uppercase boundary.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "cia": 136
+      },
+      "reference_aligned_support": 136,
+      "reference_consistency": "CONSISTENT",
+      "reference_targets": {
+        "siya": 136
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "possible_personal_name_or_acronym",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": false,
+      "source_may_be_personal_name_or_acronym": true,
+      "source_may_be_valid_lexical_item": false,
+      "support": 136,
+      "unique_contexts": 135,
+      "unique_full_sentence_contexts": 136
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "sila": 98
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "sila",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "cla",
+      "case_insensitive_reference_target_set": [
+        "sila"
+      ],
+      "categories": [
+        "spelling_variation"
+      ],
+      "category": "spelling_variation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "INCLUDED_MAXIMAL",
+      "noisy_surface": "cla",
+      "prior_rejection_reason": "Rejected: prior blocked-transformation audit reports only 95/97 reference matches and two reference-keeps-source cases; preserve the conflict signal despite the prepared direct-edit metadata discrepancy.",
+      "prior_review_records": [
+        {
+          "canonical_form": "sila",
+          "category": "SPELLING_VARIATION",
+          "reason": "Rejected: prior blocked-transformation audit reports only 95/97 reference matches and two reference-keeps-source cases; preserve the conflict signal despite the prepared direct-edit metadata discrepancy.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "cla": 98
+      },
+      "reference_aligned_support": 98,
+      "reference_consistency": "CONSISTENT",
+      "reference_targets": {
+        "sila": 98
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "possible_personal_name_or_acronym",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": false,
+      "source_may_be_personal_name_or_acronym": true,
+      "source_may_be_valid_lexical_item": false,
+      "support": 98,
+      "unique_contexts": 98,
+      "unique_full_sentence_contexts": 98
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "the": 26
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "the",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "da",
+      "case_insensitive_reference_target_set": [
+        "the"
+      ],
+      "categories": [
+        "spelling_variation"
+      ],
+      "category": "spelling_variation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "INCLUDED_MAXIMAL",
+      "noisy_surface": "da",
+      "prior_rejection_reason": "Rejected: possible English/common lexical form; context-dependent and unsafe as a global form mapping.",
+      "prior_review_records": [
+        {
+          "canonical_form": "the",
+          "category": "SPELLING_VARIATION",
+          "reason": "Rejected: possible English/common lexical form; context-dependent and unsafe as a global form mapping.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "da": 26
+      },
+      "reference_aligned_support": 26,
+      "reference_consistency": "CONSISTENT",
+      "reference_targets": {
+        "the": 26
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "possible_valid_lexical_or_english_item",
+        "possible_personal_name_or_acronym",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": false,
+      "source_may_be_personal_name_or_acronym": true,
+      "source_may_be_valid_lexical_item": true,
+      "support": 26,
+      "unique_contexts": 26,
+      "unique_full_sentence_contexts": 26
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "hindi": 108
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "di",
+      "case_insensitive_reference_target_set": [
+        "hindi",
+        "hinding-hindi"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "category": "abbreviation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [
+        "multiple_normalization_reference_targets"
+      ],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "EXCLUDED",
+      "noisy_surface": "di",
+      "prior_rejection_reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+      "prior_review_records": [
+        {
+          "canonical_form": "hindi",
+          "category": "ABBREVIATION",
+          "reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "di": 108
+      },
+      "reference_aligned_support": 108,
+      "reference_consistency": "INCONSISTENT_OR_DUPLICATE",
+      "reference_targets": {
+        "hindi": 107,
+        "hinding-hindi": 1
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "source_in_runtime_vocabulary",
+        "possible_valid_lexical_or_english_item",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": true,
+      "source_may_be_personal_name_or_acronym": false,
+      "source_may_be_valid_lexical_item": true,
+      "support": 108,
+      "unique_contexts": 107,
+      "unique_full_sentence_contexts": 108
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "doon": 6
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "doon",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "don",
+      "case_insensitive_reference_target_set": [
+        "doon"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "category": "abbreviation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "INCLUDED_MAXIMAL",
+      "noisy_surface": "don",
+      "prior_rejection_reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+      "prior_review_records": [
+        {
+          "canonical_form": "doon",
+          "category": "ABBREVIATION",
+          "reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "don": 6
+      },
+      "reference_aligned_support": 6,
+      "reference_consistency": "CONSISTENT",
+      "reference_targets": {
+        "doon": 6
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "source_in_runtime_vocabulary",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": true,
+      "source_may_be_personal_name_or_acronym": false,
+      "source_may_be_valid_lexical_item": true,
+      "support": 6,
+      "unique_contexts": 6,
+      "unique_full_sentence_contexts": 6
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "hanggang": 19
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "hanggang",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "gang",
+      "case_insensitive_reference_target_set": [
+        "hanggang"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "category": "abbreviation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "INCLUDED_MAXIMAL",
+      "noisy_surface": "gang",
+      "prior_rejection_reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+      "prior_review_records": [
+        {
+          "canonical_form": "hanggang",
+          "category": "ABBREVIATION",
+          "reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "gang": 19
+      },
+      "reference_aligned_support": 19,
+      "reference_consistency": "CONSISTENT",
+      "reference_targets": {
+        "hanggang": 19
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "source_in_runtime_vocabulary",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": true,
+      "source_may_be_personal_name_or_acronym": false,
+      "source_may_be_valid_lexical_item": true,
+      "support": 19,
+      "unique_contexts": 17,
+      "unique_full_sentence_contexts": 19
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "ganito": 1
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "ganito",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "ganto",
+      "case_insensitive_reference_target_set": [
+        "ganito"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "category": "abbreviation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "INCLUDED_MAXIMAL",
+      "noisy_surface": "ganto",
+      "prior_rejection_reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+      "prior_review_records": [
+        {
+          "canonical_form": "ganito",
+          "category": "ABBREVIATION",
+          "reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "ganto": 1
+      },
+      "reference_aligned_support": 1,
+      "reference_consistency": "CONSISTENT",
+      "reference_targets": {
+        "ganito": 1
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "source_in_runtime_vocabulary",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": true,
+      "source_may_be_personal_name_or_acronym": false,
+      "source_may_be_valid_lexical_item": true,
+      "support": 1,
+      "unique_contexts": 1,
+      "unique_full_sentence_contexts": 1
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "huwag": 1
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "huwag",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "hwag",
+      "case_insensitive_reference_target_set": [
+        "huwag"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "category": "abbreviation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "INCLUDED_MAXIMAL",
+      "noisy_surface": "hwag",
+      "prior_rejection_reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+      "prior_review_records": [
+        {
+          "canonical_form": "huwag",
+          "category": "ABBREVIATION",
+          "reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "hwag": 1
+      },
+      "reference_aligned_support": 1,
+      "reference_consistency": "CONSISTENT",
+      "reference_targets": {
+        "huwag": 1
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "source_in_runtime_vocabulary",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": true,
+      "source_may_be_personal_name_or_acronym": false,
+      "source_may_be_valid_lexical_item": true,
+      "support": 1,
+      "unique_contexts": 1,
+      "unique_full_sentence_contexts": 1
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "akala": 1
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "akala",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "kala",
+      "case_insensitive_reference_target_set": [
+        "akala"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "category": "abbreviation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "INCLUDED_MAXIMAL",
+      "noisy_surface": "kala",
+      "prior_rejection_reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+      "prior_review_records": [
+        {
+          "canonical_form": "akala",
+          "category": "ABBREVIATION",
+          "reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "kala": 1
+      },
+      "reference_aligned_support": 1,
+      "reference_consistency": "CONSISTENT",
+      "reference_targets": {
+        "akala": 1
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "source_in_runtime_vocabulary",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": true,
+      "source_may_be_personal_name_or_acronym": false,
+      "source_may_be_valid_lexical_item": true,
+      "support": 1,
+      "unique_contexts": 1,
+      "unique_full_sentence_contexts": 1
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "kasi": 40
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "kasi",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "kci",
+      "case_insensitive_reference_target_set": [
+        "kasi"
+      ],
+      "categories": [
+        "spelling_variation"
+      ],
+      "category": "spelling_variation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "INCLUDED_MAXIMAL",
+      "noisy_surface": "kci",
+      "prior_rejection_reason": "Rejected conservatively: KCI can be a proper-name/acronym form and the existing matcher has no case-sensitive guard; uppercase safety is not established by lowercase tuning examples.",
+      "prior_review_records": [
+        {
+          "canonical_form": "kasi",
+          "category": "SPELLING_VARIATION",
+          "reason": "Rejected conservatively: KCI can be a proper-name/acronym form and the existing matcher has no case-sensitive guard; uppercase safety is not established by lowercase tuning examples.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "kci": 40
+      },
+      "reference_aligned_support": 40,
+      "reference_consistency": "CONSISTENT",
+      "reference_targets": {
+        "kasi": 40
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "possible_personal_name_or_acronym",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": false,
+      "source_may_be_personal_name_or_acronym": true,
+      "source_may_be_valid_lexical_item": false,
+      "support": 40,
+      "unique_contexts": 40,
+      "unique_full_sentence_contexts": 40
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "kailan": 6
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "kailan",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "kelan",
+      "case_insensitive_reference_target_set": [
+        "kailan"
+      ],
+      "categories": [
+        "spelling_variation"
+      ],
+      "category": "spelling_variation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "INCLUDED_MAXIMAL",
+      "noisy_surface": "kelan",
+      "prior_rejection_reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+      "prior_review_records": [
+        {
+          "canonical_form": "kailan",
+          "category": "SPELLING_VARIATION",
+          "reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "kelan": 6
+      },
+      "reference_aligned_support": 6,
+      "reference_consistency": "CONSISTENT",
+      "reference_targets": {
+        "kailan": 6
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "source_in_runtime_vocabulary",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": true,
+      "source_may_be_personal_name_or_acronym": false,
+      "source_may_be_valid_lexical_item": true,
+      "support": 6,
+      "unique_contexts": 6,
+      "unique_full_sentence_contexts": 6
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "kailangan": 9
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "kailangan",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "kelangan",
+      "case_insensitive_reference_target_set": [
+        "kailangan"
+      ],
+      "categories": [
+        "spelling_variation"
+      ],
+      "category": "spelling_variation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "INCLUDED_MAXIMAL",
+      "noisy_surface": "kelangan",
+      "prior_rejection_reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+      "prior_review_records": [
+        {
+          "canonical_form": "kailangan",
+          "category": "SPELLING_VARIATION",
+          "reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "kelangan": 9
+      },
+      "reference_aligned_support": 9,
+      "reference_consistency": "CONSISTENT",
+      "reference_targets": {
+        "kailangan": 9
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "source_in_runtime_vocabulary",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": true,
+      "source_may_be_personal_name_or_acronym": false,
+      "source_may_be_valid_lexical_item": true,
+      "support": 9,
+      "unique_contexts": 9,
+      "unique_full_sentence_contexts": 9
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "kasama": 21
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "kasama",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "ksma",
+      "case_insensitive_reference_target_set": [
+        "kasama"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "category": "abbreviation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "INCLUDED_MAXIMAL",
+      "noisy_surface": "ksma",
+      "prior_rejection_reason": "",
+      "prior_review_records": [
+        {
+          "canonical_form": "kasama",
+          "category": "ABBREVIATION",
+          "reason": "Proposed accepted: repeated, reference-aligned, pre-scoring shortlist entry; Strong currently abstains. A niche KSMA radio call-sign collision is recorded by the FCC (https://docs.fcc.gov/public/attachments/DOC-367278A1.pdf); likelihood is low in ordinary Filipino text, but case-insensitive matching leaves residual risk.",
+          "status": "PROPOSED_ACCEPTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REVIEWED_SAFE",
+      "raw_surface_variants": {
+        "ksma": 21
+      },
+      "reference_aligned_support": 21,
+      "reference_consistency": "CONSISTENT",
+      "reference_targets": {
+        "kasama": 21
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "possible_personal_name_or_acronym",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": false,
+      "source_may_be_personal_name_or_acronym": true,
+      "source_may_be_valid_lexical_item": false,
+      "support": 21,
+      "unique_contexts": 21,
+      "unique_full_sentence_contexts": 21
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "wala": 30
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "wala",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "la",
+      "case_insensitive_reference_target_set": [
+        "wala"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "category": "abbreviation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "INCLUDED_MAXIMAL",
+      "noisy_surface": "la",
+      "prior_rejection_reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+      "prior_review_records": [
+        {
+          "canonical_form": "wala",
+          "category": "ABBREVIATION",
+          "reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "la": 30
+      },
+      "reference_aligned_support": 30,
+      "reference_consistency": "CONSISTENT",
+      "reference_targets": {
+        "wala": 30
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "source_in_runtime_vocabulary",
+        "possible_valid_lexical_or_english_item",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": true,
+      "source_may_be_personal_name_or_acronym": false,
+      "source_may_be_valid_lexical_item": true,
+      "support": 30,
+      "unique_contexts": 30,
+      "unique_full_sentence_contexts": 30
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "mo": 10
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "mo",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "m",
+      "case_insensitive_reference_target_set": [
+        "mo"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "category": "abbreviation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "INCLUDED_MAXIMAL",
+      "noisy_surface": "m",
+      "prior_rejection_reason": "Rejected: possible English/common lexical form; context-dependent and unsafe as a global form mapping.",
+      "prior_review_records": [
+        {
+          "canonical_form": "mo",
+          "category": "ABBREVIATION",
+          "reason": "Rejected: possible English/common lexical form; context-dependent and unsafe as a global form mapping.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "m": 10
+      },
+      "reference_aligned_support": 10,
+      "reference_consistency": "CONSISTENT",
+      "reference_targets": {
+        "mo": 10
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "possible_valid_lexical_or_english_item",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": false,
+      "source_may_be_personal_name_or_acronym": false,
+      "source_may_be_valid_lexical_item": true,
+      "support": 10,
+      "unique_contexts": 10,
+      "unique_full_sentence_contexts": 10
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "mayroon": 3
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "mayroon",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "meron",
+      "case_insensitive_reference_target_set": [
+        "mayroon"
+      ],
+      "categories": [
+        "spelling_variation"
+      ],
+      "category": "spelling_variation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "INCLUDED_MAXIMAL",
+      "noisy_surface": "meron",
+      "prior_rejection_reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+      "prior_review_records": [
+        {
+          "canonical_form": "mayroon",
+          "category": "SPELLING_VARIATION",
+          "reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "meron": 3
+      },
+      "reference_aligned_support": 3,
+      "reference_consistency": "CONSISTENT",
+      "reference_targets": {
+        "mayroon": 3
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "source_in_runtime_vocabulary",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": true,
+      "source_may_be_personal_name_or_acronym": false,
+      "source_may_be_valid_lexical_item": true,
+      "support": 3,
+      "unique_contexts": 3,
+      "unique_full_sentence_contexts": 3
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "may": 72
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "my",
+      "case_insensitive_reference_target_set": [
+        "may",
+        "may-ari"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "category": "abbreviation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [
+        "multiple_normalization_reference_targets"
+      ],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "EXCLUDED",
+      "noisy_surface": "my",
+      "prior_rejection_reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+      "prior_review_records": [
+        {
+          "canonical_form": "may",
+          "category": "ABBREVIATION",
+          "reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "my": 72
+      },
+      "reference_aligned_support": 72,
+      "reference_consistency": "INCONSISTENT_OR_DUPLICATE",
+      "reference_targets": {
+        "may": 70,
+        "may-ari": 2
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "possible_valid_lexical_or_english_item",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": false,
+      "source_may_be_personal_name_or_acronym": false,
+      "source_may_be_valid_lexical_item": true,
+      "support": 72,
+      "unique_contexts": 71,
+      "unique_full_sentence_contexts": 72
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "na": 136
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "n",
+      "case_insensitive_reference_target_set": [
+        "na",
+        "na-post",
+        "na-shookt"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "category": "abbreviation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [
+        "multiple_normalization_reference_targets"
+      ],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "EXCLUDED",
+      "noisy_surface": "n",
+      "prior_rejection_reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+      "prior_review_records": [
+        {
+          "canonical_form": "na",
+          "category": "ABBREVIATION",
+          "reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "n": 136
+      },
+      "reference_aligned_support": 136,
+      "reference_consistency": "INCONSISTENT_OR_DUPLICATE",
+      "reference_targets": {
+        "na": 134,
+        "na-post": 1,
+        "na-shookt": 1
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "possible_valid_lexical_or_english_item",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": false,
+      "source_may_be_personal_name_or_acronym": false,
+      "source_may_be_valid_lexical_item": true,
+      "support": 136,
+      "unique_contexts": 135,
+      "unique_full_sentence_contexts": 136
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "na": 136
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "nah",
+      "case_insensitive_reference_target_set": [
+        "na",
+        "na-count"
+      ],
+      "categories": [
+        "spelling_variation"
+      ],
+      "category": "spelling_variation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [
+        "multiple_normalization_reference_targets"
+      ],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "EXCLUDED",
+      "noisy_surface": "nah",
+      "prior_rejection_reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+      "prior_review_records": [
+        {
+          "canonical_form": "na",
+          "category": "SPELLING_VARIATION",
+          "reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "nah": 136
+      },
+      "reference_aligned_support": 136,
+      "reference_consistency": "INCONSISTENT_OR_DUPLICATE",
+      "reference_targets": {
+        "na": 135,
+        "na-count": 1
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "possible_valid_lexical_or_english_item",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": false,
+      "source_may_be_personal_name_or_acronym": false,
+      "source_may_be_valid_lexical_item": true,
+      "support": 136,
+      "unique_contexts": 136,
+      "unique_full_sentence_contexts": 136
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "naroon": 1
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "naroon",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "nandun",
+      "case_insensitive_reference_target_set": [
+        "naroon"
+      ],
+      "categories": [
+        "spelling_variation"
+      ],
+      "category": "spelling_variation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "INCLUDED_MAXIMAL",
+      "noisy_surface": "nandun",
+      "prior_rejection_reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+      "prior_review_records": [
+        {
+          "canonical_form": "naroon",
+          "category": "SPELLING_VARIATION",
+          "reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "nandun": 1
+      },
+      "reference_aligned_support": 1,
+      "reference_consistency": "CONSISTENT",
+      "reference_targets": {
+        "naroon": 1
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "source_in_runtime_vocabulary",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": true,
+      "source_may_be_personal_name_or_acronym": false,
+      "source_may_be_valid_lexical_item": true,
+      "support": 1,
+      "unique_contexts": 1,
+      "unique_full_sentence_contexts": 1
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "natin": 5
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "natin",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "naten",
+      "case_insensitive_reference_target_set": [
+        "natin"
+      ],
+      "categories": [
+        "spelling_variation"
+      ],
+      "category": "spelling_variation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "INCLUDED_MAXIMAL",
+      "noisy_surface": "naten",
+      "prior_rejection_reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+      "prior_review_records": [
+        {
+          "canonical_form": "natin",
+          "category": "SPELLING_VARIATION",
+          "reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "naten": 5
+      },
+      "reference_aligned_support": 5,
+      "reference_consistency": "CONSISTENT",
+      "reference_targets": {
+        "natin": 5
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "source_in_runtime_vocabulary",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": true,
+      "source_may_be_personal_name_or_acronym": false,
+      "source_may_be_valid_lexical_item": true,
+      "support": 5,
+      "unique_contexts": 5,
+      "unique_full_sentence_contexts": 5
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "ni": 136
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "ne",
+      "case_insensitive_reference_target_set": [
+        "ni",
+        "ni-livestream"
+      ],
+      "categories": [
+        "spelling_variation"
+      ],
+      "category": "spelling_variation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [
+        "multiple_normalization_reference_targets"
+      ],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "EXCLUDED",
+      "noisy_surface": "ne",
+      "prior_rejection_reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+      "prior_review_records": [
+        {
+          "canonical_form": "ni",
+          "category": "SPELLING_VARIATION",
+          "reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "ne": 136
+      },
+      "reference_aligned_support": 136,
+      "reference_consistency": "INCONSISTENT_OR_DUPLICATE",
+      "reference_targets": {
+        "ni": 135,
+        "ni-livestream": 1
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "possible_valid_lexical_or_english_item",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": false,
+      "source_may_be_personal_name_or_acronym": false,
+      "source_may_be_valid_lexical_item": true,
+      "support": 136,
+      "unique_contexts": 135,
+      "unique_full_sentence_contexts": 136
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "niya": 136
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "niya",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "nea",
+      "case_insensitive_reference_target_set": [
+        "niya"
+      ],
+      "categories": [
+        "spelling_variation"
+      ],
+      "category": "spelling_variation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "INCLUDED_MAXIMAL",
+      "noisy_surface": "nea",
+      "prior_rejection_reason": "Rejected: the live curated matcher is case-insensitive/casefolded, so it would also rewrite NEA, including the Philippine National Electrification Administration acronym. Uppercase behavior is unsupported by the tuning rows.",
+      "prior_review_records": [
+        {
+          "canonical_form": "niya",
+          "category": "SPELLING_VARIATION",
+          "reason": "Rejected: the live curated matcher is case-insensitive/casefolded, so it would also rewrite NEA, including the Philippine National Electrification Administration acronym. Uppercase behavior is unsupported by the tuning rows.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "nea": 136
+      },
+      "reference_aligned_support": 136,
+      "reference_consistency": "CONSISTENT",
+      "reference_targets": {
+        "niya": 136
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "possible_personal_name_or_acronym",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": false,
+      "source_may_be_personal_name_or_acronym": true,
+      "source_may_be_valid_lexical_item": false,
+      "support": 136,
+      "unique_contexts": 136,
+      "unique_full_sentence_contexts": 136
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "naman": 84
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "naman",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "nmn",
+      "case_insensitive_reference_target_set": [
+        "naman"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "category": "abbreviation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "INCLUDED_MAXIMAL",
+      "noisy_surface": "nmn",
+      "prior_rejection_reason": "Rejected: the case-insensitive runtime would also rewrite the standard supplement/biochemical acronym NMN as NAMAN. NIH ODS DSLD documents an NMN product (https://dsld.od.nih.gov/label/268378). All 84 tuning examples are lowercase, so there is no uppercase safety evidence.",
+      "prior_review_records": [
+        {
+          "canonical_form": "naman",
+          "category": "ABBREVIATION",
+          "reason": "Rejected: the case-insensitive runtime would also rewrite the standard supplement/biochemical acronym NMN as NAMAN. NIH ODS DSLD documents an NMN product (https://dsld.od.nih.gov/label/268378). All 84 tuning examples are lowercase, so there is no uppercase safety evidence.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "nmn": 84
+      },
+      "reference_aligned_support": 84,
+      "reference_consistency": "CONSISTENT",
+      "reference_targets": {
+        "naman": 84
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "possible_personal_name_or_acronym",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": false,
+      "source_may_be_personal_name_or_acronym": true,
+      "source_may_be_valid_lexical_item": false,
+      "support": 84,
+      "unique_contexts": 84,
+      "unique_full_sentence_contexts": 84
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "noon": 13
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "noon",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "non",
+      "case_insensitive_reference_target_set": [
+        "noon"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "category": "abbreviation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "INCLUDED_MAXIMAL",
+      "noisy_surface": "non",
+      "prior_rejection_reason": "Rejected: possible English/common lexical form; context-dependent and unsafe as a global form mapping.",
+      "prior_review_records": [
+        {
+          "canonical_form": "noon",
+          "category": "ABBREVIATION",
+          "reason": "Rejected: possible English/common lexical form; context-dependent and unsafe as a global form mapping.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "non": 13
+      },
+      "reference_aligned_support": 13,
+      "reference_consistency": "CONSISTENT",
+      "reference_targets": {
+        "noon": 13
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "possible_valid_lexical_or_english_item",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": false,
+      "source_may_be_personal_name_or_acronym": false,
+      "source_may_be_valid_lexical_item": true,
+      "support": 13,
+      "unique_contexts": 13,
+      "unique_full_sentence_contexts": 13
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "niya": 136
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "niya",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "nya",
+      "case_insensitive_reference_target_set": [
+        "niya"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "category": "abbreviation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "INCLUDED_MAXIMAL",
+      "noisy_surface": "nya",
+      "prior_rejection_reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+      "prior_review_records": [
+        {
+          "canonical_form": "niya",
+          "category": "ABBREVIATION",
+          "reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "nya": 136
+      },
+      "reference_aligned_support": 136,
+      "reference_consistency": "CONSISTENT",
+      "reference_targets": {
+        "niya": 136
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "source_in_runtime_vocabulary",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": true,
+      "source_may_be_personal_name_or_acronym": false,
+      "source_may_be_valid_lexical_item": true,
+      "support": 136,
+      "unique_contexts": 136,
+      "unique_full_sentence_contexts": 136
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "niyan": 2
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "niyan",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "nyan",
+      "case_insensitive_reference_target_set": [
+        "niyan"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "category": "abbreviation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "INCLUDED_MAXIMAL",
+      "noisy_surface": "nyan",
+      "prior_rejection_reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+      "prior_review_records": [
+        {
+          "canonical_form": "niyan",
+          "category": "ABBREVIATION",
+          "reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "nyan": 2
+      },
+      "reference_aligned_support": 2,
+      "reference_consistency": "CONSISTENT",
+      "reference_targets": {
+        "niyan": 2
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "source_in_runtime_vocabulary",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": true,
+      "source_may_be_personal_name_or_acronym": false,
+      "source_may_be_valid_lexical_item": true,
+      "support": 2,
+      "unique_contexts": 2,
+      "unique_full_sentence_contexts": 2
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "niyo": 3
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "niyo",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "nyo",
+      "case_insensitive_reference_target_set": [
+        "niyo"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "category": "abbreviation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "INCLUDED_MAXIMAL",
+      "noisy_surface": "nyo",
+      "prior_rejection_reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+      "prior_review_records": [
+        {
+          "canonical_form": "niyo",
+          "category": "ABBREVIATION",
+          "reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "nyo": 3
+      },
+      "reference_aligned_support": 3,
+      "reference_consistency": "CONSISTENT",
+      "reference_targets": {
+        "niyo": 3
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "source_in_runtime_vocabulary",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": true,
+      "source_may_be_personal_name_or_acronym": false,
+      "source_may_be_valid_lexical_item": true,
+      "support": 3,
+      "unique_contexts": 3,
+      "unique_full_sentence_contexts": 3
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "pa": 75
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "p",
+      "case_insensitive_reference_target_set": [
+        "pa",
+        "pa-grand",
+        "pa-thanksgiving"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "category": "abbreviation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [
+        "multiple_normalization_reference_targets"
+      ],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "EXCLUDED",
+      "noisy_surface": "p",
+      "prior_rejection_reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+      "prior_review_records": [
+        {
+          "canonical_form": "pa",
+          "category": "ABBREVIATION",
+          "reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "p": 75
+      },
+      "reference_aligned_support": 75,
+      "reference_consistency": "INCONSISTENT_OR_DUPLICATE",
+      "reference_targets": {
+        "pa": 73,
+        "pa-grand": 1,
+        "pa-thanksgiving": 1
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "possible_valid_lexical_or_english_item",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": false,
+      "source_may_be_personal_name_or_acronym": false,
+      "source_may_be_valid_lexical_item": true,
+      "support": 75,
+      "unique_contexts": 75,
+      "unique_full_sentence_contexts": 75
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "kapag": 13
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "kapag",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "pag",
+      "case_insensitive_reference_target_set": [
+        "kapag"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "category": "abbreviation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "INCLUDED_MAXIMAL",
+      "noisy_surface": "pag",
+      "prior_rejection_reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+      "prior_review_records": [
+        {
+          "canonical_form": "kapag",
+          "category": "ABBREVIATION",
+          "reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "pag": 13
+      },
+      "reference_aligned_support": 13,
+      "reference_consistency": "CONSISTENT",
+      "reference_targets": {
+        "kapag": 13
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "source_in_runtime_vocabulary",
+        "possible_valid_lexical_or_english_item",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": true,
+      "source_may_be_personal_name_or_acronym": false,
+      "source_may_be_valid_lexical_item": true,
+      "support": 13,
+      "unique_contexts": 13,
+      "unique_full_sentence_contexts": 13
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "paano": 8
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "paano",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "pano",
+      "case_insensitive_reference_target_set": [
+        "paano"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "category": "abbreviation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "INCLUDED_MAXIMAL",
+      "noisy_surface": "pano",
+      "prior_rejection_reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+      "prior_review_records": [
+        {
+          "canonical_form": "paano",
+          "category": "ABBREVIATION",
+          "reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "pano": 8
+      },
+      "reference_aligned_support": 8,
+      "reference_consistency": "CONSISTENT",
+      "reference_targets": {
+        "paano": 8
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "source_in_runtime_vocabulary",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": true,
+      "source_may_be_personal_name_or_acronym": false,
+      "source_may_be_valid_lexical_item": true,
+      "support": 8,
+      "unique_contexts": 8,
+      "unique_full_sentence_contexts": 8
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "po": 13
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "po",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "pi",
+      "case_insensitive_reference_target_set": [
+        "po"
+      ],
+      "categories": [
+        "spelling_variation"
+      ],
+      "category": "spelling_variation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "INCLUDED_MAXIMAL",
+      "noisy_surface": "pi",
+      "prior_rejection_reason": "Rejected: possible English/common lexical form; context-dependent and unsafe as a global form mapping.",
+      "prior_review_records": [
+        {
+          "canonical_form": "po",
+          "category": "SPELLING_VARIATION",
+          "reason": "Rejected: possible English/common lexical form; context-dependent and unsafe as a global form mapping.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "pi": 13
+      },
+      "reference_aligned_support": 13,
+      "reference_consistency": "CONSISTENT",
+      "reference_targets": {
+        "po": 13
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "possible_valid_lexical_or_english_item",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": false,
+      "source_may_be_personal_name_or_acronym": false,
+      "source_may_be_valid_lexical_item": true,
+      "support": 13,
+      "unique_contexts": 13,
+      "unique_full_sentence_contexts": 13
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "pero": 31
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "pero",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "pro",
+      "case_insensitive_reference_target_set": [
+        "pero"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "category": "abbreviation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "INCLUDED_MAXIMAL",
+      "noisy_surface": "pro",
+      "prior_rejection_reason": "Rejected: possible English/common lexical form; context-dependent and unsafe as a global form mapping.",
+      "prior_review_records": [
+        {
+          "canonical_form": "pero",
+          "category": "ABBREVIATION",
+          "reason": "Rejected: possible English/common lexical form; context-dependent and unsafe as a global form mapping.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "pro": 31
+      },
+      "reference_aligned_support": 31,
+      "reference_consistency": "CONSISTENT",
+      "reference_targets": {
+        "pero": 31
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "possible_valid_lexical_or_english_item",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": false,
+      "source_may_be_personal_name_or_acronym": false,
+      "source_may_be_valid_lexical_item": true,
+      "support": 31,
+      "unique_contexts": 31,
+      "unique_full_sentence_contexts": 31
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "po": 10
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "po",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "pu",
+      "case_insensitive_reference_target_set": [
+        "po"
+      ],
+      "categories": [
+        "spelling_variation"
+      ],
+      "category": "spelling_variation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "INCLUDED_MAXIMAL",
+      "noisy_surface": "pu",
+      "prior_rejection_reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+      "prior_review_records": [
+        {
+          "canonical_form": "po",
+          "category": "SPELLING_VARIATION",
+          "reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "pu": 10
+      },
+      "reference_aligned_support": 10,
+      "reference_consistency": "CONSISTENT",
+      "reference_targets": {
+        "po": 10
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "source_in_runtime_vocabulary",
+        "possible_valid_lexical_or_english_item",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": true,
+      "source_may_be_personal_name_or_acronym": false,
+      "source_may_be_valid_lexical_item": true,
+      "support": 10,
+      "unique_contexts": 10,
+      "unique_full_sentence_contexts": 10
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "sa": 136
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "sa",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "s",
+      "case_insensitive_reference_target_set": [
+        "sa"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "category": "abbreviation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "INCLUDED_MAXIMAL",
+      "noisy_surface": "s",
+      "prior_rejection_reason": "Rejected: possible English/common lexical form; context-dependent and unsafe as a global form mapping.",
+      "prior_review_records": [
+        {
+          "canonical_form": "sa",
+          "category": "ABBREVIATION",
+          "reason": "Rejected: possible English/common lexical form; context-dependent and unsafe as a global form mapping.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "s": 136
+      },
+      "reference_aligned_support": 136,
+      "reference_consistency": "CONSISTENT",
+      "reference_targets": {
+        "sa": 136
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "possible_valid_lexical_or_english_item",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": false,
+      "source_may_be_personal_name_or_acronym": false,
+      "source_may_be_valid_lexical_item": true,
+      "support": 136,
+      "unique_contexts": 136,
+      "unique_full_sentence_contexts": 136
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "saan": 44
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "saan",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "san",
+      "case_insensitive_reference_target_set": [
+        "saan"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "category": "abbreviation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "INCLUDED_MAXIMAL",
+      "noisy_surface": "san",
+      "prior_rejection_reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+      "prior_review_records": [
+        {
+          "canonical_form": "saan",
+          "category": "ABBREVIATION",
+          "reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "san": 44
+      },
+      "reference_aligned_support": 44,
+      "reference_consistency": "CONSISTENT",
+      "reference_targets": {
+        "saan": 44
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "source_in_runtime_vocabulary",
+        "possible_valid_lexical_or_english_item",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": true,
+      "source_may_be_personal_name_or_acronym": false,
+      "source_may_be_valid_lexical_item": true,
+      "support": 44,
+      "unique_contexts": 44,
+      "unique_full_sentence_contexts": 44
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "pasensya": 1
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "pasensya",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "sensya",
+      "case_insensitive_reference_target_set": [
+        "pasensya"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "category": "abbreviation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "INCLUDED_MAXIMAL",
+      "noisy_surface": "sensya",
+      "prior_rejection_reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+      "prior_review_records": [
+        {
+          "canonical_form": "pasensya",
+          "category": "ABBREVIATION",
+          "reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "sensya": 1
+      },
+      "reference_aligned_support": 1,
+      "reference_consistency": "CONSISTENT",
+      "reference_targets": {
+        "pasensya": 1
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "source_in_runtime_vocabulary",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": true,
+      "source_may_be_personal_name_or_acronym": false,
+      "source_may_be_valid_lexical_item": true,
+      "support": 1,
+      "unique_contexts": 1,
+      "unique_full_sentence_contexts": 1
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "siya": 136
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "siya",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "sha",
+      "case_insensitive_reference_target_set": [
+        "siya"
+      ],
+      "categories": [
+        "spelling_variation"
+      ],
+      "category": "spelling_variation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "INCLUDED_MAXIMAL",
+      "noisy_surface": "sha",
+      "prior_rejection_reason": "Rejected: possible English/common lexical form; context-dependent and unsafe as a global form mapping.",
+      "prior_review_records": [
+        {
+          "canonical_form": "siya",
+          "category": "SPELLING_VARIATION",
+          "reason": "Rejected: possible English/common lexical form; context-dependent and unsafe as a global form mapping.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "sha": 136
+      },
+      "reference_aligned_support": 136,
+      "reference_consistency": "CONSISTENT",
+      "reference_targets": {
+        "siya": 136
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "possible_valid_lexical_or_english_item",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": false,
+      "source_may_be_personal_name_or_acronym": false,
+      "source_may_be_valid_lexical_item": true,
+      "support": 136,
+      "unique_contexts": 134,
+      "unique_full_sentence_contexts": 136
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "ito": 78
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "ito",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "toh",
+      "case_insensitive_reference_target_set": [
+        "ito"
+      ],
+      "categories": [
+        "spelling_variation"
+      ],
+      "category": "spelling_variation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "INCLUDED_MAXIMAL",
+      "noisy_surface": "toh",
+      "prior_rejection_reason": "Rejected: possible English/common lexical form; context-dependent and unsafe as a global form mapping.",
+      "prior_review_records": [
+        {
+          "canonical_form": "ito",
+          "category": "SPELLING_VARIATION",
+          "reason": "Rejected: possible English/common lexical form; context-dependent and unsafe as a global form mapping.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "toh": 78
+      },
+      "reference_aligned_support": 78,
+      "reference_consistency": "CONSISTENT",
+      "reference_targets": {
+        "ito": 78
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "possible_valid_lexical_or_english_item",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": false,
+      "source_may_be_personal_name_or_acronym": false,
+      "source_may_be_valid_lexical_item": true,
+      "support": 78,
+      "unique_contexts": 77,
+      "unique_full_sentence_contexts": 78
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "yung": 26
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "yung",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "ung",
+      "case_insensitive_reference_target_set": [
+        "yung"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "category": "abbreviation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "INCLUDED_MAXIMAL",
+      "noisy_surface": "ung",
+      "prior_rejection_reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+      "prior_review_records": [
+        {
+          "canonical_form": "yung",
+          "category": "ABBREVIATION",
+          "reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "ung": 26
+      },
+      "reference_aligned_support": 26,
+      "reference_consistency": "CONSISTENT",
+      "reference_targets": {
+        "yung": 26
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "source_in_runtime_vocabulary",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": true,
+      "source_may_be_personal_name_or_acronym": false,
+      "source_may_be_valid_lexical_item": true,
+      "support": 26,
+      "unique_contexts": 26,
+      "unique_full_sentence_contexts": 26
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "huwag": 5
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "huwag",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "wag",
+      "case_insensitive_reference_target_set": [
+        "huwag"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "category": "abbreviation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "INCLUDED_MAXIMAL",
+      "noisy_surface": "wag",
+      "prior_rejection_reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+      "prior_review_records": [
+        {
+          "canonical_form": "huwag",
+          "category": "ABBREVIATION",
+          "reason": "Rejected: source form is a valid item in the existing FILLY vocabulary; mapping could damage correct text.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "wag": 5
+      },
+      "reference_aligned_support": 5,
+      "reference_consistency": "CONSISTENT",
+      "reference_targets": {
+        "huwag": 5
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "source_in_runtime_vocabulary",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": true,
+      "source_may_be_personal_name_or_acronym": false,
+      "source_may_be_valid_lexical_item": true,
+      "support": 5,
+      "unique_contexts": 5,
+      "unique_full_sentence_contexts": 5
+    },
+    {
+      "already_covered_by_existing_curated_mapping": false,
+      "annotation_support": {
+        "siya": 128
+      },
+      "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+      "canonical_form": "siya",
+      "case_insensitive_collision_exists": true,
+      "case_insensitive_key": "xia",
+      "case_insensitive_reference_target_set": [
+        "siya"
+      ],
+      "categories": [
+        "spelling_variation"
+      ],
+      "category": "spelling_variation",
+      "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+      "exclusion_reasons": [],
+      "existing_curated_key_collision_exists_case_insensitive": false,
+      "existing_curated_target": "",
+      "mapping_status": "INCLUDED_MAXIMAL",
+      "noisy_surface": "xia",
+      "prior_rejection_reason": "Rejected: Xia is a known personal-name form; the lowercase tuning support does not justify a case-insensitive mapping that would rewrite proper names.",
+      "prior_review_records": [
+        {
+          "canonical_form": "siya",
+          "category": "SPELLING_VARIATION",
+          "reason": "Rejected: Xia is a known personal-name form; the lowercase tuning support does not justify a case-insensitive mapping that would rewrite proper names.",
+          "status": "REJECTED"
+        }
+      ],
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "raw_surface_variants": {
+        "xia": 128
+      },
+      "reference_aligned_support": 128,
+      "reference_consistency": "CONSISTENT",
+      "reference_targets": {
+        "siya": 128
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "possible_personal_name_or_acronym",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "source_in_runtime_vocabulary": false,
+      "source_may_be_personal_name_or_acronym": true,
+      "source_may_be_valid_lexical_item": false,
+      "support": 128,
+      "unique_contexts": 126,
+      "unique_full_sentence_contexts": 128
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "expected_workbook_sha256": "32200907035b037df6fa6e990686280301d51a95900c06120fc764cf1f4b387e",
+  "actual_workbook_sha256": "32200907035b037df6fa6e990686280301d51a95900c06120fc764cf1f4b387e",
+  "manifest_checks": {
+    "workbook_matches_expected": true,
+    "workbook_matches_manifest": true,
+    "audit_parquet_matches_manifest": true,
+    "audit_csv_matches_manifest": true,
+    "tag_distribution_matches_manifest": true,
+    "tag_noise_crosstab_matches_manifest": true,
+    "family_distribution_matches_manifest": true,
+    "distribution_json_matches_manifest": true,
+    "exclusions_csv_matches_manifest": true,
+    "sample_ids_json_matches_manifest": true
+  },
+  "source_hashes": {
+    "gold": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\adapter_v3\\local_evaluation_gold.parquet",
+      "exists": true,
+      "sha256": "fd3f72cb8bec6c4b05aa190ff9d548165bface1714051af6493150aaf8166176",
+      "manifest_sha256": "fd3f72cb8bec6c4b05aa190ff9d548165bface1714051af6493150aaf8166176",
+      "matches_manifest": true
+    },
+    "joined_predictions": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\final_results_20261126\\authoritative\\joined_row_level_predictions.parquet",
+      "exists": true,
+      "sha256": "e1ded04c8aecb269a9013962b5531ed09621182cc64a35776811d8e9367c65bd",
+      "manifest_sha256": "e1ded04c8aecb269a9013962b5531ed09621182cc64a35776811d8e9367c65bd",
+      "matches_manifest": true
+    },
+    "manual_corrected_reference_alignment": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\adapter_v3\\manual_extension_tag_alignment_reassessment_v2.csv",
+      "exists": true,
+      "sha256": "9a9b4d699a9a19305699c75473aad2d557ff24cfe5fe6fdfcabe3a35964852f7",
+      "manifest_sha256": "9a9b4d699a9a19305699c75473aad2d557ff24cfe5fe6fdfcabe3a35964852f7",
+      "matches_manifest": true
+    },
+    "registered_tag_ontology": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\training_bundles\\stage3_train_v2_20261119\\src\\filly_gec\\tagging\\balarila_registry.py",
+      "exists": true,
+      "sha256": "ed74685cfaa1f9dc52a111ca125e547c37edbb164c9812034138a80d1c414bcf",
+      "manifest_sha256": "ed74685cfaa1f9dc52a111ca125e547c37edbb164c9812034138a80d1c414bcf",
+      "matches_manifest": true
+    },
+    "prediction": {
+      "path": "C:\\Users\\admin\\Downloads\\stage3_predictions.parquet",
+      "exists": true,
+      "sha256": "8a6b70923f63c581cc0c547eddd1f9757a334073763a51b5dfaa4404a7d07b77",
+      "manifest_sha256": "8a6b70923f63c581cc0c547eddd1f9757a334073763a51b5dfaa4404a7d07b77",
+      "matches_manifest": true
+    }
+  },
+  "package_files": {
+    "FILLY_Human_Validation_v5_1000.xlsx": {
+      "exists": true,
+      "size_bytes": 121103,
+      "sha256": "32200907035b037df6fa6e990686280301d51a95900c06120fc764cf1f4b387e"
+    },
+    "FILLY_Human_Validation_v5_1000_Audit.parquet": {
+      "exists": true,
+      "size_bytes": 321941,
+      "sha256": "4d783cc806a4354c6ff0354cc923bd93f6a47f3a87e432732be00d460666bbe7"
+    },
+    "FILLY_Human_Validation_v5_1000_Audit.csv": {
+      "exists": true,
+      "size_bytes": 1035561,
+      "sha256": "33f2ddd05bcaee6da1da7154efd48f66497514294cbd6b7e7d5cb79b30986c28"
+    },
+    "FILLY_Human_Validation_v5_1000_Manifest.json": {
+      "exists": true,
+      "size_bytes": 65564,
+      "sha256": "8e0c52569c58ea7c46930596cf7d8405381c13f82f73e675f7f6dd47e01cd9e0"
+    },
+    "FILLY_Human_Validation_v5_1000_Tag_Distribution.csv": {
+      "exists": true,
+      "size_bytes": 6130,
+      "sha256": "f136d3b56ed172a664f9cad434f3f04f555bbf79ef63cf35d10afb255c7f4964"
+    },
+    "FILLY_Human_Validation_v5_1000_Tag_Noise_Crosstab.csv": {
+      "exists": true,
+      "size_bytes": 5142,
+      "sha256": "13a5595faa6ffe04f8a70c1f6414b982839981e43a61b5f28cca73d48ec9ea81"
+    },
+    "FILLY_Human_Validation_v5_1000_Family_Distribution.csv": {
+      "exists": true,
+      "size_bytes": 709,
+      "sha256": "eb34b8319ec83dd2f564fe57d8d346f1857428f1544c5008fddb96b7110c8603"
+    },
+    "FILLY_Human_Validation_v5_1000_Distribution.json": {
+      "exists": true,
+      "size_bytes": 26611,
+      "sha256": "0d912631f0ff6a6f976428099da36afe91607c8f94407bba13dd2c6bb3b6cfbe"
+    },
+    "FILLY_Human_Validation_Exclusions.csv": {
+      "exists": true,
+      "size_bytes": 40,
+      "sha256": "aa231db40ac5f6e7134b9141864251a526c26f2e2792a3360854b9b150285479"
+    },
+    "FILLY_Human_Validation_v5_1000_Sample_IDs.json": {
+      "exists": true,
+      "size_bytes": 41669,
+      "sha256": "032d68c94b0c7d3a1683c997be7c965516db9dbdc2480fab78003149964985f4"
+    },
+    "FILLY_HUMAN_VALIDATION_METHOD_UPDATE.md": {
+      "exists": true,
+      "size_bytes": 3250,
+      "sha256": "bdf27d20e19953a910338545d25b2b1d94eec06eafee6364f2a594266a00a76b"
+    },
+    "FILLY_HUMAN_VALIDATION_SAMPLE_JUSTIFICATION.md": {
+      "exists": true,
+      "size_bytes": 1478,
+      "sha256": "c9a1eec68f3e43220806513e44b5de37f9ce291218592423a5a6c951700484b2"
+    },
+    "FILLY_HUMAN_VALIDATION_REVIEW_RECORD.md": {
+      "exists": true,
+      "size_bytes": 2273,
+      "sha256": "b04aa3afa46da4cc3697b6b3aa01b69962916eaa68e348223ada8b3dfe507feb"
+    }
+  }
+}

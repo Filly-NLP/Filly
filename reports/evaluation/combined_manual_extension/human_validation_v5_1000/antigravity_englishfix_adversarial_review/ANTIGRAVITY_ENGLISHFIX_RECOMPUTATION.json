@@ -1,0 +1,477 @@
+{
+  "check1_surgicality": {
+    "orig_data_rows": 1000,
+    "rep_data_rows": 1000,
+    "unchanged_rows": 994,
+    "changed_excel_rows": [
+      85,
+      209,
+      566,
+      621,
+      681,
+      931
+    ],
+    "expected_changed_excel_rows": [
+      85,
+      209,
+      566,
+      621,
+      681,
+      931
+    ],
+    "exact_match": true
+  },
+  "check2_structure": {
+    "headers_exact": true,
+    "sheet_names": [
+      "FILLY System Validation",
+      "Instructions"
+    ],
+    "formulas_count": 0,
+    "reasonable_nonblank": 0,
+    "notes_nonblank": 0,
+    "hidden_sheets": [],
+    "hidden_cols": [],
+    "hidden_rows": [],
+    "defined_names": [],
+    "comments_count": 0,
+    "has_hidden_xml": false,
+    "leaked_tokens": [],
+    "dup_full_rows": 0,
+    "dup_raw": 0
+  },
+  "check3_noise": {
+    "Abbreviation": 333,
+    "Spelling Variation": 333,
+    "Slang": 334
+  },
+  "check4_source": {
+    "totals": {
+      "synthetic": 901,
+      "manual extension": 99
+    },
+    "by_noise_source": {
+      "Abbreviation|manual extension": 33,
+      "Abbreviation|synthetic": 300,
+      "Slang|manual extension": 33,
+      "Slang|synthetic": 301,
+      "Spelling Variation|manual extension": 33,
+      "Spelling Variation|synthetic": 300
+    }
+  },
+  "check5_to_9_pairs": [
+    {
+      "slot": "HV5-0084",
+      "excel_row": 85,
+      "audit_slot": "HV5-0084",
+      "audit_sample_id": "FILLY-SYN-03120",
+      "removed_id": "FILLY-SYN-05493",
+      "replacement_id": "FILLY-SYN-03120",
+      "in_frozen_9099": true,
+      "same_source": true,
+      "same_noise": true,
+      "same_family_set": true,
+      "same_ordered_tags": true,
+      "same_base_tags": true,
+      "wb_raw_eq_norm": true,
+      "wb_target_eq_norm": true,
+      "wb_output_eq_norm": true,
+      "s3_input_eq_cand_d": true,
+      "output_eq_raw_branch": true,
+      "output_eq_cand_d": false,
+      "output_eq_target": false,
+      "noise_type": "Spelling Variation",
+      "families": [
+        "pronoun"
+      ],
+      "removed_tags": [
+        "$REPLACE_niya"
+      ],
+      "replacement_tags": [
+        "$REPLACE_niya"
+      ],
+      "replacement_raw": "BINABANATAN ngayon nang bonggang-bongga ang aktres at matagumpay na negosyanteng si Neri Miranda dahil sa ibinigay nah tips sa mga kapwa siya nanay.",
+      "replacement_target": "BINABANATAN ngayon nang bonggang-bongga ang aktres at matagumpay na negosyanteng si Neri Miranda dahil sa ibinigay na tips sa mga kapwa niya nanay.",
+      "replacement_output": "BINABANATAN ngayon nang bonggang-bongga ang aktres at matagumpay na negosyanteng si Neri Miranda dahil sa ibinigay nah tips sa mga kapwa niya nanay."
+    },
+    {
+      "slot": "HV5-0208",
+      "excel_row": 209,
+      "audit_slot": "HV5-0208",
+      "audit_sample_id": "FILLY-SYN-06582",
+      "removed_id": "FILLY-SYN-05877",
+      "replacement_id": "FILLY-SYN-06582",
+      "in_frozen_9099": true,
+      "same_source": true,
+      "same_noise": true,
+      "same_family_set": true,
+      "same_ordered_tags": true,
+      "same_base_tags": true,
+      "wb_raw_eq_norm": true,
+      "wb_target_eq_norm": true,
+      "wb_output_eq_norm": true,
+      "s3_input_eq_cand_d": true,
+      "output_eq_raw_branch": false,
+      "output_eq_cand_d": false,
+      "output_eq_target": true,
+      "noise_type": "Spelling Variation",
+      "families": [
+        "enclitic"
+      ],
+      "removed_tags": [
+        "$REPLACE_rin"
+      ],
+      "replacement_tags": [
+        "$REPLACE_rin"
+      ],
+      "replacement_raw": "Sey ng nurse, grabe din ang pressure sa mga successful Filipino artists and personalities sa ibang bansa, na plage ring hinahanapan ng sablay at mali.",
+      "replacement_target": "Sey ng nurse, grabe rin ang pressure sa mga successful Filipino artists and personalities sa ibang bansa, na palagi ring hinahanapan ng sablay at mali.",
+      "replacement_output": "Sey ng nurse, grabe rin ang pressure sa mga successful Filipino artists and personalities sa ibang bansa, na palagi ring hinahanapan ng sablay at mali."
+    },
+    {
+      "slot": "HV5-0565",
+      "excel_row": 566,
+      "audit_slot": "HV5-0565",
+      "audit_sample_id": "FILLY-SYN-00662",
+      "removed_id": "FILLY-SYN-06185",
+      "replacement_id": "FILLY-SYN-00662",
+      "in_frozen_9099": true,
+      "same_source": true,
+      "same_noise": true,
+      "same_family_set": true,
+      "same_ordered_tags": true,
+      "same_base_tags": true,
+      "wb_raw_eq_norm": true,
+      "wb_target_eq_norm": true,
+      "wb_output_eq_norm": true,
+      "s3_input_eq_cand_d": true,
+      "output_eq_raw_branch": false,
+      "output_eq_cand_d": false,
+      "output_eq_target": false,
+      "noise_type": "Abbreviation",
+      "families": [
+        "morphology"
+      ],
+      "removed_tags": [
+        "$REPLACE_binibigyan"
+      ],
+      "replacement_tags": [
+        "$REPLACE_binibigyan"
+      ],
+      "replacement_raw": "Habang nagse-serve ng lunch para sa mga dumalo sa Senate hearing ay nahulicam si Sarah kung san bigay siya ng softdrinks at humingi pa siya ng isa para sa asawa.",
+      "replacement_target": "Habang nagse-serve ng lunch para sa mga dumalo sa Senate hearing ay nahulicam si Sarah kung saan binibigyan siya ng softdrinks at humingi pa siya ng isa para sa asawa.",
+      "replacement_output": "Habang nagse-serve ng lunch para sa mga dumalo sa Senate hearing ay nahulicam si Sarah kung saan nagbigay siya ng softdrinks at humingi pa siya ng isa para sa asawa."
+    },
+    {
+      "slot": "HV5-0620",
+      "excel_row": 621,
+      "audit_slot": "HV5-0620",
+      "audit_sample_id": "FILLY-SYN-04399",
+      "removed_id": "FILLY-SYN-05989",
+      "replacement_id": "FILLY-SYN-04399",
+      "in_frozen_9099": true,
+      "same_source": true,
+      "same_noise": true,
+      "same_family_set": true,
+      "same_ordered_tags": true,
+      "same_base_tags": true,
+      "wb_raw_eq_norm": true,
+      "wb_target_eq_norm": true,
+      "wb_output_eq_norm": true,
+      "s3_input_eq_cand_d": true,
+      "output_eq_raw_branch": false,
+      "output_eq_cand_d": false,
+      "output_eq_target": true,
+      "noise_type": "Slang",
+      "families": [
+        "morphology"
+      ],
+      "removed_tags": [
+        "$REPLACE_makikita"
+      ],
+      "replacement_tags": [
+        "$REPLACE_makikita"
+      ],
+      "replacement_raw": "Nag-share si Mama Loi sa kanyang Instagram page ng litrato nila ni Kris kung saan pinakita ang TV host na nakahiga sa kama habang ang bunsong anakis naman nitong si Bimby ay nagla-laptop.",
+      "replacement_target": "Nag-share si Mama Loi sa kanyang Instagram page ng litrato nila ni Kris kung saan makikita ang TV host na nakahiga sa kama habang ang bunsong anak naman nitong si Bimby ay nagla-laptop.",
+      "replacement_output": "Nag-share si Mama Loi sa kanyang Instagram page ng litrato nila ni Kris kung saan makikita ang TV host na nakahiga sa kama habang ang bunsong anak naman nitong si Bimby ay nagla-laptop."
+    },
+    {
+      "slot": "HV5-0680",
+      "excel_row": 681,
+      "audit_slot": "HV5-0680",
+      "audit_sample_id": "FILLY-SYN-04971",
+      "removed_id": "FILLY-SYN-05844",
+      "replacement_id": "FILLY-SYN-04971",
+      "in_frozen_9099": true,
+      "same_source": true,
+      "same_noise": true,
+      "same_family_set": true,
+      "same_ordered_tags": true,
+      "same_base_tags": true,
+      "wb_raw_eq_norm": true,
+      "wb_target_eq_norm": true,
+      "wb_output_eq_norm": true,
+      "s3_input_eq_cand_d": true,
+      "output_eq_raw_branch": false,
+      "output_eq_cand_d": false,
+      "output_eq_target": true,
+      "noise_type": "Spelling Variation",
+      "families": [
+        "missing_word"
+      ],
+      "removed_tags": [
+        "$APPEND_ng"
+      ],
+      "replacement_tags": [
+        "$APPEND_ng"
+      ],
+      "replacement_raw": "Ayon sa actor-politician, ihahain nea ang isang resolusyon ngayong araw, June 18, para paimbestigahan sa Senado ang umano’y “unnecessary at excessive force” ng mga miyembro PNP sa kanilang pagsisilbi ng arrest warrant.",
+      "replacement_target": "Ayon sa actor-politician, ihahain niya ang isang resolusyon ngayong araw, June 18, para paimbestigahan sa Senado ang umano’y “unnecessary at excessive force” ng mga miyembro ng PNP sa kanilang pagsisilbi ng arrest warrant.",
+      "replacement_output": "Ayon sa actor-politician, ihahain niya ang isang resolusyon ngayong araw, June 18, para paimbestigahan sa Senado ang umano’y “unnecessary at excessive force” ng mga miyembro ng PNP sa kanilang pagsisilbi ng arrest warrant."
+    },
+    {
+      "slot": "HV5-0930",
+      "excel_row": 931,
+      "audit_slot": "HV5-0930",
+      "audit_sample_id": "FILLY-SYN-07197",
+      "removed_id": "FILLY-SYN-07107",
+      "replacement_id": "FILLY-SYN-07197",
+      "in_frozen_9099": true,
+      "same_source": true,
+      "same_noise": true,
+      "same_family_set": true,
+      "same_ordered_tags": true,
+      "same_base_tags": true,
+      "wb_raw_eq_norm": true,
+      "wb_target_eq_norm": true,
+      "wb_output_eq_norm": true,
+      "s3_input_eq_cand_d": true,
+      "output_eq_raw_branch": false,
+      "output_eq_cand_d": false,
+      "output_eq_target": true,
+      "noise_type": "Spelling Variation",
+      "families": [
+        "casing"
+      ],
+      "removed_tags": [
+        "$TRANSFORM_CASE_CAPITAL"
+      ],
+      "replacement_tags": [
+        "$TRANSFORM_CASE_CAPITAL"
+      ],
+      "replacement_raw": "dagdag pa, hindi lang i2 usaping legal kundi personal din.",
+      "replacement_target": "Dagdag pa, hindi lang ito usaping legal kundi personal din.",
+      "replacement_output": "Dagdag pa, hindi lang ito usaping legal kundi personal din."
+    }
+  ],
+  "check15_near_duplicates": {
+    "replacement_checks": [
+      {
+        "replacement_id": "FILLY-SYN-03120",
+        "max_char_sim": 0.447,
+        "closest_char_id": "FILLY-SYN-04129",
+        "max_jaccard": 0.2222,
+        "closest_jac_id": "FILLY-SYN-01779"
+      },
+      {
+        "replacement_id": "FILLY-SYN-06582",
+        "max_char_sim": 0.4276,
+        "closest_char_id": "MANUAL_FILLY_ABB-0430",
+        "max_jaccard": 0.1795,
+        "closest_jac_id": "FILLY-SYN-05491"
+      },
+      {
+        "replacement_id": "FILLY-SYN-00662",
+        "max_char_sim": 0.4688,
+        "closest_char_id": "FILLY-SYN-06353",
+        "max_jaccard": 0.186,
+        "closest_jac_id": "FILLY-SYN-00314"
+      },
+      {
+        "replacement_id": "FILLY-SYN-04399",
+        "max_char_sim": 0.4765,
+        "closest_char_id": "FILLY-SYN-03179",
+        "max_jaccard": 0.2353,
+        "closest_jac_id": "FILLY-SYN-02962"
+      },
+      {
+        "replacement_id": "FILLY-SYN-04971",
+        "max_char_sim": 0.4239,
+        "closest_char_id": "FILLY-SYN-03394",
+        "max_jaccard": 0.1778,
+        "closest_jac_id": "FILLY-SYN-02901"
+      },
+      {
+        "replacement_id": "FILLY-SYN-07197",
+        "max_char_sim": 0.4545,
+        "closest_char_id": "FILLY-SYN-08126",
+        "max_jaccard": 0.1429,
+        "closest_jac_id": "FILLY-SYN-06294"
+      }
+    ],
+    "excluded_4445_vs_1308_char_sim": 0.9725,
+    "4445_raw": "Ipinagmamalaki pang sinabi ni Tulfo na kun dati ay binigyan lang sila ng pagkain at ferry tickets pauwi sa kanilang probinsya, aba ngayon ay mayroon pa silang cash.",
+    "1308_raw": "Ipinagmamalaki pang sinabi ni Tulfo na kung dati ay binibigyan lang sila nang pagkain at ferry tickets pauwi sa kanilang probinsya, aba ngayon ay meron pa silang cash."
+  },
+  "check17_deterministic_ranking": [
+    {
+      "slot": "HV5-0084",
+      "removed_id": "FILLY-SYN-05493",
+      "expected_replacement": "FILLY-SYN-03120",
+      "reproduced_rank1": "FILLY-SYN-03120",
+      "exact_match": true,
+      "pool_size": 150,
+      "min_len_delta": 0,
+      "min_delta_ties": 9,
+      "rank1_sha": "2403cf16b3326197239039e47a8e2eda5bb28e413430598730251b5d22e1b9d8"
+    },
+    {
+      "slot": "HV5-0208",
+      "removed_id": "FILLY-SYN-05877",
+      "expected_replacement": "FILLY-SYN-06582",
+      "reproduced_rank1": "FILLY-SYN-06582",
+      "exact_match": true,
+      "pool_size": 109,
+      "min_len_delta": 0,
+      "min_delta_ties": 4,
+      "rank1_sha": "8c6b71060cebe3a0fc6f816c452e48f5b616e46393d7d808dbc419a599f890a8"
+    },
+    {
+      "slot": "HV5-0565",
+      "removed_id": "FILLY-SYN-06185",
+      "expected_replacement": "FILLY-SYN-00662",
+      "reproduced_rank1": "FILLY-SYN-00662",
+      "exact_match": true,
+      "pool_size": 2,
+      "min_len_delta": 4,
+      "min_delta_ties": 2,
+      "rank1_sha": "4ad31f39d1730899517cb5c8089f8d836d7d9168b1f760310a3497b05502dc78"
+    },
+    {
+      "slot": "HV5-0620",
+      "removed_id": "FILLY-SYN-05989",
+      "expected_replacement": "FILLY-SYN-04399",
+      "reproduced_rank1": "FILLY-SYN-04399",
+      "exact_match": true,
+      "pool_size": 44,
+      "min_len_delta": 0,
+      "min_delta_ties": 6,
+      "rank1_sha": "483f6a939f58047881e94d386990d1bb95debf2916c28af986cd40dd6c12f8da"
+    },
+    {
+      "slot": "HV5-0680",
+      "removed_id": "FILLY-SYN-05844",
+      "expected_replacement": "FILLY-SYN-04971",
+      "reproduced_rank1": "FILLY-SYN-04971",
+      "exact_match": true,
+      "pool_size": 17,
+      "min_len_delta": 0,
+      "min_delta_ties": 1,
+      "rank1_sha": "786aad0e74e400b133bb5057868f55af28b5b44cb2505e5f36bc30ff44bb97bb"
+    },
+    {
+      "slot": "HV5-0930",
+      "removed_id": "FILLY-SYN-07107",
+      "expected_replacement": "FILLY-SYN-07197",
+      "reproduced_rank1": "FILLY-SYN-07197",
+      "exact_match": true,
+      "pool_size": 133,
+      "min_len_delta": 0,
+      "min_delta_ties": 2,
+      "rank1_sha": "3906e2dcd02ee736d16047567bc36ff920638999269fbf9ac11615efe9fef3e7"
+    }
+  ],
+  "check18_tag_coverage": {
+    "ontology": 39,
+    "supported": 30,
+    "represented": 30,
+    "tiers": {
+      "A_HIGH": {
+        "supported": 15,
+        "satisfied": 15
+      },
+      "B_MEDIUM": {
+        "supported": 11,
+        "satisfied": 11
+      },
+      "C_LOW": {
+        "supported": 4,
+        "satisfied": 4
+      },
+      "D_RARE": {
+        "supported": 0,
+        "satisfied": 0
+      },
+      "NO_POPULATION_SUPPORT": {
+        "supported": 9,
+        "satisfied": 9
+      }
+    }
+  },
+  "check19_tag_noise": {
+    "positive_soft_targets": 69,
+    "met_soft_targets": 69
+  },
+  "check20_family_coverage": {
+    "before": {
+      "morphology": 340,
+      "pronoun": 155,
+      "punctuation": 68,
+      "casing": 103,
+      "duplicate_word": 68,
+      "missing_word": 52,
+      "enclitic": 109,
+      "ng_nang": 80,
+      "space": 19,
+      "hyphen": 16
+    },
+    "after": {
+      "morphology": 340,
+      "pronoun": 155,
+      "punctuation": 68,
+      "casing": 103,
+      "duplicate_word": 68,
+      "missing_word": 52,
+      "enclitic": 109,
+      "ng_nang": 80,
+      "space": 19,
+      "hyphen": 16
+    },
+    "exact_unchanged": true
+  },
+  "check21_fallback_unresolved": {
+    "classes": {
+      "FALLBACK": 374,
+      "REGISTERED": 608,
+      "UNRESOLVED": 18
+    },
+    "fallback_containing": 392,
+    "unresolved_with_empty_family": 0
+  },
+  "check22_exclusions_csv": {
+    "count": 6,
+    "ids": [
+      "FILLY-SYN-05493",
+      "FILLY-SYN-05877",
+      "FILLY-SYN-06185",
+      "FILLY-SYN-05989",
+      "FILLY-SYN-05844",
+      "FILLY-SYN-07107"
+    ],
+    "reasons": [
+      "Raw Sentence exceeds 50% ordinary English lexical content under manuscript language eligibility rule"
+    ]
+  },
+  "check23_audit_sidecar": {
+    "unaffected_994_exact_match": true,
+    "unaffected_count": 994
+  },
+  "check24_manifest_versioning": {
+    "version": "EnglishFixed-v1",
+    "status": "ENGLISH_FIXED_INDEPENDENTLY_REVIEWED",
+    "supersedes_wb_sha": "32200907035b037df6fa6e990686280301d51a95900c06120fc764cf1f4b387e",
+    "repaired_wb_sha": "1257d2a48117d06e94ba1762a0b042123fde607e4b192b0b06fffc0bdefe3238",
+    "removed_ids_match": true
+  }
+}

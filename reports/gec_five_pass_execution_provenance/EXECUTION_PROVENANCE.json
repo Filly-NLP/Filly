@@ -1,0 +1,11 @@
+{
+  "status": "RECONSTRUCTED_FROM_CURRENT_SOURCE_AND_KNOWN_TWO_PREDICATE_EDITS",
+  "reconstructed_launched_sha256": "29d4c420c8b8474aec5936ea1b4059d678e13212651f8c22bf0459352f4d07df",
+  "delivered_harness_sha256": "5817be55a53e98fc2b34f3231e021552f8577c11b15a7663bc7715a6920e49b0",
+  "post_launch_edits": [
+    "Reuse predicate tightened from output100 to output100 AND label100",
+    "Fallback predicate follows tightened reuse gate"
+  ],
+  "effect_on_current_run": "NONE: observed output and label parity both100/100; both source versions select P1 reuse. Inference, fixed layout, decoder, thresholds and scoring inputs unchanged.",
+  "note": "Reconstructed source is labelled, not claimed to be a contemporaneous executed-byte snapshot."
+}

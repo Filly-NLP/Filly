@@ -1,0 +1,42 @@
+{
+  "verdict": "CURATED_MAPPING_SET_INVALID",
+  "review_scope": "Independent pre-Stage-3 review of the frozen curated mapping set only",
+  "mapping_set_sha256": "208bc74160bc97e070dedf8cb539617da7273b9186494c2b57591188286f02fb",
+  "mapping_set_sha256_definition": "SHA-256 of compact, key-sorted UTF-8 JSON for the full mapping_set_payload.json object",
+  "mapping_set_payload_file_sha256": "37e42214a51b92a8306436ad33fc81ab07299b1161b0b18f53af8757d1b97e52",
+  "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+  "reviewed_at": "2026-11-24",
+  "reviewer_findings": {
+    "verified": [
+      "Independently confirmed direct normalization-reference counts and category assignments from frozen gold_normalization_edits_json: nmn→naman 84/84 ABBREVIATION; nman→naman 84/84 ABBREVIATION; lht→lahat 29/29 ABBREVIATION; ksma→kasama 21/21 ABBREVIATION; cia→siya 136/136 SPELLING_VARIATION; nea→niya 136/136 SPELLING_VARIATION; nmen→namin 37/37 SPELLING_VARIATION; kci→kasi 40/40 SPELLING_VARIATION.",
+      "Accepted mapping forms are absent from the current normalizer vocabulary and runtime curated mapping dictionary.",
+      "The frozen Strong candidate outputs retain the accepted source forms; no new Stage 3 candidate scores were used for this review.",
+      "The accepted forms also have entries in existing FILLY curated colloquial or training-pair resources, which is useful external support but does not remove case-collision risk."
+    ],
+    "required_revisions": [
+      {
+        "mapping": "nmn→naman",
+        "reason": "The existing curated matcher is case-insensitive and casefolded. It will rewrite valid uppercase NMN to NAMAN. NMN is a used name for nicotinamide mononucleotide and appears in supplement product labels; the frozen tuning evidence contains only lowercase nmn and provides no uppercase safety evidence. This is a material collision for a general Filipino text normalizer under the handoff's low-risk admission rule.",
+        "recommended_action": "Exclude nmn from this mapping set unless the existing pathway already prevents uppercase acronym matches."
+      },
+      {
+        "mapping": "ksma→kasama",
+        "reason": "The inventory currently records could_be_proper_noun_or_acronym=false, but KSMA is an FCC-licensed radio call sign. This risk flag is factually incomplete. The call sign appears geographically niche and is less likely to occur in Filipino text than NMN or KCI; the mapping may remain only if the revised inventory marks the collision and records the domain-likelihood rationale.",
+        "recommended_action": "Set acronym/proper-name risk to true and document the low likelihood rationale; do not add case-sensitive or context-specific behavior."
+      }
+    ],
+    "case_insensitive_behavior_evidence": "backend/app/services/normalizer.py compiles curated mappings with re.IGNORECASE and normalizes lookup keys with casefold().",
+    "no_new_stage3_scores_used": true,
+    "test_v2_accessed": false
+  },
+  "external_reference_evidence": [
+    {
+      "claim": "NIH Office of Dietary Supplements label record uses NMN for nicotinamide mononucleotide in a supplement product.",
+      "url": "https://dsld.od.nih.gov/label/268378"
+    },
+    {
+      "claim": "FCC public notice lists KSMA as a station call sign.",
+      "url": "https://docs.fcc.gov/public/attachments/DOC-367278A1.pdf"
+    }
+  ]
+}

@@ -1,0 +1,535 @@
+{
+  "B": {
+    "selected_automatic_confidence_distribution": {
+      "dld=1;margin=10": 1,
+      "dld=1;margin=11": 1,
+      "dld=1;margin=3": 209,
+      "dld=1;margin=4": 30,
+      "dld=1;margin=5": 30,
+      "dld=1;margin=6": 6,
+      "dld=1;margin=7": 9,
+      "dld=1;margin=8": 1,
+      "dld=1;margin=9": 8,
+      "dld=1;margin=none": 1442,
+      "dld=2;margin=10": 1,
+      "dld=2;margin=3": 41,
+      "dld=2;margin=4": 25,
+      "dld=2;margin=5": 13,
+      "dld=2;margin=6": 7,
+      "dld=2;margin=7": 21,
+      "dld=2;margin=8": 9,
+      "dld=2;margin=9": 1,
+      "dld=2;margin=none": 128
+    },
+    "sentences_with_more_than_one_eligible_automatic": 325,
+    "suppressed_automatic_corrections": 399
+  },
+  "C": {
+    "hits_from_previously_rejected_or_risky_mappings": 4513,
+    "hits_from_previously_reviewed_safe_mappings": 87,
+    "mapping_hit_counts": {
+      "22o": 5,
+      "2luyan": 3,
+      "abutn": 1,
+      "aku": 20,
+      "andito": 2,
+      "anq": 136,
+      "antayin": 2,
+      "ante": 2,
+      "aq": 27,
+      "b": 25,
+      "bahai": 10,
+      "bat": 11,
+      "bcos": 1,
+      "bgay": 5,
+      "bgyo": 3,
+      "bhay": 9,
+      "bk8": 26,
+      "bka": 5,
+      "bkt": 11,
+      "bohai": 23,
+      "bqyo": 6,
+      "bsta": 2,
+      "bwat": 4,
+      "c": 140,
+      "c0ntr0l": 1,
+      "cgro": 2,
+      "cguro": 9,
+      "cia": 134,
+      "cla": 100,
+      "cmula": 4,
+      "cnabi": 34,
+      "cno": 6,
+      "cnu": 3,
+      "d2": 35,
+      "da": 30,
+      "dahel": 136,
+      "dahl": 85,
+      "dat": 10,
+      "dhil": 76,
+      "dn": 36,
+      "don": 11,
+      "drtso": 1,
+      "ds": 3,
+      "dsurv": 1,
+      "dto": 7,
+      "dyn": 6,
+      "ea": 7,
+      "eka": 4,
+      "f0r": 11,
+      "frm": 1,
+      "galeng": 4,
+      "gang": 24,
+      "gano": 1,
+      "ganto": 1,
+      "gege": 1,
+      "ggwin": 6,
+      "gnagawa": 2,
+      "gnawa": 4,
+      "gud": 3,
+      "gus2": 12,
+      "gwa": 2,
+      "habng": 26,
+      "hangn": 1,
+      "hnggng": 16,
+      "hwag": 1,
+      "i2": 136,
+      "inet": 2,
+      "iniicp": 3,
+      "insan": 1,
+      "jn": 4,
+      "kailngan": 5,
+      "kala": 2,
+      "kau": 8,
+      "kaw": 2,
+      "kc": 75,
+      "kci": 40,
+      "kelan": 6,
+      "kelangan": 9,
+      "kesa": 15,
+      "khit": 14,
+      "kme": 22,
+      "kmi": 19,
+      "kng": 89,
+      "ksma": 21,
+      "kun": 83,
+      "kya": 33,
+      "kyut": 1,
+      "la": 40,
+      "la2ki": 15,
+      "lage": 4,
+      "lam": 10,
+      "langs": 57,
+      "laru": 1,
+      "lht": 29,
+      "lng": 45,
+      "m": 60,
+      "m0rning": 1,
+      "mageng": 27,
+      "maherap": 3,
+      "mejo": 3,
+      "meron": 48,
+      "mganda": 1,
+      "mggwa": 1,
+      "mging": 10,
+      "mgkr0n": 10,
+      "mgsalita": 2,
+      "mhal": 1,
+      "mlaki": 3,
+      "mlapit": 3,
+      "mn": 7,
+      "morng": 2,
+      "mrami": 15,
+      "ms": 33,
+      "msma": 1,
+      "mu": 36,
+      "mwalan": 1,
+      "mwla": 2,
+      "nagppakita": 1,
+      "nakkita": 4,
+      "nakwento": 2,
+      "namn": 20,
+      "nandun": 4,
+      "nangya2ri": 2,
+      "naten": 5,
+      "nd": 97,
+      "nea": 136,
+      "ngaun": 81,
+      "ngyari": 5,
+      "ngyri": 7,
+      "ngyun": 79,
+      "ngyyri": 1,
+      "nhak": 30,
+      "nhay": 14,
+      "nio": 2,
+      "nkraang": 4,
+      "nku": 1,
+      "nl": 52,
+      "nla": 39,
+      "nman": 84,
+      "nmang": 7,
+      "nmen": 37,
+      "nmn": 84,
+      "non": 16,
+      "nsa": 12,
+      "nsabi": 1,
+      "ntin": 4,
+      "nttwa": 1,
+      "nwln": 2,
+      "nya": 151,
+      "nyan": 2,
+      "nyo": 10,
+      "nyu": 2,
+      "pag": 75,
+      "pano": 9,
+      "pi": 14,
+      "pla": 5,
+      "plage": 7,
+      "pmilya": 21,
+      "pmlya": 8,
+      "poe": 33,
+      "pra": 72,
+      "prang": 6,
+      "prng": 4,
+      "pro": 32,
+      "pu": 10,
+      "rap": 7,
+      "s": 142,
+      "saet": 4,
+      "san": 59,
+      "savi": 11,
+      "sayu": 1,
+      "sbihin": 2,
+      "sensya": 1,
+      "sgnal": 1,
+      "sha": 134,
+      "skul": 1,
+      "smahan": 2,
+      "sna": 5,
+      "snsabi": 1,
+      "sofer": 8,
+      "su2nod": 7,
+      "tas": 3,
+      "tau": 3,
+      "tayu": 4,
+      "teu": 2,
+      "tkot": 1,
+      "tlg": 17,
+      "tlga": 17,
+      "tluyan": 1,
+      "toh": 78,
+      "tong": 14,
+      "tulongan": 1,
+      "ty0": 2,
+      "uag": 2,
+      "ult": 2,
+      "un": 7,
+      "ung": 26,
+      "ur": 1,
+      "usto": 8,
+      "wag": 24,
+      "walng": 17,
+      "wla": 15,
+      "xa": 136,
+      "xabi": 6,
+      "xia": 128,
+      "yaan": 2,
+      "yn": 5
+    },
+    "maximal_mapping_hits": 4600
+  },
+  "D": {
+    "automatic_beat_curated": 0,
+    "curated_beat_automatic": 1115,
+    "selected_automatic_confidence_distribution": {
+      "dld=1;margin=3": 13,
+      "dld=1;margin=4": 3,
+      "dld=1;margin=5": 4,
+      "dld=1;margin=7": 6,
+      "dld=1;margin=9": 1,
+      "dld=1;margin=none": 300,
+      "dld=2;margin=3": 7,
+      "dld=2;margin=4": 4,
+      "dld=2;margin=5": 3,
+      "dld=2;margin=6": 2,
+      "dld=2;margin=7": 4,
+      "dld=2;margin=8": 2,
+      "dld=2;margin=none": 28
+    },
+    "sentences_with_more_than_one_total_eligible_operation": 1474,
+    "suppressed_total_operations": 1812
+  },
+  "candidate_summaries": {
+    "candidate_A_reviewed_curated_strong": {
+      "automatic_operations": 2382,
+      "by_noise_type": {
+        "ABBREVIATION": {
+          "automatic_operations": 747,
+          "curated_operations": 106,
+          "operations": 853,
+          "rows": 2733
+        },
+        "SLANG": {
+          "automatic_operations": 458,
+          "curated_operations": 2365,
+          "operations": 2823,
+          "rows": 2733
+        },
+        "SPELLING_VARIATION": {
+          "automatic_operations": 1177,
+          "curated_operations": 79,
+          "operations": 1256,
+          "rows": 2733
+        }
+      },
+      "changed_sentences": 4117,
+      "changed_tokens": 4932,
+      "curated_operations": 2550,
+      "exactly_one_operation": 3434,
+      "more_than_one_operation": 683,
+      "operation_count_distribution": {
+        "0": 4082,
+        "1": 3434,
+        "2": 581,
+        "3": 85,
+        "4": 12,
+        "5": 3,
+        "9": 2
+      },
+      "rows": 8199,
+      "zero_operations": 4082
+    },
+    "candidate_B_strong_one_auto_per_sentence": {
+      "automatic_operations": 1983,
+      "by_noise_type": {
+        "ABBREVIATION": {
+          "automatic_operations": 613,
+          "curated_operations": 56,
+          "operations": 669,
+          "rows": 2733
+        },
+        "SLANG": {
+          "automatic_operations": 395,
+          "curated_operations": 2365,
+          "operations": 2760,
+          "rows": 2733
+        },
+        "SPELLING_VARIATION": {
+          "automatic_operations": 975,
+          "curated_operations": 42,
+          "operations": 1017,
+          "rows": 2733
+        }
+      },
+      "changed_sentences": 4051,
+      "changed_tokens": 4446,
+      "curated_operations": 2463,
+      "exactly_one_operation": 3660,
+      "more_than_one_operation": 391,
+      "operation_count_distribution": {
+        "0": 4148,
+        "1": 3660,
+        "2": 387,
+        "3": 4
+      },
+      "rows": 8199,
+      "zero_operations": 4148
+    },
+    "candidate_C_strong_maximal_curated": {
+      "automatic_operations": 1781,
+      "by_noise_type": {
+        "ABBREVIATION": {
+          "automatic_operations": 609,
+          "curated_operations": 2082,
+          "operations": 2691,
+          "rows": 2733
+        },
+        "SLANG": {
+          "automatic_operations": 454,
+          "curated_operations": 2493,
+          "operations": 2947,
+          "rows": 2733
+        },
+        "SPELLING_VARIATION": {
+          "automatic_operations": 718,
+          "curated_operations": 2488,
+          "operations": 3206,
+          "rows": 2733
+        }
+      },
+      "changed_sentences": 7032,
+      "changed_tokens": 8892,
+      "curated_operations": 7063,
+      "exactly_one_operation": 5558,
+      "more_than_one_operation": 1474,
+      "operation_count_distribution": {
+        "0": 1167,
+        "1": 5558,
+        "2": 1214,
+        "3": 210,
+        "4": 37,
+        "5": 7,
+        "6": 2,
+        "7": 2,
+        "9": 1,
+        "10": 1
+      },
+      "rows": 8199,
+      "zero_operations": 1167
+    },
+    "candidate_D_maximal_curated_one_total_per_sentence": {
+      "automatic_operations": 377,
+      "by_noise_type": {
+        "ABBREVIATION": {
+          "automatic_operations": 145,
+          "curated_operations": 1950,
+          "operations": 2095,
+          "rows": 2733
+        },
+        "SLANG": {
+          "automatic_operations": 47,
+          "curated_operations": 2353,
+          "operations": 2400,
+          "rows": 2733
+        },
+        "SPELLING_VARIATION": {
+          "automatic_operations": 185,
+          "curated_operations": 2352,
+          "operations": 2537,
+          "rows": 2733
+        }
+      },
+      "changed_sentences": 7032,
+      "changed_tokens": 7077,
+      "curated_operations": 6655,
+      "exactly_one_operation": 7032,
+      "more_than_one_operation": 0,
+      "operation_count_distribution": {
+        "0": 1167,
+        "1": 7032
+      },
+      "rows": 8199,
+      "zero_operations": 1167
+    }
+  },
+  "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+  "operation_count_distribution": [
+    {
+      "candidate_name": "candidate_A_reviewed_curated_strong",
+      "operation_count": 0,
+      "sentences": 4082
+    },
+    {
+      "candidate_name": "candidate_A_reviewed_curated_strong",
+      "operation_count": 1,
+      "sentences": 3434
+    },
+    {
+      "candidate_name": "candidate_A_reviewed_curated_strong",
+      "operation_count": 2,
+      "sentences": 581
+    },
+    {
+      "candidate_name": "candidate_A_reviewed_curated_strong",
+      "operation_count": 3,
+      "sentences": 85
+    },
+    {
+      "candidate_name": "candidate_A_reviewed_curated_strong",
+      "operation_count": 4,
+      "sentences": 12
+    },
+    {
+      "candidate_name": "candidate_A_reviewed_curated_strong",
+      "operation_count": 5,
+      "sentences": 3
+    },
+    {
+      "candidate_name": "candidate_A_reviewed_curated_strong",
+      "operation_count": 9,
+      "sentences": 2
+    },
+    {
+      "candidate_name": "candidate_B_strong_one_auto_per_sentence",
+      "operation_count": 0,
+      "sentences": 4148
+    },
+    {
+      "candidate_name": "candidate_B_strong_one_auto_per_sentence",
+      "operation_count": 1,
+      "sentences": 3660
+    },
+    {
+      "candidate_name": "candidate_B_strong_one_auto_per_sentence",
+      "operation_count": 2,
+      "sentences": 387
+    },
+    {
+      "candidate_name": "candidate_B_strong_one_auto_per_sentence",
+      "operation_count": 3,
+      "sentences": 4
+    },
+    {
+      "candidate_name": "candidate_C_strong_maximal_curated",
+      "operation_count": 0,
+      "sentences": 1167
+    },
+    {
+      "candidate_name": "candidate_C_strong_maximal_curated",
+      "operation_count": 1,
+      "sentences": 5558
+    },
+    {
+      "candidate_name": "candidate_C_strong_maximal_curated",
+      "operation_count": 2,
+      "sentences": 1214
+    },
+    {
+      "candidate_name": "candidate_C_strong_maximal_curated",
+      "operation_count": 3,
+      "sentences": 210
+    },
+    {
+      "candidate_name": "candidate_C_strong_maximal_curated",
+      "operation_count": 4,
+      "sentences": 37
+    },
+    {
+      "candidate_name": "candidate_C_strong_maximal_curated",
+      "operation_count": 5,
+      "sentences": 7
+    },
+    {
+      "candidate_name": "candidate_C_strong_maximal_curated",
+      "operation_count": 6,
+      "sentences": 2
+    },
+    {
+      "candidate_name": "candidate_C_strong_maximal_curated",
+      "operation_count": 7,
+      "sentences": 2
+    },
+    {
+      "candidate_name": "candidate_C_strong_maximal_curated",
+      "operation_count": 9,
+      "sentences": 1
+    },
+    {
+      "candidate_name": "candidate_C_strong_maximal_curated",
+      "operation_count": 10,
+      "sentences": 1
+    },
+    {
+      "candidate_name": "candidate_D_maximal_curated_one_total_per_sentence",
+      "operation_count": 0,
+      "sentences": 1167
+    },
+    {
+      "candidate_name": "candidate_D_maximal_curated_one_total_per_sentence",
+      "operation_count": 1,
+      "sentences": 7032
+    }
+  ],
+  "operation_count_distribution_rows": 23,
+  "scope": "normalizer_only_pre_stage3"
+}

@@ -1,4 +1,4 @@
-import test from 'node:test'
+﻿import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { deriveResolvedOutput, normalizeSuggestions, segmentText } from '../src/suggestions.js'
@@ -49,8 +49,8 @@ test('source labels preserve actual combined provenance', () => {
 test('output export and rendering share resolved state, highlights and scrolling are wired', () => {
   const app = readFileSync(new URL('../src/fillyApp.js', import.meta.url), 'utf8')
   const css = readFileSync(new URL('../src/index.css', import.meta.url), 'utf8')
-  assert.match(app, /escH\(resolvedOutputText\)/)
-  assert.match(app, /currentAnalysisText === editor.value \? resolvedOutputText : ''/)
+  assert.match(app, /corrected_text: resolvedOutputText/)
+  assert.match(app, /return analysisUiState.result \? resolvedOutputText : ''/)
   assert.equal((app.match(/const text\s*=\s*getOutputPlainText\(\)/g) || []).length, 2)
   assert.match(app, /suggestion.status !== 'pending'/)
   assert.match(app, /span.classList.toggle\('selected'/)

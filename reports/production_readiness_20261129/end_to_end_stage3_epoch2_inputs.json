@@ -1,0 +1,1412 @@
+{
+  "rows": [
+    {
+      "frozen_normalized_text": "Bilib ako ako sa galing ng atabs.",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 4,
+        "kind": "CURATED",
+        "replacement": "Bilib",
+        "source": "Elib",
+        "start": 0
+      },
+      "primary_noise_type": "SLANG",
+      "raw_input": "Elib ako ako sa galing ng atabs.",
+      "sample_id": "MANUAL_FILLY_SLG-0133",
+      "source_gec_error_family": "Duplicate words",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Duplicate words"
+    },
+    {
+      "frozen_normalized_text": "Sinabi ng mga bisita na bonggach ang handa sa pagdiriwang ng paaralan ni Carlo. Nagdala si Nina ng tubig tubig para sa paglalakbay.",
+      "frozen_operation": null,
+      "primary_noise_type": "SPELLING_VARIATION",
+      "raw_input": "Sinabi ng mga bisita na bonggach ang handa sa pagdiriwang ng paaralan ni Carlo. Nagdala si Nina ng tubig tubig para sa paglalakbay.",
+      "sample_id": "MANUAL_FILLY_SPV-0428",
+      "source_gec_error_family": "Duplicate words",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Duplicate words"
+    },
+    {
+      "frozen_normalized_text": "Inihanda ang mga mga dahon ng saging bgo ibalot ang bagong lutong suman.",
+      "frozen_operation": null,
+      "primary_noise_type": "ABBREVIATION",
+      "raw_input": "Inihanda ang mga mga dahon ng saging bgo ibalot ang bagong lutong suman.",
+      "sample_id": "MANUAL_FILLY_ABB-0443",
+      "source_gec_error_family": "Duplicate words",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Duplicate words"
+    },
+    {
+      "frozen_normalized_text": "Jusko, huwag mong itapon ang ang susi!",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 10,
+        "kind": "CURATED",
+        "replacement": "huwag",
+        "source": "wag",
+        "start": 7
+      },
+      "primary_noise_type": "ABBREVIATION",
+      "raw_input": "Jusko, wag mong itapon ang ang susi!",
+      "sample_id": "MANUAL_FILLY_ABB-0421",
+      "source_gec_error_family": "Duplicate words",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Duplicate words"
+    },
+    {
+      "frozen_normalized_text": "Nagkwento si kumare ng ng nakakatawang chika.",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 17,
+        "kind": "CURATED",
+        "replacement": "kumare",
+        "source": "mars",
+        "start": 13
+      },
+      "primary_noise_type": "SLANG",
+      "raw_input": "Nagkwento si mars ng ng nakakatawang chika.",
+      "sample_id": "MANUAL_FILLY_SLG-0135",
+      "source_gec_error_family": "Duplicate words",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Duplicate words"
+    },
+    {
+      "frozen_normalized_text": "Hindi nakapunta si Carlo kase umulan nang malakas. Nagpunta Ako sa palengke kahapon.",
+      "frozen_operation": null,
+      "primary_noise_type": "SPELLING_VARIATION",
+      "raw_input": "Hindi nakapunta si Carlo kase umulan nang malakas. Nagpunta Ako sa palengke kahapon.",
+      "sample_id": "MANUAL_FILLY_SPV-0526",
+      "source_gec_error_family": "Improper word casing",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Improper word casing"
+    },
+    {
+      "frozen_normalized_text": "Talo ang Ekalal sa Larong basketball.",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 5,
+        "kind": "CURATED",
+        "replacement": "Talo",
+        "source": "Olats",
+        "start": 0
+      },
+      "primary_noise_type": "SLANG",
+      "raw_input": "Olats ang Ekalal sa Larong basketball.",
+      "sample_id": "MANUAL_FILLY_SLG-0220",
+      "source_gec_error_family": "Improper word casing",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Improper word casing"
+    },
+    {
+      "frozen_normalized_text": "Nagtanong si Nina kung “sino” ang nanalo sa paligsahan. dumating si Ben nang maaga sa paaralan.",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 31,
+        "kind": "CURATED",
+        "replacement": "sino",
+        "source": "sinetch",
+        "start": 24
+      },
+      "primary_noise_type": "SPELLING_VARIATION",
+      "raw_input": "Nagtanong si Nina kung “sinetch” ang nanalo sa paligsahan. dumating si Ben nang maaga sa paaralan.",
+      "sample_id": "MANUAL_FILLY_SPV-0518",
+      "source_gec_error_family": "Improper word casing",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Improper word casing"
+    },
+    {
+      "frozen_normalized_text": "bumukas ang paliparan ngyn matapos ang pagkukumpuni.",
+      "frozen_operation": null,
+      "primary_noise_type": "ABBREVIATION",
+      "raw_input": "bumukas ang paliparan ngyn matapos ang pagkukumpuni.",
+      "sample_id": "MANUAL_FILLY_ABB-0511",
+      "source_gec_error_family": "Improper word casing",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Improper word casing"
+    },
+    {
+      "frozen_normalized_text": "Hindi nakapunta si Ella kase umulan nang malakas. Naglaro ang mga bata sa Bakuran matapos ang klase.",
+      "frozen_operation": null,
+      "primary_noise_type": "SPELLING_VARIATION",
+      "raw_input": "Hindi nakapunta si Ella kase umulan nang malakas. Naglaro ang mga bata sa Bakuran matapos ang klase.",
+      "sample_id": "MANUAL_FILLY_SPV-0540",
+      "source_gec_error_family": "Improper word casing",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Improper word casing"
+    },
+    {
+      "frozen_normalized_text": "Nag-tsibog kami masarap na pares kagabi.",
+      "frozen_operation": null,
+      "primary_noise_type": "SLANG",
+      "raw_input": "Nag-tsibog kami masarap na pares kagabi.",
+      "sample_id": "MANUAL_FILLY_SLG-0246",
+      "source_gec_error_family": "Missing words",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Missing words"
+    },
+    {
+      "frozen_normalized_text": "Tiwala si Maya matatapos ang likha ngyn.",
+      "frozen_operation": null,
+      "primary_noise_type": "ABBREVIATION",
+      "raw_input": "Tiwala si Maya matatapos ang likha ngyn.",
+      "sample_id": "MANUAL_FILLY_ABB-0559",
+      "source_gec_error_family": "Missing words",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Missing words"
+    },
+    {
+      "frozen_normalized_text": "Nalaman namin nagsimula na ang pag-ukit sa malaking kahoy sa tabing-ilog, kaya ngyn ay dadalaw kami sa pagawaan upang makita ang proseso bago matapos ang palabas sa plaza.",
+      "frozen_operation": null,
+      "primary_noise_type": "ABBREVIATION",
+      "raw_input": "Nalaman namin nagsimula na ang pag-ukit sa malaking kahoy sa tabing-ilog, kaya ngyn ay dadalaw kami sa pagawaan upang makita ang proseso bago matapos ang palabas sa plaza.",
+      "sample_id": "MANUAL_FILLY_ABB-0550",
+      "source_gec_error_family": "Missing words",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Missing words"
+    },
+    {
+      "frozen_normalized_text": "Yamanin ang pamilya bagong kaklase namin.",
+      "frozen_operation": null,
+      "primary_noise_type": "SLANG",
+      "raw_input": "Yamanin ang pamilya bagong kaklase namin.",
+      "sample_id": "MANUAL_FILLY_SLG-0260",
+      "source_gec_error_family": "Missing words",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Missing words"
+    },
+    {
+      "frozen_normalized_text": "Tinanong ni Ella kung anes ang kailangan para matapos ang gawain. Nagdala si Paolo kagamitan para sa programa.",
+      "frozen_operation": null,
+      "primary_noise_type": "SPELLING_VARIATION",
+      "raw_input": "Tinanong ni Ella kung anes ang kailangan para matapos ang gawain. Nagdala si Paolo kagamitan para sa programa.",
+      "sample_id": "MANUAL_FILLY_SPV-0558",
+      "source_gec_error_family": "Missing words",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Missing words"
+    },
+    {
+      "frozen_normalized_text": "Paalala ni Carlo sa kaibigan niya, “weyt ka muna rito habang kinukuha ko ang susi.” Kanina, sasagot si Ben sa tanong ng guro.",
+      "frozen_operation": null,
+      "primary_noise_type": "SPELLING_VARIATION",
+      "raw_input": "Paalala ni Carlo sa kaibigan niya, “weyt ka muna rito habang kinukuha ko ang susi.” Kanina, sasagot si Ben sa tanong ng guro.",
+      "sample_id": "MANUAL_FILLY_SPV-0456",
+      "source_gec_error_family": "Morphological errors",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Morphological errors"
+    },
+    {
+      "frozen_normalized_text": "Yong nagtahi ni Lola sa manggas ay napunit matapos ang palaro.",
+      "frozen_operation": null,
+      "primary_noise_type": "ABBREVIATION",
+      "raw_input": "Yong nagtahi ni Lola sa manggas ay napunit matapos ang palaro.",
+      "sample_id": "MANUAL_FILLY_ABB-0454",
+      "source_gec_error_family": "Morphological errors",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Morphological errors"
+    },
+    {
+      "frozen_normalized_text": "Nabanggit ng guro kay Carlo na ang lalaki na sumali sa paligsahan ay mahusay kumanta. Dumating pa lamang si Ben nang magsimula ang pulong.",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 41,
+        "kind": "CURATED",
+        "replacement": "lalaki",
+        "source": "ekalal",
+        "start": 35
+      },
+      "primary_noise_type": "SPELLING_VARIATION",
+      "raw_input": "Nabanggit ng guro kay Carlo na ang ekalal na sumali sa paligsahan ay mahusay kumanta. Dumating pa lamang si Ben nang magsimula ang pulong.",
+      "sample_id": "MANUAL_FILLY_SPV-0478",
+      "source_gec_error_family": "Morphological errors",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Morphological errors"
+    },
+    {
+      "frozen_normalized_text": "Nagtawa nang malakas si bakla sa charot niya.",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 29,
+        "kind": "CURATED",
+        "replacement": "bakla",
+        "source": "accla",
+        "start": 24
+      },
+      "primary_noise_type": "SLANG",
+      "raw_input": "Nagtawa nang malakas si accla sa charot niya.",
+      "sample_id": "MANUAL_FILLY_SLG-0167",
+      "source_gec_error_family": "Morphological errors",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Morphological errors"
+    },
+    {
+      "frozen_normalized_text": "No'ng umaga, bibili si Gana ng luya.",
+      "frozen_operation": {
+        "confidence": {
+          "best_dld": 1,
+          "best_rule_weight": 0.043233082706766915,
+          "candidate_count": 1,
+          "margin": null
+        },
+        "end": 26,
+        "kind": "AUTO_NGRAM",
+        "replacement": "Gana",
+        "source": "Ana",
+        "start": 23
+      },
+      "primary_noise_type": "ABBREVIATION",
+      "raw_input": "No'ng umaga, bibili si Ana ng luya.",
+      "sample_id": "MANUAL_FILLY_ABB-0458",
+      "source_gec_error_family": "Morphological errors",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Morphological errors"
+    },
+    {
+      "frozen_normalized_text": "Ganoon niya magpalaki ng naka-naka niya.",
+      "frozen_operation": null,
+      "primary_noise_type": "SLANG",
+      "raw_input": "Ganoon niya magpalaki ng naka-naka niya.",
+      "sample_id": "MANUAL_FILLY_SLG-0283",
+      "source_gec_error_family": "Wrong use of ang/ng pronouns",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Wrong use of ang/ng pronouns"
+    },
+    {
+      "frozen_normalized_text": "Sinabi ni Ella na hindi siya sasama sa lakad. Si Mara ang naghanda ng pagkain, at pinuri ko ang luto nila.",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 24,
+        "kind": "CURATED",
+        "replacement": "hindi",
+        "source": "dehins",
+        "start": 18
+      },
+      "primary_noise_type": "SPELLING_VARIATION",
+      "raw_input": "Sinabi ni Ella na dehins siya sasama sa lakad. Si Mara ang naghanda ng pagkain, at pinuri ko ang luto nila.",
+      "sample_id": "MANUAL_FILLY_SPV-0582",
+      "source_gec_error_family": "Wrong use of ang/ng pronouns",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Wrong use of ang/ng pronouns"
+    },
+    {
+      "frozen_normalized_text": "Pinupunasan siya ang lumang salamin 'kapag tapos na ang kaniyang gawaing-bahay.",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 40,
+        "kind": "CURATED",
+        "replacement": "kapag",
+        "source": "pag",
+        "start": 37
+      },
+      "primary_noise_type": "ABBREVIATION",
+      "raw_input": "Pinupunasan siya ang lumang salamin 'pag tapos na ang kaniyang gawaing-bahay.",
+      "sample_id": "MANUAL_FILLY_ABB-0581",
+      "source_gec_error_family": "Wrong use of ang/ng pronouns",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Wrong use of ang/ng pronouns"
+    },
+    {
+      "frozen_normalized_text": "Nagising niya nang maaga no'ng marinig ang tilaok ng manok sa bakuran.",
+      "frozen_operation": null,
+      "primary_noise_type": "ABBREVIATION",
+      "raw_input": "Nagising niya nang maaga no'ng marinig ang tilaok ng manok sa bakuran.",
+      "sample_id": "MANUAL_FILLY_ABB-0593",
+      "source_gec_error_family": "Wrong use of ang/ng pronouns",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Wrong use of ang/ng pronouns"
+    },
+    {
+      "frozen_normalized_text": "Ang maliit sila tingnan sa litratong ito.",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 8,
+        "kind": "CURATED",
+        "replacement": "maliit",
+        "source": "juts",
+        "start": 4
+      },
+      "primary_noise_type": "SLANG",
+      "raw_input": "Ang juts sila tingnan sa litratong ito.",
+      "sample_id": "MANUAL_FILLY_SLG-0291",
+      "source_gec_error_family": "Wrong use of ang/ng pronouns",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Wrong use of ang/ng pronouns"
+    },
+    {
+      "frozen_normalized_text": "Sa piyesta, masarap raw ang bagong lutong suman na 'yon ayon sa mga bisita.",
+      "frozen_operation": null,
+      "primary_noise_type": "ABBREVIATION",
+      "raw_input": "Sa piyesta, masarap raw ang bagong lutong suman na 'yon ayon sa mga bisita.",
+      "sample_id": "MANUAL_FILLY_ABB-0332",
+      "source_gec_error_family": "Wrong use of enclitics",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Wrong use of enclitics"
+    },
+    {
+      "frozen_normalized_text": "Maghintay ka diyan 'kapag nagsimula ang pag-aayos ng pila sa tanggapan.",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 23,
+        "kind": "CURATED",
+        "replacement": "kapag",
+        "source": "pag",
+        "start": 20
+      },
+      "primary_noise_type": "ABBREVIATION",
+      "raw_input": "Maghintay ka diyan 'pag nagsimula ang pag-aayos ng pila sa tanggapan.",
+      "sample_id": "MANUAL_FILLY_ABB-0360",
+      "source_gec_error_family": "Wrong use of enclitics",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Wrong use of enclitics"
+    },
+    {
+      "frozen_normalized_text": "Nakita ko doon ang baduy na sapatos mo.",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 25,
+        "kind": "CURATED",
+        "replacement": "baduy",
+        "source": "jologs",
+        "start": 19
+      },
+      "primary_noise_type": "SLANG",
+      "raw_input": "Nakita ko doon ang jologs na sapatos mo.",
+      "sample_id": "MANUAL_FILLY_SLG-0044",
+      "source_gec_error_family": "Wrong use of enclitics",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Wrong use of enclitics"
+    },
+    {
+      "frozen_normalized_text": "Ang baduy ng pormahan ng mga tambay roon.",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 10,
+        "kind": "CURATED",
+        "replacement": "baduy",
+        "source": "baduts",
+        "start": 4
+      },
+      "primary_noise_type": "SLANG",
+      "raw_input": "Ang baduts ng pormahan ng mga tambay roon.",
+      "sample_id": "MANUAL_FILLY_SLG-0053",
+      "source_gec_error_family": "Wrong use of enclitics",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Wrong use of enclitics"
+    },
+    {
+      "frozen_normalized_text": "Pagod siya, pero masaya din sa natapos na proyekto na 'yon.",
+      "frozen_operation": null,
+      "primary_noise_type": "ABBREVIATION",
+      "raw_input": "Pagod siya, pero masaya din sa natapos na proyekto na 'yon.",
+      "sample_id": "MANUAL_FILLY_ABB-0351",
+      "source_gec_error_family": "Wrong use of enclitics",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Wrong use of enclitics"
+    },
+    {
+      "frozen_normalized_text": "Taon taon ipinapakita sa pista ang mga likhang-kamay, at yon ang inaabangan ng mga bisita.",
+      "frozen_operation": null,
+      "primary_noise_type": "ABBREVIATION",
+      "raw_input": "Taon taon ipinapakita sa pista ang mga likhang-kamay, at yon ang inaabangan ng mga bisita.",
+      "sample_id": "MANUAL_FILLY_ABB-0374",
+      "source_gec_error_family": "Wrong use of hyphens",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Wrong use of hyphens"
+    },
+    {
+      "frozen_normalized_text": "Nag-lakad ang matanda papunta sa simbahan.",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 20,
+        "kind": "CURATED",
+        "replacement": "matanda",
+        "source": "gurang",
+        "start": 14
+      },
+      "primary_noise_type": "SLANG",
+      "raw_input": "Nag-lakad ang gurang papunta sa simbahan.",
+      "sample_id": "MANUAL_FILLY_SLG-0073",
+      "source_gec_error_family": "Wrong use of hyphens",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Wrong use of hyphens"
+    },
+    {
+      "frozen_normalized_text": "Mag-linis ka ng kwarto, sabi ni pudra.",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 28,
+        "kind": "CURATED",
+        "replacement": "sabi",
+        "source": "ebas",
+        "start": 24
+      },
+      "primary_noise_type": "SLANG",
+      "raw_input": "Mag-linis ka ng kwarto, ebas ni pudra.",
+      "sample_id": "MANUAL_FILLY_SLG-0078",
+      "source_gec_error_family": "Wrong use of hyphens",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Wrong use of hyphens"
+    },
+    {
+      "frozen_normalized_text": "Sinabi ng mga bisita na bonggach ang handa sa pagdiriwang ng paaralan ni Nina. Nag usap ang magkakapatid tungkol sa kanilang plano.",
+      "frozen_operation": null,
+      "primary_noise_type": "SPELLING_VARIATION",
+      "raw_input": "Sinabi ng mga bisita na bonggach ang handa sa pagdiriwang ng paaralan ni Nina. Nag usap ang magkakapatid tungkol sa kanilang plano.",
+      "sample_id": "MANUAL_FILLY_SPV-0361",
+      "source_gec_error_family": "Wrong use of hyphens",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Wrong use of hyphens"
+    },
+    {
+      "frozen_normalized_text": "Nagaway ang kasintahan ko at ang kaibigan niya.",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 17,
+        "kind": "CURATED",
+        "replacement": "kasintahan",
+        "source": "shota",
+        "start": 12
+      },
+      "primary_noise_type": "SLANG",
+      "raw_input": "Nagaway ang shota ko at ang kaibigan niya.",
+      "sample_id": "MANUAL_FILLY_SLG-0066",
+      "source_gec_error_family": "Wrong use of hyphens",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Wrong use of hyphens"
+    },
+    {
+      "frozen_normalized_text": "Ng makita ko ang mukha niya, natawa ako.",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 23,
+        "kind": "CURATED",
+        "replacement": "mukha",
+        "source": "peslak",
+        "start": 17
+      },
+      "primary_noise_type": "SLANG",
+      "raw_input": "Ng makita ko ang peslak niya, natawa ako.",
+      "sample_id": "MANUAL_FILLY_SLG-0029",
+      "source_gec_error_family": "Wrong use of nang vs. ng",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Wrong use of nang vs. ng"
+    },
+    {
+      "frozen_normalized_text": "Kaya mo bang magdala nang tubig bukas?",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 4,
+        "kind": "CURATED",
+        "replacement": "Kaya",
+        "source": "Keri",
+        "start": 0
+      },
+      "primary_noise_type": "SLANG",
+      "raw_input": "Keri mo bang magdala nang tubig bukas?",
+      "sample_id": "MANUAL_FILLY_SLG-0004",
+      "source_gec_error_family": "Wrong use of nang vs. ng",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Wrong use of nang vs. ng"
+    },
+    {
+      "frozen_normalized_text": "Magkikita sina Rico at Ben mamayang h4pon sa harap ng paaralan. Nagpaliwanag si Gana ng simple upang maintindihan ng lahat.",
+      "frozen_operation": {
+        "confidence": {
+          "best_dld": 1,
+          "best_rule_weight": 0.043233082706766915,
+          "candidate_count": 1,
+          "margin": null
+        },
+        "end": 83,
+        "kind": "AUTO_NGRAM",
+        "replacement": "Gana",
+        "source": "Ana",
+        "start": 80
+      },
+      "primary_noise_type": "SPELLING_VARIATION",
+      "raw_input": "Magkikita sina Rico at Ben mamayang h4pon sa harap ng paaralan. Nagpaliwanag si Ana ng simple upang maintindihan ng lahat.",
+      "sample_id": "MANUAL_FILLY_SPV-0328",
+      "source_gec_error_family": "Wrong use of nang vs. ng",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Wrong use of nang vs. ng"
+    },
+    {
+      "frozen_normalized_text": "Ipinagpaliban ang pagdaraos nang paligsahan dhl hindi pa ligtas ang palaruan.",
+      "frozen_operation": null,
+      "primary_noise_type": "ABBREVIATION",
+      "raw_input": "Ipinagpaliban ang pagdaraos nang paligsahan dhl hindi pa ligtas ang palaruan.",
+      "sample_id": "MANUAL_FILLY_ABB-0329",
+      "source_gec_error_family": "Wrong use of nang vs. ng",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Wrong use of nang vs. ng"
+    },
+    {
+      "frozen_normalized_text": "Nabasa ang laman kse naiwan ang takip nang kahon.",
+      "frozen_operation": null,
+      "primary_noise_type": "ABBREVIATION",
+      "raw_input": "Nabasa ang laman kse naiwan ang takip nang kahon.",
+      "sample_id": "MANUAL_FILLY_ABB-0328",
+      "source_gec_error_family": "Wrong use of nang vs. ng",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Wrong use of nang vs. ng"
+    },
+    {
+      "frozen_normalized_text": "Nasa'n ang tulay na minsang ginamit ng mga mangangalakal sa bayang ito",
+      "frozen_operation": null,
+      "primary_noise_type": "ABBREVIATION",
+      "raw_input": "Nasa'n ang tulay na minsang ginamit ng mga mangangalakal sa bayang ito",
+      "sample_id": "MANUAL_FILLY_ABB-0491",
+      "source_gec_error_family": "Wrong use of punctuation marks",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Wrong use of punctuation marks"
+    },
+    {
+      "frozen_normalized_text": "Wala akong pasok sa werk bukas",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 5,
+        "kind": "CURATED",
+        "replacement": "Wala",
+        "source": "Alaws",
+        "start": 0
+      },
+      "primary_noise_type": "SLANG",
+      "raw_input": "Alaws akong pasok sa werk bukas",
+      "sample_id": "MANUAL_FILLY_SLG-0187",
+      "source_gec_error_family": "Wrong use of punctuation marks",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Wrong use of punctuation marks"
+    },
+    {
+      "frozen_normalized_text": "Kaya mo bang tapusin ang proyekto bukas",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 4,
+        "kind": "CURATED",
+        "replacement": "Kaya",
+        "source": "Keri",
+        "start": 0
+      },
+      "primary_noise_type": "SLANG",
+      "raw_input": "Keri mo bang tapusin ang proyekto bukas",
+      "sample_id": "MANUAL_FILLY_SLG-0194",
+      "source_gec_error_family": "Wrong use of punctuation marks",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Wrong use of punctuation marks"
+    },
+    {
+      "frozen_normalized_text": "Napansin ni Ella ang gandara ng tanawin mula sa mataas na lugar. Tagumpay ang ating pangkat.",
+      "frozen_operation": null,
+      "primary_noise_type": "SPELLING_VARIATION",
+      "raw_input": "Napansin ni Ella ang gandara ng tanawin mula sa mataas na lugar. Tagumpay ang ating pangkat.",
+      "sample_id": "MANUAL_FILLY_SPV-0498",
+      "source_gec_error_family": "Wrong use of punctuation marks",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Wrong use of punctuation marks"
+    },
+    {
+      "frozen_normalized_text": "Nagluto si nanay ng masarap na sinigang?",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 16,
+        "kind": "CURATED",
+        "replacement": "nanay",
+        "source": "ermat",
+        "start": 11
+      },
+      "primary_noise_type": "SLANG",
+      "raw_input": "Nagluto si ermat ng masarap na sinigang?",
+      "sample_id": "MANUAL_FILLY_SLG-0206",
+      "source_gec_error_family": "Wrong use of punctuation marks",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Wrong use of punctuation marks"
+    },
+    {
+      "frozen_normalized_text": "Tinanong ni Nina ang kaniyang ateh tungkol sa takdang-aralin. Pinaka sariwa ang mga gulay na binili ni Gana.",
+      "frozen_operation": {
+        "confidence": {
+          "best_dld": 1,
+          "best_rule_weight": 0.043233082706766915,
+          "candidate_count": 1,
+          "margin": null
+        },
+        "end": 106,
+        "kind": "AUTO_NGRAM",
+        "replacement": "Gana",
+        "source": "Ana",
+        "start": 103
+      },
+      "primary_noise_type": "SPELLING_VARIATION",
+      "raw_input": "Tinanong ni Nina ang kaniyang ateh tungkol sa takdang-aralin. Pinaka sariwa ang mga gulay na binili ni Ana.",
+      "sample_id": "MANUAL_FILLY_SPV-0403",
+      "source_gec_error_family": "Wrong use of spaces",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Wrong use of spaces"
+    },
+    {
+      "frozen_normalized_text": "Itinago ni Lina ang sukli sabulsa 'kapag natatapos ang mahabang pamimili.",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 38,
+        "kind": "CURATED",
+        "replacement": "kapag",
+        "source": "pag",
+        "start": 35
+      },
+      "primary_noise_type": "ABBREVIATION",
+      "raw_input": "Itinago ni Lina ang sukli sabulsa 'pag natatapos ang mahabang pamimili.",
+      "sample_id": "MANUAL_FILLY_ABB-0408",
+      "source_gec_error_family": "Wrong use of spaces",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Wrong use of spaces"
+    },
+    {
+      "frozen_normalized_text": "Nabatid ng guro na l4hat ng mag-aaral ay dumalo sa pagtitipon. Pinaka masarap ang nilutong pansit ng lola.",
+      "frozen_operation": null,
+      "primary_noise_type": "SPELLING_VARIATION",
+      "raw_input": "Nabatid ng guro na l4hat ng mag-aaral ay dumalo sa pagtitipon. Pinaka masarap ang nilutong pansit ng lola.",
+      "sample_id": "MANUAL_FILLY_SPV-0404",
+      "source_gec_error_family": "Wrong use of spaces",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Wrong use of spaces"
+    },
+    {
+      "frozen_normalized_text": "Ipinaliwanag ng guro kay Carlo na ganito ang tamang paraan ng pag-aayos ng mga aklat. Pinaka malaki ang bahay sa aming lugar.",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 39,
+        "kind": "CURATED",
+        "replacement": "ganito",
+        "source": "ganto",
+        "start": 34
+      },
+      "primary_noise_type": "SPELLING_VARIATION",
+      "raw_input": "Ipinaliwanag ng guro kay Carlo na ganto ang tamang paraan ng pag-aayos ng mga aklat. Pinaka malaki ang bahay sa aming lugar.",
+      "sample_id": "MANUAL_FILLY_SPV-0393",
+      "source_gec_error_family": "Wrong use of spaces",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Wrong use of spaces"
+    },
+    {
+      "frozen_normalized_text": "Sumibol ang mga buto sa har din 'kapag sapat ang sikat ng araw at tubig.",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 36,
+        "kind": "CURATED",
+        "replacement": "kapag",
+        "source": "pag",
+        "start": 33
+      },
+      "primary_noise_type": "ABBREVIATION",
+      "raw_input": "Sumibol ang mga buto sa har din 'pag sapat ang sikat ng araw at tubig.",
+      "sample_id": "MANUAL_FILLY_ABB-0396",
+      "source_gec_error_family": "Wrong use of spaces",
+      "source_type": "manual_excel",
+      "validation_stratum": "manual_gec:Wrong use of spaces"
+    },
+    {
+      "frozen_normalized_text": "A lot o people see me as alam mo yun, a performer, singer; lagi kita sa mga shows pero for the very first time, makikita niyo ako as me, kung nu talaga ako.",
+      "frozen_operation": {
+        "confidence": {
+          "best_dld": 1,
+          "best_rule_weight": 1.0,
+          "candidate_count": 1,
+          "margin": null
+        },
+        "end": 8,
+        "kind": "AUTO_NGRAM",
+        "replacement": "o",
+        "source": "of",
+        "start": 6
+      },
+      "primary_noise_type": "SPELLING_VARIATION",
+      "raw_input": "A lot of people see me as alam mo yun, a performer, singer; lagi kita sa mga shows pero for the very first time, makikita niyo ako as me, kung nu talaga ako.",
+      "sample_id": "FILLY-SYN-00012",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "pinned_auto_or_competing_proposal"
+    },
+    {
+      "frozen_normalized_text": "Nag-post rin ito ng video kung saan kita na nabagsakan ang bike ni Billy dahil sa palpak na pagkakagawa ng roof ng kanilang garahe.",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 16,
+        "kind": "CURATED",
+        "replacement": "ito",
+        "source": "toh",
+        "start": 13
+      },
+      "primary_noise_type": "SPELLING_VARIATION",
+      "raw_input": "Nag-post rin toh ng video kung saan kita na nabagsakan ang bike ni Billy dahil sa palpak na pagkakagawa ng roof ng kanilang garahe.",
+      "sample_id": "FILLY-SYN-00006",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "pinned_auto_or_competing_proposal"
+    },
+    {
+      "frozen_normalized_text": "Pagdating naman sa personalidad ng nakshie, ibinunyag ni Iza na unti-unti nang nakakakita ang pagiging expressive ni Deia.",
+      "frozen_operation": null,
+      "primary_noise_type": "SLANG",
+      "raw_input": "Pagdating naman sa personalidad ng nakshie, ibinunyag ni Iza na unti-unti nang nakakakita ang pagiging expressive ni Deia.",
+      "sample_id": "FILLY-SYN-00247",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:SLANG:operation_0"
+    },
+    {
+      "frozen_normalized_text": "Nagpapa shelemet po ako sa tiwala na binigay niyo.",
+      "frozen_operation": null,
+      "primary_noise_type": "SLANG",
+      "raw_input": "Nagpapa shelemet po ako sa tiwala na binigay niyo.",
+      "sample_id": "FILLY-SYN-00634",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:SLANG:operation_0"
+    },
+    {
+      "frozen_normalized_text": "Ngayon pa lang daw ay tinuturuan na ni Anne ang nakshie na magsalita ng Tagalog para kapag nagpapalaki na siya ay kering-keri niyang makipag-communicate kahit kanino.",
+      "frozen_operation": null,
+      "primary_noise_type": "SLANG",
+      "raw_input": "Ngayon pa lang daw ay tinuturuan na ni Anne ang nakshie na magsalita ng Tagalog para kapag nagpapalaki na siya ay kering-keri niyang makipag-communicate kahit kanino.",
+      "sample_id": "FILLY-SYN-00040",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:SLANG:operation_0"
+    },
+    {
+      "frozen_normalized_text": "lahat ng may hawak ng kontrata pansinin ninyo, halos lahat malapit o kamag-anakis ni Mayor!",
+      "frozen_operation": null,
+      "primary_noise_type": "SLANG",
+      "raw_input": "lahat ng may hawak ng kontrata pansinin ninyo, halos lahat malapit o kamag-anakis ni Mayor!",
+      "sample_id": "FILLY-SYN-04351",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:SLANG:operation_0"
+    },
+    {
+      "frozen_normalized_text": "Noong akesh’y absent, hinahanap ako ninyo, sumusweldo, hindi nagpapakita",
+      "frozen_operation": null,
+      "primary_noise_type": "SLANG",
+      "raw_input": "Noong akesh’y absent, hinahanap ako ninyo, sumusweldo, hindi nagpapakita",
+      "sample_id": "FILLY-SYN-06115",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:SLANG:operation_0"
+    },
+    {
+      "frozen_normalized_text": "I mean, parang nga po tayong nanonood ng teleserye kapag pinapanood po tayo ng Blue Ribbon Committee, ng hearing, ng anech-ano.",
+      "frozen_operation": null,
+      "primary_noise_type": "SLANG",
+      "raw_input": "I mean, parang nga po tayong nanonood ng teleserye kapag pinapanood po tayo ng Blue Ribbon Committee, ng hearing, ng anech-ano.",
+      "sample_id": "FILLY-SYN-06583",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:SLANG:operation_0"
+    },
+    {
+      "frozen_normalized_text": "inamin niyang nag-struggle rin siya noong magsimula siya sa kanyang solo career ngunit shelemet daw sa Diyos dahil napagtagumpayan niya ang lahat ng pinagdaanan niyang pagsubok.",
+      "frozen_operation": null,
+      "primary_noise_type": "SLANG",
+      "raw_input": "inamin niyang nag-struggle rin siya noong magsimula siya sa kanyang solo career ngunit shelemet daw sa Diyos dahil napagtagumpayan niya ang lahat ng pinagdaanan niyang pagsubok.",
+      "sample_id": "FILLY-SYN-01036",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:SLANG:operation_0"
+    },
+    {
+      "frozen_normalized_text": "kaya naman hindi papahuli si Catriona na kahit short ay punung-puno naman ng pagmamahal ang mensahe niya sa jowa.",
+      "frozen_operation": null,
+      "primary_noise_type": "SLANG",
+      "raw_input": "kaya naman hindi papahuli si Catriona na kahit short ay punung-puno naman ng pagmamahal ang mensahe niya sa jowa.",
+      "sample_id": "FILLY-SYN-00664",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:SLANG:operation_0"
+    },
+    {
+      "frozen_normalized_text": "Kaya kapag nakakakita ako ng mga girls, ‘anong like mo",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 29,
+        "kind": "CURATED",
+        "replacement": "ako",
+        "source": "akiskis",
+        "start": 22
+      },
+      "primary_noise_type": "SLANG",
+      "raw_input": "Kaya kapag nakakakita akiskis ng mga girls, ‘anong like mo",
+      "sample_id": "FILLY-SYN-04675",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:SLANG:operation_1"
+    },
+    {
+      "frozen_normalized_text": "Pinangungunahan ni Aubrey Caraan ang cast bilang si Beth, ang kapatid na desperadong iligtas ang kanyang pamilya; Yumi Garcia bilang Ave, ang nawalay na kapatid na madadamay sa sumpa; Lance Carr bilang Caleb, ang dating jowa ni ni Beth na nagbabalik para tumulong wakasan ang sumpa; Meg Imperial bilang Magda, ang kanilang ate na pasan ang bigat ng responsibilidad sa pamilya; Jairus Aquino blang James, ang maaalalahaning kapatid na umaalalay sa lahat; at Suzette Ranillo bilang Anne, ang tiyahin hindi sinasadyang magpapasimula ng sumpa.",
+      "frozen_operation": {
+        "confidence": {
+          "best_dld": 1,
+          "best_rule_weight": 0.018518518518518517,
+          "candidate_count": 2,
+          "margin": 3
+        },
+        "end": 498,
+        "kind": "AUTO_NGRAM",
+        "replacement": "tiyahin",
+        "source": "tiyahing",
+        "start": 490
+      },
+      "primary_noise_type": "SLANG",
+      "raw_input": "Pinangungunahan ni Aubrey Caraan ang cast bilang si Beth, ang kapatid na desperadong iligtas ang kanyang pamilya; Yumi Garcia bilang Ave, ang nawalay na kapatid na madadamay sa sumpa; Lance Carr bilang Caleb, ang dating jowa ni ni Beth na nagbabalik para tumulong wakasan ang sumpa; Meg Imperial bilang Magda, ang kanilang ate na pasan ang bigat ng responsibilidad sa pamilya; Jairus Aquino blang James, ang maaalalahaning kapatid na umaalalay sa lahat; at Suzette Ranillo bilang Anne, ang tiyahing hindi sinasadyang magpapasimula ng sumpa.",
+      "sample_id": "FILLY-SYN-00571",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:SLANG:operation_1"
+    },
+    {
+      "frozen_normalized_text": "bukod sa panloloko sa kanya, wala rin itong naiambag sa pagpapalaki sa anak nila.",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 77,
+        "kind": "CURATED",
+        "replacement": "anak",
+        "source": "anakis",
+        "start": 71
+      },
+      "primary_noise_type": "SLANG",
+      "raw_input": "bukod sa panloloko sa kanya, wala rin itong naiambag sa pagpapalaki sa anakis nila.",
+      "sample_id": "FILLY-SYN-04258",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:SLANG:operation_1"
+    },
+    {
+      "frozen_normalized_text": "Sa ngayon ay wala pa namang pahayag ang beauty queen-actress hinggil sa isyung ito",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 18,
+        "kind": "CURATED",
+        "replacement": "wala",
+        "source": "waley",
+        "start": 13
+      },
+      "primary_noise_type": "SLANG",
+      "raw_input": "Sa ngayon ay waley pa namang pahayag ang beauty queen-actress hinggil sa isyung ito",
+      "sample_id": "FILLY-SYN-03325",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:SLANG:operation_1"
+    },
+    {
+      "frozen_normalized_text": "Pero sa pagbabalik ni Sarah sa buhay ni Kristof, sino nga ba ang pipiliin siya — si Jake ba o si Sara?",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 56,
+        "kind": "CURATED",
+        "replacement": "sino",
+        "source": "sinetch",
+        "start": 49
+      },
+      "primary_noise_type": "SLANG",
+      "raw_input": "Pero sa pagbabalik ni Sarah sa buhay ni Kristof, sinetch nga ba ang pipiliin siya — si Jake ba o si Sara?",
+      "sample_id": "FILLY-SYN-08012",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:SLANG:operation_1"
+    },
+    {
+      "frozen_normalized_text": "oo nga, mahigpit na bilin ni Aiko sa lahat ng kaibigan niya na kung wala rin lang importanteng lakad ay mas mabuting nasa bahay na lang muna dahil hindi talaga biro ang magkaroon ng COVID.",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 73,
+        "kind": "CURATED",
+        "replacement": "wala",
+        "source": "waley",
+        "start": 68
+      },
+      "primary_noise_type": "SLANG",
+      "raw_input": "oo nga, mahigpit na bilin ni Aiko sa lahat ng kaibigan niya na kung waley rin lang importanteng lakad ay mas mabuting nasa bahay na lang muna dahil hindi talaga biro ang magkaroon ng COVID.",
+      "sample_id": "FILLY-SYN-06244",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:SLANG:operation_1"
+    },
+    {
+      "frozen_normalized_text": "At kung may chance, ano yung materyal na gusto mong gawin for them",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 25,
+        "kind": "CURATED",
+        "replacement": "ano",
+        "source": "anech",
+        "start": 20
+      },
+      "primary_noise_type": "SLANG",
+      "raw_input": "At kung may chance, anech yung materyal na gusto mong gawin for them",
+      "sample_id": "FILLY-SYN-07015",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:SLANG:operation_1"
+    },
+    {
+      "frozen_normalized_text": "So kapag wala ako, sinasabi ko sa kanya, ‘Bahala ka sa kapatid mo, ha?",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 14,
+        "kind": "CURATED",
+        "replacement": "wala",
+        "source": "alaws",
+        "start": 9
+      },
+      "primary_noise_type": "SLANG",
+      "raw_input": "So kapag alaws ako, sinasabi ko sa kanya, ‘Bahala ka sa kapatid mo, ha?",
+      "sample_id": "FILLY-SYN-04192",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:SLANG:operation_1"
+    },
+    {
+      "frozen_normalized_text": "Aniya, di daw welcome si Cassandra sa kanilang bahay sa Ormoc, Leyte maging sa bahay nito sa Estados Unidos.",
+      "frozen_operation": null,
+      "primary_noise_type": "ABBREVIATION",
+      "raw_input": "Aniya, di daw welcome si Cassandra sa kanilang bahay sa Ormoc, Leyte maging sa bahay nito sa Estados Unidos.",
+      "sample_id": "FILLY-SYN-01153",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:ABBREVIATION:operation_0"
+    },
+    {
+      "frozen_normalized_text": "Hindi nakalampas sa mga mata nang netizen ang paglabag sa health protocols sa mga larawan ng party na umikot sa social media, kabilang na ang kawalan ng social distancing at di pagsusuot ng face mask.",
+      "frozen_operation": null,
+      "primary_noise_type": "ABBREVIATION",
+      "raw_input": "Hindi nakalampas sa mga mata nang netizen ang paglabag sa health protocols sa mga larawan ng party na umikot sa social media, kabilang na ang kawalan ng social distancing at di pagsusuot ng face mask.",
+      "sample_id": "FILLY-SYN-01317",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:ABBREVIATION:operation_0"
+    },
+    {
+      "frozen_normalized_text": "Sa katunayan ay naging meme p nga ang litrato ng TV host-actor na umiyak habang naglalakad sa aisle ang kanyang howhow na si Jessy.",
+      "frozen_operation": null,
+      "primary_noise_type": "ABBREVIATION",
+      "raw_input": "Sa katunayan ay naging meme p nga ang litrato ng TV host-actor na umiyak habang naglalakad sa aisle ang kanyang howhow na si Jessy.",
+      "sample_id": "FILLY-SYN-07016",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:ABBREVIATION:operation_0"
+    },
+    {
+      "frozen_normalized_text": "Para sa mga hnd aware, si RB ay makeup artist rin ng ilang sikat na artista, kabilang na sina Francine Diaz, Jodi Sta.",
+      "frozen_operation": null,
+      "primary_noise_type": "ABBREVIATION",
+      "raw_input": "Para sa mga hnd aware, si RB ay makeup artist rin ng ilang sikat na artista, kabilang na sina Francine Diaz, Jodi Sta.",
+      "sample_id": "FILLY-SYN-07811",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:ABBREVIATION:operation_0"
+    },
+    {
+      "frozen_normalized_text": "Mas ine-expect kong ndi nakita.",
+      "frozen_operation": null,
+      "primary_noise_type": "ABBREVIATION",
+      "raw_input": "Mas ine-expect kong ndi nakita.",
+      "sample_id": "FILLY-SYN-00536",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:ABBREVIATION:operation_0"
+    },
+    {
+      "frozen_normalized_text": "Nagselos umano si Jennylyn ng bonggang-bongga at may nasabing hnd maganda kay Ryza na naging simula ng hindi nila pagpapansinan.",
+      "frozen_operation": null,
+      "primary_noise_type": "ABBREVIATION",
+      "raw_input": "Nagselos umano si Jennylyn ng bonggang-bongga at may nasabing hnd maganda kay Ryza na naging simula ng hindi nila pagpapansinan.",
+      "sample_id": "FILLY-SYN-04598",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:ABBREVIATION:operation_0"
+    },
+    {
+      "frozen_normalized_text": "Naiiling ang producer ng pelikula dahil nakaapat Na shooting days na nga siya at palaging ipinapaalala ang call time at location sa kanya ng staff pero hindi p rin nito malalaman kung sino ang ka-text niya?",
+      "frozen_operation": null,
+      "primary_noise_type": "ABBREVIATION",
+      "raw_input": "Naiiling ang producer ng pelikula dahil nakaapat Na shooting days na nga siya at palaging ipinapaalala ang call time at location sa kanya ng staff pero hindi p rin nito malalaman kung sino ang ka-text niya?",
+      "sample_id": "FILLY-SYN-05114",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:ABBREVIATION:operation_0"
+    },
+    {
+      "frozen_normalized_text": "Knows din ng aktres na kung nabubuhay lang ang kanilang ina ay siguradong hindi nito ginusto ang na mg-aaway-away sila.",
+      "frozen_operation": null,
+      "primary_noise_type": "ABBREVIATION",
+      "raw_input": "Knows din ng aktres na kung nabubuhay lang ang kanilang ina ay siguradong hindi nito ginusto ang na mg-aaway-away sila.",
+      "sample_id": "FILLY-SYN-01745",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:ABBREVIATION:operation_0"
+    },
+    {
+      "frozen_normalized_text": "Aware naman ang mga netizens sa kung sino ang kandidatong sinusuportahan ng aktor ngayong darating na eleksyon at ito nga ang naging tema ng kanyang surprise birthday party",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 35,
+        "kind": "CURATED",
+        "replacement": "kung",
+        "source": "kun",
+        "start": 32
+      },
+      "primary_noise_type": "ABBREVIATION",
+      "raw_input": "Aware naman ang mga netizens sa kun sino ang kandidatong sinusuportahan ng aktor ngayong darating na eleksyon at ito nga ang naging tema ng kanyang surprise birthday party",
+      "sample_id": "FILLY-SYN-03614",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:ABBREVIATION:operation_1"
+    },
+    {
+      "frozen_normalized_text": "Hiling rin ng dalaga na sana ay patuloy siyang makagawa ng mga klase ng vlogs kung saan dino-dociment niya ang kanyang mga achievements na maaari pang makapagbigay inspirasyon sa mga tao na magpursige pa at huwag sukuan ang mga pangarap.",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 86,
+        "kind": "CURATED",
+        "replacement": "saan",
+        "source": "san",
+        "start": 83
+      },
+      "primary_noise_type": "ABBREVIATION",
+      "raw_input": "Hiling rin ng dalaga na sana ay patuloy siyang makagawa ng mga klase ng vlogs kung san dino-dociment niya ang kanyang mga achievements na maaari pang makapagbigay inspirasyon sa mga tao na magpursige pa at huwag sukuan ang mga pangarap.",
+      "sample_id": "FILLY-SYN-00770",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:ABBREVIATION:operation_1"
+    },
+    {
+      "frozen_normalized_text": "marahil nga ay mas nais na lang nito ng kapayapaan dahil matagal na rin naman ang nangyari.",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 76,
+        "kind": "CURATED",
+        "replacement": "naman",
+        "source": "nman",
+        "start": 72
+      },
+      "primary_noise_type": "ABBREVIATION",
+      "raw_input": "marahil nga ay mas nais na lang nito ng kapayapaan dahil matagal na rin nman ang nangyari.",
+      "sample_id": "FILLY-SYN-06344",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:ABBREVIATION:operation_1"
+    },
+    {
+      "frozen_normalized_text": "As of this writing, wala pang detalye kung sino ang mga makakasamang hosts ni Gabbi sa bagong edisyon ng PBB, pati na rin kung sinong celebrity housemates ang pinasok sa bahay ni kuya.",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 22,
+        "kind": "CURATED",
+        "replacement": "wala",
+        "source": "la",
+        "start": 20
+      },
+      "primary_noise_type": "ABBREVIATION",
+      "raw_input": "As of this writing, la pang detalye kung sino ang mga makakasamang hosts ni Gabbi sa bagong edisyon ng PBB, pati na rin kung sinong celebrity housemates ang pinasok sa bahay ni kuya.",
+      "sample_id": "FILLY-SYN-01535",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:ABBREVIATION:operation_1"
+    },
+    {
+      "frozen_normalized_text": "Tinapik din niya ang sariling balikat ng alalahanin ang sandaling nakabili na siya sa wakas ng inaasam na TV para sa pamilya.",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 122,
+        "kind": "CURATED",
+        "replacement": "pamilya",
+        "source": "pmlya",
+        "start": 117
+      },
+      "primary_noise_type": "ABBREVIATION",
+      "raw_input": "Tinapik din niya ang sariling balikat ng alalahanin ang sandaling nakabili na siya sa wakas ng inaasam na TV para sa pmlya.",
+      "sample_id": "FILLY-SYN-04043",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:ABBREVIATION:operation_1"
+    },
+    {
+      "frozen_normalized_text": "Ito ang isa sa mga dahilan kung bakit dalawang pelikula lang ang nagawa siya last year.",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 35,
+        "kind": "CURATED",
+        "replacement": "bakit",
+        "source": "bkt",
+        "start": 32
+      },
+      "primary_noise_type": "ABBREVIATION",
+      "raw_input": "Ito ang isa sa mga dahilan kung bkt dalawang pelikula lang ang nagawa siya last year.",
+      "sample_id": "FILLY-SYN-05696",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:ABBREVIATION:operation_1"
+    },
+    {
+      "frozen_normalized_text": "Bukod kay Catriona Gray, trending din sa Twitter ang TV host dahil nga sa naging katanungan siya kay Karen Laurrie Mendoza na nagmula sa Iloilo.",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 36,
+        "kind": "CURATED",
+        "replacement": "din",
+        "source": "dn",
+        "start": 34
+      },
+      "primary_noise_type": "ABBREVIATION",
+      "raw_input": "Bukod kay Catriona Gray, trending dn sa Twitter ang TV host dahil nga sa naging katanungan siya kay Karen Laurrie Mendoza na nagmula sa Iloilo.",
+      "sample_id": "FILLY-SYN-03092",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:ABBREVIATION:operation_1"
+    },
+    {
+      "frozen_normalized_text": "Una siyang nakilala ng mga netizens dahil sa kanyang YouTube channel na “The Ulagas,” kung saan nakasama niya ang dating partner na si Nicole Mendoza na isang model",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 40,
+        "kind": "CURATED",
+        "replacement": "dahil",
+        "source": "dahl",
+        "start": 36
+      },
+      "primary_noise_type": "ABBREVIATION",
+      "raw_input": "Una siyang nakilala ng mga netizens dahl sa kanyang YouTube channel na “The Ulagas,” kung saan nakasama niya ang dating partner na si Nicole Mendoza na isang model",
+      "sample_id": "FILLY-SYN-06353",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:ABBREVIATION:operation_1"
+    },
+    {
+      "frozen_normalized_text": "Sa kanyang Instagram account ay ibinahagi siya ang mga short videos kung saan makikita kasa-kasama niya ang asawang si Zoren Legaspi pati ang kanilang kambal nah sina Cassy at Mavy.",
+      "frozen_operation": null,
+      "primary_noise_type": "SPELLING_VARIATION",
+      "raw_input": "Sa kanyang Instagram account ay ibinahagi siya ang mga short videos kung saan makikita kasa-kasama niya ang asawang si Zoren Legaspi pati ang kanilang kambal nah sina Cassy at Mavy.",
+      "sample_id": "FILLY-SYN-02202",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:SPELLING_VARIATION:operation_0"
+    },
+    {
+      "frozen_normalized_text": "Kung anu yung ibigay sa amin na trabaho, kung ano yung kailangan namin gawin, we have to comply and be responsible",
+      "frozen_operation": null,
+      "primary_noise_type": "SPELLING_VARIATION",
+      "raw_input": "Kung anu yung ibigay sa amin na trabaho, kung ano yung kailangan namin gawin, we have to comply and be responsible",
+      "sample_id": "FILLY-SYN-03852",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:SPELLING_VARIATION:operation_0"
+    },
+    {
+      "frozen_normalized_text": "Pero svi ni Baste, noong magsimula ang pandemya ay hindi na niya nakakasama sa pagbibigay ng tulong sa mga bata dahil bawal na ngang lumabas.",
+      "frozen_operation": null,
+      "primary_noise_type": "SPELLING_VARIATION",
+      "raw_input": "Pero svi ni Baste, noong magsimula ang pandemya ay hindi na niya nakakasama sa pagbibigay ng tulong sa mga bata dahil bawal na ngang lumabas.",
+      "sample_id": "FILLY-SYN-04215",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:SPELLING_VARIATION:operation_0"
+    },
+    {
+      "frozen_normalized_text": "baka Bet Mo: Jessy siniguro kay Luis na matutupad nah ang wish nitong magka-baby: Soon!",
+      "frozen_operation": null,
+      "primary_noise_type": "SPELLING_VARIATION",
+      "raw_input": "baka Bet Mo: Jessy siniguro kay Luis na matutupad nah ang wish nitong magka-baby: Soon!",
+      "sample_id": "FILLY-SYN-02412",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:SPELLING_VARIATION:operation_0"
+    },
+    {
+      "frozen_normalized_text": "hindi pa sila umaamin at naniniwala ang nasa likod ng movie production nah kaya hindi tinanggap ng aktres ang isang pelikula ay dahil pinagseselosan nito ang aktor na nakasama ng huli sa launching movie niya na kumita at maganda ang reviews.",
+      "frozen_operation": null,
+      "primary_noise_type": "SPELLING_VARIATION",
+      "raw_input": "hindi pa sila umaamin at naniniwala ang nasa likod ng movie production nah kaya hindi tinanggap ng aktres ang isang pelikula ay dahil pinagseselosan nito ang aktor na nakasama ng huli sa launching movie niya na kumita at maganda ang reviews.",
+      "sample_id": "FILLY-SYN-02772",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:SPELLING_VARIATION:operation_0"
+    },
+    {
+      "frozen_normalized_text": "NAHASA na bonggang-bongga si Maja Salvador bilang host dahil kering-keri nah niya ngayon ang humawak ng isang game show.",
+      "frozen_operation": null,
+      "primary_noise_type": "SPELLING_VARIATION",
+      "raw_input": "NAHASA na bonggang-bongga si Maja Salvador bilang host dahil kering-keri nah niya ngayon ang humawak ng isang game show.",
+      "sample_id": "FILLY-SYN-01779",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:SPELLING_VARIATION:operation_0"
+    },
+    {
+      "frozen_normalized_text": "Sabi naman ng isa pang sister ni Mercy na si Ken Sunot nah siya na ngayong kasa-kasama sa mga show Ng Aegis, ramdam na ramdam niya ang pressure sa pagpe-perform ngayong wala ang kanilang kapatid.",
+      "frozen_operation": null,
+      "primary_noise_type": "SPELLING_VARIATION",
+      "raw_input": "Sabi naman ng isa pang sister ni Mercy na si Ken Sunot nah siya na ngayong kasa-kasama sa mga show Ng Aegis, ramdam na ramdam niya ang pressure sa pagpe-perform ngayong wala ang kanilang kapatid.",
+      "sample_id": "FILLY-SYN-02382",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:SPELLING_VARIATION:operation_0"
+    },
+    {
+      "frozen_normalized_text": "Para raw kasing nagpapatutsada na naman ito sa kanyang 2-time Olympic gold medalist na anak nah hanggang ngayon ay hindi pa rin raw nagpaparamdam sa kanyang pamilya.",
+      "frozen_operation": null,
+      "primary_noise_type": "SPELLING_VARIATION",
+      "raw_input": "Para raw kasing nagpapatutsada na naman ito sa kanyang 2-time Olympic gold medalist na anak nah hanggang ngayon ay hindi pa rin raw nagpaparamdam sa kanyang pamilya.",
+      "sample_id": "FILLY-SYN-02694",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:SPELLING_VARIATION:operation_0"
+    },
+    {
+      "frozen_normalized_text": "SIGURADONG naging emosyonal si Sen. Bato dela Rosa nang nang ibahagi niya sa publiko ang napanaginipan niya nitong nagdaang araw.",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 88,
+        "kind": "CURATED",
+        "replacement": "ang",
+        "source": "anq",
+        "start": 85
+      },
+      "primary_noise_type": "SPELLING_VARIATION",
+      "raw_input": "SIGURADONG naging emosyonal si Sen. Bato dela Rosa nang nang ibahagi niya sa publiko anq napanaginipan niya nitong nagdaang araw.",
+      "sample_id": "FILLY-SYN-01941",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:SPELLING_VARIATION:operation_1"
+    },
+    {
+      "frozen_normalized_text": "At kung ang huli mismo ang binibigyan ng suhestiyon kay Direk Antoinette Jadaone na ito ang gamiting karakter niya sa pelikula.",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 87,
+        "kind": "CURATED",
+        "replacement": "ito",
+        "source": "toh",
+        "start": 84
+      },
+      "primary_noise_type": "SPELLING_VARIATION",
+      "raw_input": "At kung ang huli mismo ang binibigyan ng suhestiyon kay Direk Antoinette Jadaone na toh ang gamiting karakter niya sa pelikula.",
+      "sample_id": "FILLY-SYN-00705",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:SPELLING_VARIATION:operation_1"
+    },
+    {
+      "frozen_normalized_text": "NAKAISIP ng isang paraan ang Phenomenal Box-office Star si Vice Ganda upang maibsan kahit paano ang paghihirap ng mga Pilipino.",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 57,
+        "kind": "CURATED",
+        "replacement": "si",
+        "source": "c",
+        "start": 56
+      },
+      "primary_noise_type": "SPELLING_VARIATION",
+      "raw_input": "NAKAISIP ng isang paraan ang Phenomenal Box-office Star c Vice Ganda upang maibsan kahit paano ang paghihirap ng mga Pilipino.",
+      "sample_id": "FILLY-SYN-03951",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:SPELLING_VARIATION:operation_1"
+    },
+    {
+      "frozen_normalized_text": "pero inamin niya na hindi rin naging madali ang kanyang pagmu-move on sa breakup nila ni Edu kaya naman nagpapasalamat siya na nalampasan di niya ang naturang yugto ng kanyang buhay.",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 122,
+        "kind": "CURATED",
+        "replacement": "siya",
+        "source": "xia",
+        "start": 119
+      },
+      "primary_noise_type": "SPELLING_VARIATION",
+      "raw_input": "pero inamin niya na hindi rin naging madali ang kanyang pagmu-move on sa breakup nila ni Edu kaya naman nagpapasalamat xia na nalampasan di niya ang naturang yugto ng kanyang buhay.",
+      "sample_id": "FILLY-SYN-01168",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:SPELLING_VARIATION:operation_1"
+    },
+    {
+      "frozen_normalized_text": "Matatandaang nauna ng naging usap-usapan na solong maglalakad sa red carpet si Barbie nang may magtanong sa kanya sa Twitter kung sino ang kanyang kasamang rarampa.",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 133,
+        "kind": "CURATED",
+        "replacement": "sino",
+        "source": "cno",
+        "start": 130
+      },
+      "primary_noise_type": "SPELLING_VARIATION",
+      "raw_input": "Matatandaang nauna ng naging usap-usapan na solong maglalakad sa red carpet si Barbie nang may magtanong sa kanya sa Twitter kung cno ang kanyang kasamang rarampa.",
+      "sample_id": "FILLY-SYN-01442",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:SPELLING_VARIATION:operation_1"
+    },
+    {
+      "frozen_normalized_text": "Hindi kita mapapatawad Arturo, for taking my place in the palace palace!",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 56,
+        "kind": "CURATED",
+        "replacement": "the",
+        "source": "da",
+        "start": 54
+      },
+      "primary_noise_type": "SPELLING_VARIATION",
+      "raw_input": "Hindi kita mapapatawad Arturo, for taking my place in da palace palace!",
+      "sample_id": "FILLY-SYN-07707",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic:SPELLING_VARIATION:operation_1"
+    },
+    {
+      "frozen_normalized_text": "Nasa pangangalaga ni Trina ang bata na mag-isa niyang inilaki at itinataguyod ngayon.",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 83,
+        "kind": "CURATED",
+        "replacement": "ngayon",
+        "source": "ngaun",
+        "start": 78
+      },
+      "primary_noise_type": "SPELLING_VARIATION",
+      "raw_input": "Nasa pangangalaga ni Trina ang bata na mag-isa niyang inilaki at itinataguyod ngaun.",
+      "sample_id": "FILLY-SYN-05949",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic_extra"
+    },
+    {
+      "frozen_normalized_text": "ISANG series of photos ang in-upload ni RK Bagatsing sa kanyang Instagram kung saan kasama niya ang girlfriend na si Jane Oineza",
+      "frozen_operation": {
+        "confidence": null,
+        "end": 26,
+        "kind": "CURATED",
+        "replacement": "ang",
+        "source": "anq",
+        "start": 23
+      },
+      "primary_noise_type": "SPELLING_VARIATION",
+      "raw_input": "ISANG series of photos anq in-upload ni RK Bagatsing sa kanyang Instagram kung saan kasama niya ang girlfriend na si Jane Oineza",
+      "sample_id": "FILLY-SYN-03354",
+      "source_gec_error_family": null,
+      "source_type": "synthetic",
+      "validation_stratum": "synthetic_extra"
+    }
+  ],
+  "sealed_TEST_v2_accessed": false,
+  "source_columns_read": [
+    "sample_id",
+    "source_type",
+    "primary_noise_type",
+    "source_gec_error_family",
+    "non_normalized_input",
+    "candidate_d_operation_trace_json"
+  ],
+  "source_path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\normalization_work\\candidate_d_normalized_inputs.parquet",
+  "source_sha256": "f8ae8ee27f72c51ebf304bb436e039426b53afbe798296e04c74c4dc0aebb3f7",
+  "status": "SOURCE_ONLY_NON_TEST_SAMPLE"
+}

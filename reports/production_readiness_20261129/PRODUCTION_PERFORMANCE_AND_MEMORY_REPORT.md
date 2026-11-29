@@ -1,0 +1,5 @@
+# Production performance and memory
+
+The bounded real-model CPU validation and method are documented in [the end-to-end report](END_TO_END_STAGE3_EPOCH2_REPORT.md) and its JSON summary. Cold startup was 12.885 s. Sequential full-analyze latency was 0.288 s p50 and 0.387 s p95, with 3.27 requests/s; GEC-only was 0.289 s p50 and 0.436 s p95, 3.37 requests/s. This uses the authoritative one-pass policy; no alternate policy was benchmarked in this run.
+
+On the same 100 inputs, unified normalization p50/p95 was 0.644/2.347 ms versus legacy 0.252/1.878 ms. The p50 increase was 0.392 ms; GEC dominated full-request time. External process snapshots showed 1,818,308,608–1,831,268,352 bytes working set. These are not peak memory measurements. In-process RSS was unavailable because psutil was absent; CUDA was unavailable. The model remained the same singleton across requests. A two-worker, eight-request sample matched serial results, but does not establish production capacity under sustained load. The independent service reviewer found no performance blocker within this limited CPU sample; deployment capacity and peak memory remain unmeasured.

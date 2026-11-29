@@ -1,0 +1,6 @@
+{
+  "source_sha256": "e2dca0091e3cb84e30564b71a81777cc55854a1677df079e20050e9708346925",
+  "output_sha256": "c2b9b3c66e37cc12b0818b735c0cec91858ff7b19ff66959a435588922113351",
+  "rows": 12,
+  "correction": "Original Table 5 mislabeled raw proportion differences as percentage points. P/R/F0.5 differences multiplied by 100; ERR differences were already percentage points. Original condition metrics and p-values unchanged."
+}

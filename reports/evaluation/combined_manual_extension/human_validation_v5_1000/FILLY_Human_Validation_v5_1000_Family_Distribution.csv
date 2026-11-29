@@ -1,0 +1,12 @@
+family,display_family,population_support,sample_support,population_percentage,sample_percentage
+ng_nang,Wrong use of nang/ng,742,80,8.154742,8.0
+enclitic,Wrong use of enclitics,1003,109,11.023189,10.9
+hyphen,Wrong use of hyphens,100,16,1.099022,1.6
+space,Wrong use of spaces,173,19,1.901308,1.9
+duplicate_word,Duplicate words,611,68,6.715024,6.8
+morphology,Morphological errors,3105,340,34.124629,34.0
+punctuation,Wrong use of punctuation marks,624,68,6.857896,6.8
+casing,Improper word casing,929,103,10.209913,10.3
+missing_word,Missing words,476,52,5.231344,5.2
+pronoun,Wrong use of ang/ng pronouns,1418,155,15.58413,15.5
+Unresolved / requires review,Unresolved / requires review,1,0,0.01099,0.0

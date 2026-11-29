@@ -1,0 +1,66 @@
+{
+  "status": "BLOCKED_TRANSFORMATION_ANALYSIS_REPRODUCED",
+  "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+  "normalizer_invoked": false,
+  "colab_output_path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\normalizer_tuning\\challenge_8199_tuning\\colab_results_analysis\\results\\candidate_gec_outputs.parquet",
+  "colab_output_sha256": "1ffbf51096560a36c79609bea65eac04bef8ed0719bd91b3421be438085bd42b",
+  "frozen_candidate_path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\normalizer_tuning\\challenge_8199_tuning\\candidate_normalizer_inputs.parquet",
+  "frozen_candidate_sha256": "99a92c4a1199ed496cda7559c0e5f9adaaf2ac460cd576a9cf17d1bc26b147db",
+  "candidate_names": [
+    "candidate_current",
+    "candidate_short_lt3_ed1",
+    "candidate_short_gate",
+    "candidate_short_lt5_ed1"
+  ],
+  "rows_per_candidate": 8199,
+  "common_source_fields": [
+    "non_normalized_input",
+    "grammar_target"
+  ],
+  "final_prediction_field": "candidate_gec_output",
+  "candidate_current": {
+    "support": 8199,
+    "TP": 11615,
+    "FP": 7705,
+    "FN": 4894,
+    "sentence_exact_count": 2136
+  },
+  "candidate_short_lt5_ed1": {
+    "support": 8199,
+    "TP": 10951,
+    "FP": 5380,
+    "FN": 5558,
+    "sentence_exact_count": 2366
+  },
+  "current_minus_winner_net_fp_removed": 2325,
+  "current_minus_winner_net_tp_lost": 664,
+  "winner_minus_current_net_fn_added": 664,
+  "winner_exact_improvement_rows": 502,
+  "winner_exact_regression_rows": 272,
+  "rows_with_fp_decrease": 1875,
+  "rows_with_fp_increase": 9,
+  "rows_with_tp_decrease": 711,
+  "rows_with_tp_increase": 71,
+  "generation_summary_blocked_attempts_by_length": {
+    "2": 263,
+    "3": 1071,
+    "4": 1736
+  },
+  "generation_summary_blocked_attempts_total": 3070,
+  "this_script_aligned_occurrences": 2558,
+  "this_script_aligned_rows": 2157,
+  "unmapped_generation_attempts_under_this_script_alignment": 512,
+  "this_script_unique_aligned_transformations": 307,
+  "alignment_method": "Separate deterministic SequenceMatcher alignments from source to current and winner candidate strings using generate_candidate_inputs.TOKEN_RE with autojunk=False. Accept equal token blocks and a replacement of one source token by one or more output tokens. Retain source token length 2-4 when current changes it, winner preserves it, and unrestricted DLD is exactly 2.",
+  "alignment_limit": "Repeated tokens and phrase changes can make string alignment sensitive to the selected SequenceMatcher alignment. The frozen generation diagnostic is the authoritative total (3,070 blocked attempts); the transformation table is the subset aligned by this script. Sentence FP/TP associations are not token-causal assignments.",
+  "outputs": {
+    "blocked_transformation_comparison.csv": {
+      "sha256": "592d6a88f75764af82ddf1733f6c62cfdf65889cfbd48f49f90ef2b0d8a287ff",
+      "rows": 307
+    },
+    "current_winner_sentence_deltas.csv": {
+      "sha256": "980e2d69df1b0b063d6c08132a7bb3f5eea1f50a297a172a436495498da2ee3a",
+      "rows": 8199
+    }
+  }
+}

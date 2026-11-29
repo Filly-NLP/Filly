@@ -1,0 +1,761 @@
+{
+  "schema": "filly-antigravity-final-evaluation-hashes-v1",
+  "created_utc_date": "2026-11-26",
+  "verdict": "FILLY_FINAL_EVALUATION_VALID",
+  "authoritative_file_count": 52,
+  "supplemental_authoritative_file_count": 2,
+  "pins": {
+    "candidate": "candidate_D_maximal_curated_one_total_per_sentence",
+    "input_sha256": "0bfeb9b9d827c9c865fc405b69b701b580386a93575a296338fa33a6bb2bdb35",
+    "gold_sha256": "fd3f72cb8bec6c4b05aa190ff9d548165bface1714051af6493150aaf8166176",
+    "prediction_sha256": "8a6b70923f63c581cc0c547eddd1f9757a334073763a51b5dfaa4404a7d07b77",
+    "prediction_manifest_sha256": "027ae5959fd91d3c7b90df4d229998289fc05dbc7b35ebe24623610bf0c1892b",
+    "v5_zip_sha256": "a5fdb5f6d11b90dc22ae9dcd0f059fa294934410223dde4f3fe514ea3fca1321",
+    "v5_notebook_sha256": "c5e254b736a8c91ee5cc006996810dd0381ee2f7d3e2f10bea2ffc2d8bdeb630",
+    "checkpoint_sha256": "90342b41f6971794baabfda31ffb5aea9f091f5c702b4f3de6c383eb257a4449",
+    "model_revision": "acb6b204dfb1afdd7476eae5da234cbcf8899846",
+    "encoder_manifest_sha256": "880430de8db2a00b899ddb569370b5792834684f64d41987428a0b09c82f3bde",
+    "independent_reviewer_verdict": "FILLY_FINAL_EVALUATION_VALID",
+    "v5_bundle_verdict": "FILLY_COMBINED_EVAL_V5_BUNDLE_VALID"
+  },
+  "corpus": {
+    "PRELIMINARY_SYNTHETIC_TUNING": 8199,
+    "FILLY_MANUAL_GEC_POSITIVE_EXTENSION": 900,
+    "POOLED_COMBINED": 9099,
+    "NORM_predictions": 9099,
+    "RAW_predictions": 9099,
+    "prediction_rows": 18198
+  },
+  "authoritative_hashes": {
+    "anova_results.csv": "f425b181e367828f81ab3e3a020faeddcf4149f935c56e417644bd734c3d6d1b",
+    "anova_robustness_results.csv": "ff7534f16ae23041e5dd3191455ca2b7050f628e037ef2f985a9a460f468a962",
+    "deduplicated_metrics_manifest.json": "614ccd1453faf3c61aa3fce16498e03b232fd2ab51b54ffabb9cd6c160e3fa30",
+    "end_to_end_metrics.csv": "0304fc8e6260207d3362225186b5ce6212a804254ad96d9b2bae91c69f5c4542",
+    "evaluation_provenance.json": "9a1cd94e388e97f8dcc9b4a6a750a554f298df53954bd4f5b3f6427854c299d7",
+    "experiment_paper_tables.json": "ddee675dad99af3954996dd79667541f5b72ebeb2aca4e3cfe82d8bb57dcb0b2",
+    "fallback_transformation_metrics.csv": "6d81d02605b08a073964a58c5685d1d11e0f09e9f599a072d1b669a46756ab6a",
+    "family_noise_cross_tab.csv": "1e0b66464bf210f1396fc35a8a455c395f5db175c7964804ecfde4174ca4c4f4",
+    "FILLY_EXPERIMENT_PAPER_RESULTS.md": "b1ed35c155ae74c86c9bc2133104ce52447d864d51781c7b120f3f5bdec902d2",
+    "FILLY_FINAL_EVALUATION_REPORT.md": "540ae55d5d0afc9aeaac2450dc562459c3e2af9cea2adad9e810277bc457612e",
+    "FILLY_MANUSCRIPT_RESULTS_INSERTION_MAP.md": "66759d9c6914afe6a5c148b1725af4b4b757826a3b8faa3911a9fed4e19dfd29",
+    "FILLY_RESULTS_AND_DISCUSSION_DRAFT.md": "f5a32841b66e3c1809129ba62cb41abd37e92233b16a5f425605ff8fea6c1f8f",
+    "FILLY_SOP_ANSWERS.md": "9cb7d337d4f8b41bdb9d65fd4ca6a302c428b9ffcde3c3713d0d121ec3ab50fb",
+    "full_label_metrics.csv": "cfeb158d429eeabf736574a11e5bb83c87f4012eddf451130c8affafb92847d1",
+    "gec_family_metrics.csv": "018b214d817126fa0fbba6389056f3d34511fc86d7bd6cd7097513e10182a21e",
+    "gec_stage_metrics.csv": "62adee229646a1248b571ea01f78393d95f18128d554006151c4d20ec9f3372c",
+    "joined_row_level_predictions.parquet": "e1ded04c8aecb269a9013962b5531ed09621182cc64a35776811d8e9367c65bd",
+    "native_tag_diagnostics.csv": "d0fb6ea42aa395e8b8fd04684518569a1c2a3e5ea472a2f7fe6bddcd8d40e124",
+    "normalization_only_metrics.csv": "b023b21ed0fc4b84641eeb1bbe1db9547993cf17c8b38d7df1042a79cf6f176a",
+    "paired_robustness_statistics.csv": "c7dc93c8878fd600b6379639aafa053b4a8275fee7edfa16718839ee51933bc8",
+    "paired_row_metrics.parquet": "617a394a678f8b30d72e7d47b351668c022cb6259e86ce206b32419b8ee665a2",
+    "paired_sample_statistics.csv": "a8bd2b80019868049be6a23f9a8c46e9b8799d5265c12acff340e3e1d47a3c14",
+    "registered_tag_coverage.csv": "1149c2c0c03d4dc8971a904936f9afe9210064c47441f4b8e712f559eb109fbf",
+    "registered_tag_metrics.csv": "dbe4e0d7fb2069448d8fc6423f9ecafc017dfdc3e3a6413300de798832a1c104",
+    "scoring_manifest.json": "52aaac94bfea2af3acab509dc0cae4f2e08ec402d7cc842408b9e8225532078a",
+    "sop_answers.json": "95d868d48b8885f1daa9bdc0e4ea33b3914b7ae9ebbad99007c134f017941101",
+    "source_and_noise_stratified_metrics.csv": "a791f9d05886de9a1e9516b339e76b5436f4391a66808fc63b5e194c16a2dda1",
+    "statistical_analysis.json": "310bc6c7931745ad9af0fc736824a69b8e0a7d3675bea829c54f092b6cdaf328",
+    "support_cross_tabs.csv": "5a0cb26e2e5af62fd62dc1ef6c4ad03d9f08559fd80ac7baa711a8e5d40755a5",
+    "table_01.csv": "ff465ba21e1343f2c97db12a958afa6ca8334c1051da5eaa1d0f1b7deb20f0e4",
+    "table_02.csv": "a6cadfcb09bbba3cbc088685df604961dd9de52e0ee593acf3af0c6d3b1f56e1",
+    "table_03.csv": "ac2df14e7fea333f395bc613ac9e52558b67986eab03bae0c24fa78d590221c9",
+    "table_04.csv": "c23870179d2d95af3c0541c15f92057558eb1af1c1be27f771edbccac4589f7a",
+    "table_05.csv": "c2b9b3c66e37cc12b0818b735c0cec91858ff7b19ff66959a435588922113351",
+    "table_05_correction_manifest.json": "86a24f066345b199b543d9833abfc786bef3806814488d484fbb509c85d6f0a9",
+    "table_06.csv": "71b9377d48399e0a0eb562a66c7247c6850eb12097be3124aa172ad3325ec99c",
+    "table_07.csv": "761b0cea9e580f7857db211fda3b4b92a2253e6929278b0a2580b485fa39c7cc",
+    "table_08.csv": "b6c2ad0eb53eb69351298f58cb9eaf0dbcb97af545ecfd32a52299d25e5e38b0",
+    "table_09.csv": "054d98ae8a6a538c08849258666797eb0d6848e6b25f7968e0fd99dcc0ec5017",
+    "table_10.csv": "57d7c6ff189ab8a2d0d9c80ff5ba261c5051526737036869a6ecf7dd70e35eec",
+    "tag_coverage_correction_manifest.json": "793b92819ad04668be9dc5101e41e0088420691414797bf165f74bd274d251bf",
+    "tag_incidence_manifest.json": "9136d7db9a64edebd3790eb1d476d68f3e2e4cb866e687c8ac1d73029e2b0204",
+    "tag_noise_cross_tab.csv": "60607962cd5e40fd0ea409d1de93faf2e21c09b20154816bce15c5814151c35d",
+    "visualizations/all_figures.pdf": "f6535a77e954398039c859b7ed3c09fba15286eef0cd2ef89f6c149f14775ac6",
+    "visualizations/figure_01_normalized_vs_raw.png": "d3bcd8b4a5c55de0ae80f2a438ea693bd757e9e540b9c00df7bcdaab5e0bfac6",
+    "visualizations/figure_02_f05_by_noise.png": "e3d71f2ba8e7c927616d6c70ed22fdd92f72417db2c5022fc413b20942461a01",
+    "visualizations/figure_03_data_strata.png": "c0f9328596af2c977c248d2be1bd877721e1ca8cf010550a7634de8a139c900b",
+    "visualizations/figure_04_gec_family_f05.png": "56db9d9c7c3f7bc022ee58c0a89efa587bf0198e3f73b57873e60c1e0d758771",
+    "visualizations/figure_05_registered_tag_f05.png": "77ea71983d239af9277eea402ff69b89d0914400cf451766c34088d6e4775888",
+    "visualizations/make_plots.py": "e241d827e4d79289cc54709747cb0561671159dbe4e066d3062c550596729b73",
+    "visualizations/plot_manifest.json": "3e5735be002446639f8861c58679d3bde1fa52292f077edcb17ba330f246a7a5",
+    "visualizations/README.md": "2778ec66da08625a98fe9739d70eceeb3b58a47e92fbffe77e03b08e366c6a2b"
+  },
+  "supplemental_authoritative_hashes": {
+    "runtime_registered_sample_coverage.json": "e31007ea01319efcb82d41b28eb73c681b4d3f2ae803bcf31eb5fff9723c0e34",
+    "evaluation_limitations.json": "8570183994797548c6abdac357982c76c102973d71296212b115a4aea4bea3db"
+  },
+  "entries": [
+    {
+      "path": "C:\\Users\\admin\\Downloads\\Filly Dataset.xlsx",
+      "sha256": "242d2789888fd284ff05dcf4b43ab44ec0ab7bb3986bcfaaefac3b78e9eb356b",
+      "bytes": 264050,
+      "role": "original workbook source"
+    },
+    {
+      "path": "C:\\Users\\admin\\Downloads\\gec_inference_manifest.json",
+      "sha256": "027ae5959fd91d3c7b90df4d229998289fc05dbc7b35ebe24623610bf0c1892b",
+      "bytes": 1560,
+      "role": "inference run manifest"
+    },
+    {
+      "path": "C:\\Users\\admin\\Downloads\\stage3_predictions.parquet",
+      "sha256": "8a6b70923f63c581cc0c547eddd1f9757a334073763a51b5dfaa4404a7d07b77",
+      "bytes": 22407126,
+      "role": "v5-run prediction artifact"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/adapter_v3/candidate_d_normalized_inputs.parquet",
+      "sha256": "fd3f72cb8bec6c4b05aa190ff9d548165bface1714051af6493150aaf8166176",
+      "bytes": 3267956,
+      "role": "frozen Candidate D output"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/adapter_v3/combined_evaluation_dataset.parquet",
+      "sha256": "fd3f72cb8bec6c4b05aa190ff9d548165bface1714051af6493150aaf8166176",
+      "bytes": 3267956,
+      "role": "frozen combined evaluation dataset"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/adapter_v3/Filly_Dataset_GEC_Positive_Adapted.xlsx",
+      "sha256": "d70d1d45ae71ae169112d98f6b7772638bc328e4ac1aa98e06f6930e669799ef",
+      "bytes": 572192,
+      "role": "adapted manual source workbook"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/adapter_v3/filly_manual_gec_positive_adapted.parquet",
+      "sha256": "88997b7a8aff7ad58f9d207164f2cf55738478cbc862d6f79259741484aaa48b",
+      "bytes": 371390,
+      "role": "adapted manual source rows"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/adapter_v3/local_dataset_and_inference_inputs_manifest.json",
+      "sha256": "7030ba3c933bbb585e46d8c1ad3871779411d2d9875f70750a04531859fcf4ec",
+      "bytes": 2224,
+      "role": "source/count/schema manifest"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/adapter_v3/local_evaluation_gold.parquet",
+      "sha256": "fd3f72cb8bec6c4b05aa190ff9d548165bface1714051af6493150aaf8166176",
+      "bytes": 3267956,
+      "role": "local gold separated from model input"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/adapter_v3/manual_extension_data_quality_audit.json",
+      "sha256": "5a5239db4d85d6263d009d7e2831602a2d859fb6b337b4bce439d332257873e9",
+      "bytes": 20910,
+      "role": "manual-source quality audit"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/adapter_v3/manual_extension_leakage_audit.csv",
+      "sha256": "8df7685406baff9f9d3055db67cd29ebfd4dd2179e6ee5300c49f4e0f31136c0",
+      "bytes": 85,
+      "role": "bounded source-overlap audit"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/adapter_v3/manual_extension_tag_alignment_reassessment_v2.csv",
+      "sha256": "9a9b4d699a9a19305699c75473aad2d557ff24cfe5fe6fdfcabe3a35964852f7",
+      "bytes": 726995,
+      "role": "frozen manual-reference sidecar"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/adapter_v3/manual_extension_tag_audit.csv",
+      "sha256": "52eee95a5155785702e8149b0f80415367323e77de332d235273c7372921c26c",
+      "bytes": 798557,
+      "role": "manual tag audit"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/adapter_v4/gec_inference_inputs.parquet",
+      "sha256": "0bfeb9b9d827c9c865fc405b69b701b580386a93575a296338fa33a6bb2bdb35",
+      "bytes": 639100,
+      "role": "gold-free four-column inference input"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/adapter_v5/ANTIGRAVITY_V5_EXPECTED_HASHES.json",
+      "sha256": "216d164ab66fe6515a1ff7420abda9d9139197f157d52dc836f5e782b35708aa",
+      "bytes": 1421,
+      "role": "v5 asset and bundle pins"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/adapter_v5/ANTIGRAVITY_V5_PACKAGING_REVIEW.md",
+      "sha256": "9b9c7e09a7aa8078cd56366927333b3539147ba19fe6daf8c9ce06ea66596646",
+      "bytes": 4281,
+      "role": "independent v5 package verdict"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/adapter_v5/build_v5.py",
+      "sha256": "09c2b8d84d73a7ca8037f1a680232263aa5a96fde4a41be01bc61b3b28cf03ee",
+      "bytes": 9324,
+      "role": "v5 package builder source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/adapter_v5/filly_gec_inference_only_bundle.zip",
+      "sha256": "a5fdb5f6d11b90dc22ae9dcd0f059fa294934410223dde4f3fe514ea3fca1321",
+      "bytes": 1328160,
+      "role": "v5 inference package"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/adapter_v5/FILLY_GEC_INFERENCE_ONLY_v5.ipynb",
+      "sha256": "c5e254b736a8c91ee5cc006996810dd0381ee2f7d3e2f10bea2ffc2d8bdeb630",
+      "bytes": 6992,
+      "role": "v5 Colab notebook"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/adapter_v5/test_v5_bundle.py",
+      "sha256": "a89c47e8aa5b38fa7da355425d5a2bbdc0b4207e073ba50c162e8cce3fc8bbab",
+      "bytes": 3398,
+      "role": "v5 package validation source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/adapter_v5/v5_build_verification.json",
+      "sha256": "f17d81b6168f6a9300f70e9f3b28e269f89300dcc2bd21cf8c4bbbdfbab7492b",
+      "bytes": 2649,
+      "role": "v5 fresh-extraction verification"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/ANTIGRAVITY_FINAL_EVALUATION_PACKET.md",
+      "sha256": "0754fbad55496728f334232d6e13ee626991339ad190a38fc3bfc1e57cb88e47",
+      "bytes": 14171,
+      "role": "this final reproducibility packet"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/anova_results.csv",
+      "sha256": "f425b181e367828f81ab3e3a020faeddcf4149f935c56e417644bd734c3d6d1b",
+      "bytes": 10917,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/anova_robustness_results.csv",
+      "sha256": "ff7534f16ae23041e5dd3191455ca2b7050f628e037ef2f985a9a460f468a962",
+      "bytes": 23955,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/authoritative_hashes.json",
+      "sha256": "bcdf0bd762deed96ab0f25cd6c10ee927bfe7ebee61e7577b8cc936def76400f",
+      "bytes": 5273,
+      "role": "52-entry authoritative file-hash manifest"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/deduplicated_metrics_manifest.json",
+      "sha256": "614ccd1453faf3c61aa3fce16498e03b232fd2ab51b54ffabb9cd6c160e3fa30",
+      "bytes": 1948,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/end_to_end_metrics.csv",
+      "sha256": "0304fc8e6260207d3362225186b5ce6212a804254ad96d9b2bae91c69f5c4542",
+      "bytes": 8361,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/evaluation_limitations.json",
+      "sha256": "8570183994797548c6abdac357982c76c102973d71296212b115a4aea4bea3db",
+      "bytes": 1485,
+      "role": "supplemental authoritative limitation/coverage"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/evaluation_provenance.json",
+      "sha256": "9a1cd94e388e97f8dcc9b4a6a750a554f298df53954bd4f5b3f6427854c299d7",
+      "bytes": 1837,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/experiment_paper_tables.json",
+      "sha256": "ddee675dad99af3954996dd79667541f5b72ebeb2aca4e3cfe82d8bb57dcb0b2",
+      "bytes": 55602,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/fallback_transformation_metrics.csv",
+      "sha256": "6d81d02605b08a073964a58c5685d1d11e0f09e9f599a072d1b669a46756ab6a",
+      "bytes": 3782720,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/family_noise_cross_tab.csv",
+      "sha256": "1e0b66464bf210f1396fc35a8a455c395f5db175c7964804ecfde4174ca4c4f4",
+      "bytes": 10920,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/FILLY_EXPERIMENT_PAPER_RESULTS.md",
+      "sha256": "b1ed35c155ae74c86c9bc2133104ce52447d864d51781c7b120f3f5bdec902d2",
+      "bytes": 16638,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/FILLY_FINAL_EVALUATION_REPORT.md",
+      "sha256": "540ae55d5d0afc9aeaac2450dc562459c3e2af9cea2adad9e810277bc457612e",
+      "bytes": 7552,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/FILLY_MANUSCRIPT_RESULTS_INSERTION_MAP.md",
+      "sha256": "66759d9c6914afe6a5c148b1725af4b4b757826a3b8faa3911a9fed4e19dfd29",
+      "bytes": 2153,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/FILLY_RESULTS_AND_DISCUSSION_DRAFT.md",
+      "sha256": "f5a32841b66e3c1809129ba62cb41abd37e92233b16a5f425605ff8fea6c1f8f",
+      "bytes": 2275,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/FILLY_SOP_ANSWERS.md",
+      "sha256": "9cb7d337d4f8b41bdb9d65fd4ca6a302c428b9ffcde3c3713d0d121ec3ab50fb",
+      "bytes": 3212,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/full_label_metrics.csv",
+      "sha256": "cfeb158d429eeabf736574a11e5bb83c87f4012eddf451130c8affafb92847d1",
+      "bytes": 3925249,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/gec_family_metrics.csv",
+      "sha256": "018b214d817126fa0fbba6389056f3d34511fc86d7bd6cd7097513e10182a21e",
+      "bytes": 22588,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/gec_stage_metrics.csv",
+      "sha256": "62adee229646a1248b571ea01f78393d95f18128d554006151c4d20ec9f3372c",
+      "bytes": 8157,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/joined_row_level_predictions.parquet",
+      "sha256": "e1ded04c8aecb269a9013962b5531ed09621182cc64a35776811d8e9367c65bd",
+      "bytes": 37170951,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/native_tag_diagnostics.csv",
+      "sha256": "d0fb6ea42aa395e8b8fd04684518569a1c2a3e5ea472a2f7fe6bddcd8d40e124",
+      "bytes": 87444,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/normalization_only_metrics.csv",
+      "sha256": "b023b21ed0fc4b84641eeb1bbe1db9547993cf17c8b38d7df1042a79cf6f176a",
+      "bytes": 4070,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/paired_robustness_statistics.csv",
+      "sha256": "c7dc93c8878fd600b6379639aafa053b4a8275fee7edfa16718839ee51933bc8",
+      "bytes": 17711,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/paired_row_metrics.parquet",
+      "sha256": "617a394a678f8b30d72e7d47b351668c022cb6259e86ce206b32419b8ee665a2",
+      "bytes": 63676,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/paired_sample_statistics.csv",
+      "sha256": "a8bd2b80019868049be6a23f9a8c46e9b8799d5265c12acff340e3e1d47a3c14",
+      "bytes": 6274,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/registered_tag_coverage.csv",
+      "sha256": "1149c2c0c03d4dc8971a904936f9afe9210064c47441f4b8e712f559eb109fbf",
+      "bytes": 10636,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/registered_tag_metrics.csv",
+      "sha256": "dbe4e0d7fb2069448d8fc6423f9ecafc017dfdc3e3a6413300de798832a1c104",
+      "bytes": 108454,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/runtime_registered_sample_coverage.json",
+      "sha256": "e31007ea01319efcb82d41b28eb73c681b4d3f2ae803bcf31eb5fff9723c0e34",
+      "bytes": 3700,
+      "role": "supplemental authoritative limitation/coverage"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/scoring_manifest.json",
+      "sha256": "52aaac94bfea2af3acab509dc0cae4f2e08ec402d7cc842408b9e8225532078a",
+      "bytes": 8420,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/sop_answers.json",
+      "sha256": "95d868d48b8885f1daa9bdc0e4ea33b3914b7ae9ebbad99007c134f017941101",
+      "bytes": 34643,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/source_and_noise_stratified_metrics.csv",
+      "sha256": "a791f9d05886de9a1e9516b339e76b5436f4391a66808fc63b5e194c16a2dda1",
+      "bytes": 19644,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/statistical_analysis.json",
+      "sha256": "310bc6c7931745ad9af0fc736824a69b8e0a7d3675bea829c54f092b6cdaf328",
+      "bytes": 107171,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/supplemental_authoritative_hashes.json",
+      "sha256": "94831876e21ecc72c8d7329e3dc6dab195cf0fa2193a4140247ead5ebcd513f4",
+      "bytes": 219,
+      "role": "supplemental coverage/limitations hash manifest"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/support_cross_tabs.csv",
+      "sha256": "5a0cb26e2e5af62fd62dc1ef6c4ad03d9f08559fd80ac7baa711a8e5d40755a5",
+      "bytes": 131877,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/table_01.csv",
+      "sha256": "ff465ba21e1343f2c97db12a958afa6ca8334c1051da5eaa1d0f1b7deb20f0e4",
+      "bytes": 2329,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/table_02.csv",
+      "sha256": "a6cadfcb09bbba3cbc088685df604961dd9de52e0ee593acf3af0c6d3b1f56e1",
+      "bytes": 2365,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/table_03.csv",
+      "sha256": "ac2df14e7fea333f395bc613ac9e52558b67986eab03bae0c24fa78d590221c9",
+      "bytes": 1464,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/table_04.csv",
+      "sha256": "c23870179d2d95af3c0541c15f92057558eb1af1c1be27f771edbccac4589f7a",
+      "bytes": 678,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/table_05.csv",
+      "sha256": "c2b9b3c66e37cc12b0818b735c0cec91858ff7b19ff66959a435588922113351",
+      "bytes": 1608,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/table_05_correction_manifest.json",
+      "sha256": "86a24f066345b199b543d9833abfc786bef3806814488d484fbb509c85d6f0a9",
+      "bytes": 430,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/table_06.csv",
+      "sha256": "71b9377d48399e0a0eb562a66c7247c6850eb12097be3124aa172ad3325ec99c",
+      "bytes": 2706,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/table_07.csv",
+      "sha256": "761b0cea9e580f7857db211fda3b4b92a2253e6929278b0a2580b485fa39c7cc",
+      "bytes": 2470,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/table_08.csv",
+      "sha256": "b6c2ad0eb53eb69351298f58cb9eaf0dbcb97af545ecfd32a52299d25e5e38b0",
+      "bytes": 4797,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/table_09.csv",
+      "sha256": "054d98ae8a6a538c08849258666797eb0d6848e6b25f7968e0fd99dcc0ec5017",
+      "bytes": 856,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/table_10.csv",
+      "sha256": "57d7c6ff189ab8a2d0d9c80ff5ba261c5051526737036869a6ecf7dd70e35eec",
+      "bytes": 1641,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/tag_coverage_correction_manifest.json",
+      "sha256": "793b92819ad04668be9dc5101e41e0088420691414797bf165f74bd274d251bf",
+      "bytes": 614,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/tag_incidence_manifest.json",
+      "sha256": "9136d7db9a64edebd3790eb1d476d68f3e2e4cb866e687c8ac1d73029e2b0204",
+      "bytes": 543,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/tag_noise_cross_tab.csv",
+      "sha256": "60607962cd5e40fd0ea409d1de93faf2e21c09b20154816bce15c5814151c35d",
+      "bytes": 52478,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/visualizations/all_figures.pdf",
+      "sha256": "f6535a77e954398039c859b7ed3c09fba15286eef0cd2ef89f6c149f14775ac6",
+      "bytes": 56498,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/visualizations/figure_01_normalized_vs_raw.png",
+      "sha256": "d3bcd8b4a5c55de0ae80f2a438ea693bd757e9e540b9c00df7bcdaab5e0bfac6",
+      "bytes": 165340,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/visualizations/figure_02_f05_by_noise.png",
+      "sha256": "e3d71f2ba8e7c927616d6c70ed22fdd92f72417db2c5022fc413b20942461a01",
+      "bytes": 169316,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/visualizations/figure_03_data_strata.png",
+      "sha256": "c0f9328596af2c977c248d2be1bd877721e1ca8cf010550a7634de8a139c900b",
+      "bytes": 260266,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/visualizations/figure_04_gec_family_f05.png",
+      "sha256": "56db9d9c7c3f7bc022ee58c0a89efa587bf0198e3f73b57873e60c1e0d758771",
+      "bytes": 245948,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/visualizations/figure_05_registered_tag_f05.png",
+      "sha256": "77ea71983d239af9277eea402ff69b89d0914400cf451766c34088d6e4775888",
+      "bytes": 326424,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/visualizations/make_plots.py",
+      "sha256": "e241d827e4d79289cc54709747cb0561671159dbe4e066d3062c550596729b73",
+      "bytes": 18366,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/visualizations/plot_manifest.json",
+      "sha256": "3e5735be002446639f8861c58679d3bde1fa52292f077edcb17ba330f246a7a5",
+      "bytes": 2415,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/authoritative/visualizations/README.md",
+      "sha256": "2778ec66da08625a98fe9739d70eceeb3b58a47e92fbffe77e03b08e366c6a2b",
+      "bytes": 2360,
+      "role": "authoritative result or source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/build_antigravity_final_packet_hashes.py",
+      "sha256": "3e7510d74e1a7d80109e4e6a70a98cd0c4990ec5af1d2b7e45308abff6890177",
+      "bytes": 12838,
+      "role": "hash inventory builder"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/corrected_tag_coverage_v2.csv",
+      "sha256": "1149c2c0c03d4dc8971a904936f9afe9210064c47441f4b8e712f559eb109fbf",
+      "bytes": 10636,
+      "role": "corrected reference/runtime coverage output"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/deduplicated_metrics_manifest.json",
+      "sha256": "614ccd1453faf3c61aa3fce16498e03b232fd2ab51b54ffabb9cd6c160e3fa30",
+      "bytes": 1948,
+      "role": "deduplication provenance"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/FINAL_RESULT_ARTIFACT_INDEX.md",
+      "sha256": "79844d3174dca35d146df6a755b55aefacb5023acbde4e622abed98e879847ed",
+      "bytes": 26462,
+      "role": "preserved results index"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/FINAL_RESULT_ARTIFACT_INDEX_ADDENDUM_20261126.md",
+      "sha256": "df4113e59b32a1cbc10a76b3cbed5d32f5400e15151c2689e8d86296579e115e",
+      "bytes": 1119,
+      "role": "additive artifact-index classification"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/FRESH_ADVERSARIAL_REVIEW_RECORD.md",
+      "sha256": "c32bf0770deebe524be6cbb881f78b81dbfe7100864ef29c133546e7fcdd522c",
+      "bytes": 1217,
+      "role": "fresh final adversary verdict record"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/gec_family_metrics_final.csv",
+      "sha256": "018b214d817126fa0fbba6389056f3d34511fc86d7bd6cd7097513e10182a21e",
+      "bytes": 22588,
+      "role": "deduplicated methodology-family metrics"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/INDEPENDENT_RECOMPUTATION_REVIEW.md",
+      "sha256": "f11cf67e7c98ee7e1bb2369cb04e37a01f6a10a07b0faa9fb39ccbeffa0543ea",
+      "bytes": 6028,
+      "role": "independent raw-row recomputation record"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/provenance_gate.json",
+      "sha256": "9a1cd94e388e97f8dcc9b4a6a750a554f298df53954bd4f5b3f6427854c299d7",
+      "bytes": 1837,
+      "role": "validated provenance gate"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/registered_tag_metrics_final.csv",
+      "sha256": "dbe4e0d7fb2069448d8fc6423f9ecafc017dfdc3e3a6413300de798832a1c104",
+      "bytes": 108454,
+      "role": "deduplicated canonical tag metrics"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/registered_tag_metrics_with_incidence.csv",
+      "sha256": "fc91916f470a50b6e38a1e87e2fe8af0919cb378af19bf2d93066fb3d7ab95c6",
+      "bytes": 144678,
+      "role": "registered tag edit and sentence incidence"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/runtime_registered_sample_coverage.json",
+      "sha256": "e31007ea01319efcb82d41b28eb73c681b4d3f2ae803bcf31eb5fff9723c0e34",
+      "bytes": 3700,
+      "role": "runtime registered-sample and edit coverage"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/runtime_sample_coverage.py",
+      "sha256": "18b8ea2b9a83839862e6c1e4038c28ff73c8438e9156ff2b2fdeab631ac92112",
+      "bytes": 2287,
+      "role": "runtime sample-coverage calculator"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/score_outputs/aggregate_metrics.csv",
+      "sha256": "a791f9d05886de9a1e9516b339e76b5436f4391a66808fc63b5e194c16a2dda1",
+      "bytes": 19644,
+      "role": "26-row aggregate output"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/score_outputs/evaluation_manifest.json",
+      "sha256": "52aaac94bfea2af3acab509dc0cae4f2e08ec402d7cc842408b9e8225532078a",
+      "bytes": 8420,
+      "role": "scoring provenance manifest"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/score_outputs/paired_row_metrics.parquet",
+      "sha256": "617a394a678f8b30d72e7d47b351668c022cb6259e86ce206b32419b8ee665a2",
+      "bytes": 63676,
+      "role": "paired scored rows"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/score_outputs/row_level_condition_scores.parquet",
+      "sha256": "e1ded04c8aecb269a9013962b5531ed09621182cc64a35776811d8e9367c65bd",
+      "bytes": 37170951,
+      "role": "row-level scores and alignments"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/scoring_work/score_final_results_optimized.py",
+      "sha256": "cd38407b3595c93b6b4939165272bedc21eb417ffc36fe926ac6e863eb688afe",
+      "bytes": 53714,
+      "role": "final scorer source"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/statistics_work/analyze_results.py",
+      "sha256": "20174c04a3b5eba7fd716e0c80bdecab97e6595ece5ace9b923824d95f59de7b",
+      "bytes": 34261,
+      "role": "statistics and table generator"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/statistics_work/final/statistical_analysis.json",
+      "sha256": "310bc6c7931745ad9af0fc736824a69b8e0a7d3675bea829c54f092b6cdaf328",
+      "bytes": 107171,
+      "role": "paired/ANOVA/Kruskal results"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/statistics_work/final/statistics_provenance.json",
+      "sha256": "a88b94a9b806203727a7247ff02eb7857c68e7177feebbbe1773fc61b0505cf9",
+      "bytes": 968,
+      "role": "statistics provenance"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/table_05_corrected.csv",
+      "sha256": "c2b9b3c66e37cc12b0818b735c0cec91858ff7b19ff66959a435588922113351",
+      "bytes": 1608,
+      "role": "percentage-point-corrected Table 5"
+    },
+    {
+      "path": "Filly/reports/evaluation/combined_manual_extension/final_results_20261126/verify_antigravity_final_packet.py",
+      "sha256": "1787286156ba1e8b41e30aaf51e2f835fc3999708c7c408813e31a3da2099ea2",
+      "bytes": 1989,
+      "role": "read-only hash verifier"
+    },
+    {
+      "path": "Filly/reports/mock_defense_colab_eval_20261119/tokenizer_reference/asset_sha256.json",
+      "sha256": "880430de8db2a00b899ddb569370b5792834684f64d41987428a0b09c82f3bde",
+      "bytes": 689,
+      "role": "canonical frozen v5 encoder snapshot"
+    },
+    {
+      "path": "Filly/reports/mock_defense_colab_eval_20261119/tokenizer_reference/config.json",
+      "sha256": "a42c8a4bb706380fbedcf43011ec251b7a58c8813a253b82519ddc1dba2ca9c8",
+      "bytes": 717,
+      "role": "canonical frozen v5 encoder snapshot"
+    },
+    {
+      "path": "Filly/reports/mock_defense_colab_eval_20261119/tokenizer_reference/merges.txt",
+      "sha256": "59c36608e829462775c973a147031e06fa114e7e770d13aec29b5e5bd9d24941",
+      "bytes": 271924,
+      "role": "canonical frozen v5 encoder snapshot"
+    },
+    {
+      "path": "Filly/reports/mock_defense_colab_eval_20261119/tokenizer_reference/special_tokens_map.json",
+      "sha256": "c611b1f7d416eb001ee4f293d903ea8c88e703463f1d403f1866a0352743fd00",
+      "bytes": 772,
+      "role": "canonical frozen v5 encoder snapshot"
+    },
+    {
+      "path": "Filly/reports/mock_defense_colab_eval_20261119/tokenizer_reference/tokenizer.json",
+      "sha256": "cabd3923e6ea36f893a795cb969cf8b5ea46a8dde52f3a18732353fb88c22b73",
+      "bytes": 804178,
+      "role": "canonical frozen v5 encoder snapshot"
+    },
+    {
+      "path": "Filly/reports/mock_defense_colab_eval_20261119/tokenizer_reference/tokenizer_config.json",
+      "sha256": "ce9d55aa41f019c341fa67a0135192816078cea8c1559e80d6037095bf9f3cad",
+      "bytes": 1109,
+      "role": "canonical frozen v5 encoder snapshot"
+    },
+    {
+      "path": "Filly/reports/mock_defense_colab_eval_20261119/tokenizer_reference/vocab.json",
+      "sha256": "1f0873d47572ac985178c802762781b0f602e55e66a5dfd32e852d8599a3438a",
+      "bytes": 471748,
+      "role": "canonical frozen v5 encoder snapshot"
+    },
+    {
+      "path": "Grammar-Error-Correction/training_bundles/stage3_train_v2_20261119/src/filly_gec/evaluation/edit_metrics.py",
+      "sha256": "0359adb921904a355795702d9a2c74d8d7a1ca00582e644cd3bdb3982e46e8e4",
+      "bytes": 9066,
+      "role": "frozen operation edit scorer"
+    },
+    {
+      "path": "Grammar-Error-Correction/training_bundles/stage3_train_v2_20261119/src/filly_gec/tagging/align.py",
+      "sha256": "b9fb083ac25a5fc02aab280fdcf8f1366dfdce2220c6a5baa18afdb3dd21bf25",
+      "bytes": 22844,
+      "role": "frozen Stage 3 aligner"
+    },
+    {
+      "path": "Grammar-Error-Correction/training_bundles/stage3_train_v2_20261119/src/filly_gec/tagging/balarila_registry.py",
+      "sha256": "ed74685cfaa1f9dc52a111ca125e547c37edbb164c9812034138a80d1c414bcf",
+      "bytes": 3211,
+      "role": "frozen tag registry"
+    },
+    {
+      "path": "Grammar-Error-Correction/training_bundles/stage3_train_v2_20261119/src/filly_gec/tagging/tokenizer.py",
+      "sha256": "97780941048728aa165a0b2f28f6bb50405000503238ff044d6ff170f88e146e",
+      "bytes": 4614,
+      "role": "frozen scoring tokenizer"
+    }
+  ]
+}

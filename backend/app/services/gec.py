@@ -35,10 +35,40 @@ logger = logging.getLogger(__name__)
 
 MODEL_ID = "jcblaise/roberta-tagalog-large"
 MODEL_REVISION = "acb6b204dfb1afdd7476eae5da234cbcf8899846"
-TRANSFORMERS_VERSION = "5.16.1"
+TRANSFORMERS_VERSION = "5.22.1"
+STAGE3_TRANSFORMERS_VERSION = "5.22.1"
+STAGE3_RUN_ID = "stage3_train_v2_20261123T054508Z_6c3a645b"
+STAGE3_EPOCH = 2
+STAGE3_CHECKPOINT_FILENAME = "epoch_002.pt"
+STAGE3_CHECKPOINT_SHA256 = "90342b41f6971794baabfda31ffb5aea9f091f5c702b4f3de6c383eb257a4449"
+STAGE3_LABEL_VOCAB_SIZE = 1916
+STAGE3_LABEL_VOCAB_SHA256 = "bdd25157621dbefc05b1f312c297222f0a5291bf913f5139927b74e466f7e747"
+STAGE3_RESOLVED_CONFIG_SHA256 = "eaaaab6dd29ee2954775a8caad4f2566af1d78e48a8ea40da521bad4b3b5a1b3"
+STAGE3_TRAIN_SHA256 = "6c1a46c48a0006404ced9d2e1ec07e5b5189aa83a1ef6e5d6bcecfa28d714b2c"
+STAGE3_DEV_SHA256 = "f35e1a8bbcd5f6c83975ce522a641925f7b56b17b0461806a76043752326449a"
+STAGE2_PARENT_RUN_ID = "stage2_train_v2_20261119T034227Z_8562c670"
+STAGE2_PARENT_CHECKPOINT_SHA256 = "231d66eea531228bc7888689cd883ae692597c6c00aac70579e87368ea3e35fc"
+STAGE2_PARENT_SOURCE_MANIFEST_SHA256 = "cece9c03cb0b0067cbba1c7e9e0c6c4b723a4e8c4bf7bfb7a77f8c83d42be75e"
+STAGE2_SELECTION_RESULT_SHA256 = "64cc845cc219baa476f42597fbf976d6eb22a9bd54ba4d7fd0470f237e8e6e25"
+STAGE2_SELECTION_DEV_V2_SHA256 = "882f4749c4245a85392e6e63700692325e6a1e7496d58229217f31687b681746"
+STAGE3_ENCODER_ASSET_SHA256 = {
+    "config.json": "a42c8a4bb706380fbedcf43011ec251b7a58c8813a253b82519ddc1dba2ca9c8",
+    "merges.txt": "59c36608e829462775c973a147031e06fa114e7e770d13aec29b5e5bd9d24941",
+    "special_tokens_map.json": "c611b1f7d416eb001ee4f293d903ea8c88e703463f1d403f1866a0352743fd00",
+    "tokenizer.json": "cabd3923e6ea36f893a795cb969cf8b5ea46a8dde52f3a18732353fb88c22b73",
+    "tokenizer_config.json": "ce9d55aa41f019c341fa67a0135192816078cea8c1559e80d6037095bf9f3cad",
+    "vocab.json": "1f0873d47572ac985178c802762781b0f602e55e66a5dfd32e852d8599a3438a",
+}
+STAGE3_APPENDED_LABELS = (
+    "$TRANSFORM_INSERT_HYPHEN@3",
+    "$TRANSFORM_INSERT_HYPHEN@5",
+    "$TRANSFORM_INSERT_HYPHEN@6",
+)
+LEGACY_CHECKPOINT_PROFILE = "legacy"
+STAGE3_EPOCH2_CHECKPOINT_PROFILE = "stage3_epoch2"
 ADDITIONAL_KEEP_CONFIDENCE = 0.2
 MIN_ERROR_PROBABILITY = 0.5
-DEFAULT_ITERATIONS = 5
+DEFAULT_ITERATIONS = 1
 
 if TYPE_CHECKING:
     from app.schemas.schemas import GrammarCorrectionItem
@@ -104,11 +134,68 @@ class GECResult:
     metadata: Mapping[str, Any]
 
 
-def _default_checkpoint_path() -> Path:
+def _checkpoint_profile(profile: str | None = None) -> str:
+    """Resolve the explicit checkpoint profile, including values loaded from .env."""
+    configured = profile or os.environ.get("GECTOR_CHECKPOINT_PROFILE")
+    if configured is None:
+        try:
+            from app.core.config import settings
+
+            configured = settings.GECTOR_CHECKPOINT_PROFILE
+        except (ImportError, AttributeError):  # pragma: no cover - isolated service tests
+            configured = LEGACY_CHECKPOINT_PROFILE
+    if configured not in {LEGACY_CHECKPOINT_PROFILE, STAGE3_EPOCH2_CHECKPOINT_PROFILE}:
+        raise GECCheckpointError(
+            "GECTOR_CHECKPOINT_PROFILE must be 'legacy' or 'stage3_epoch2'"
+        )
+    return configured
+
+
+def _default_checkpoint_path(profile: str | None = None) -> Path:
     configured = os.environ.get("GECTOR_MODEL_PATH")
     if configured:
         return Path(configured).expanduser().resolve()
-    return Path(__file__).resolve().parents[3] / "best.pt"
+    selected_profile = profile or _checkpoint_profile()
+    try:
+        from app.core.config import settings
+
+        configured_path = settings.GECTOR_MODEL_PATH
+        if configured_path is not None:
+            return Path(configured_path).expanduser().resolve()
+        if settings.GECTOR_CHECKPOINT_PROFILE == selected_profile:
+            return settings.resolved_gec_model_path
+    except (ImportError, AttributeError):  # pragma: no cover - isolated service tests
+        pass
+    filename = (
+        STAGE3_CHECKPOINT_FILENAME
+        if selected_profile == STAGE3_EPOCH2_CHECKPOINT_PROFILE
+        else "best.pt"
+    )
+    return (Path(__file__).resolve().parents[3] / filename).resolve()
+
+
+def _sha256_file(path: Path) -> str:
+    digest = hashlib.sha256()
+    with path.open("rb") as handle:
+        for chunk in iter(lambda: handle.read(1024 * 1024), b""):
+            digest.update(chunk)
+    return digest.hexdigest()
+
+
+def _verify_canonical_stage3_file(path: Path) -> str:
+    """Pin the canonical epoch artifact by both filename and complete file hash."""
+    if path.name != STAGE3_CHECKPOINT_FILENAME:
+        raise GECCheckpointError(
+            f"Stage 3 epoch 2 profile requires the checkpoint to be named "
+            f"{STAGE3_CHECKPOINT_FILENAME}; found {path.name!r}"
+        )
+    actual_sha256 = _sha256_file(path)
+    if actual_sha256 != STAGE3_CHECKPOINT_SHA256:
+        raise GECCheckpointError(
+            "Stage 3 epoch 2 checkpoint SHA-256 mismatch: expected "
+            f"{STAGE3_CHECKPOINT_SHA256}, found {actual_sha256}"
+        )
+    return actual_sha256
 
 
 def _numpy_checkpoint_allowlist() -> list[Any]:
@@ -165,7 +252,11 @@ def _vocabulary_sha256(label_vocab: Mapping[str, int]) -> str:
     return hashlib.sha256(canonical.encode("utf-8")).hexdigest()
 
 
-def _validate_checkpoint(payload: Mapping[str, Any]) -> tuple[dict[str, int], dict[str, Any]]:
+def _validate_checkpoint(
+    payload: Mapping[str, Any],
+    *,
+    canonical_stage3: bool = False,
+) -> tuple[dict[str, int], dict[str, Any]]:
     if not isinstance(payload, Mapping):
         raise GECCheckpointError("checkpoint payload is malformed")
     if type(payload.get("format_version")) is not int or payload.get("format_version") != 1:
@@ -186,7 +277,7 @@ def _validate_checkpoint(payload: Mapping[str, Any]) -> tuple[dict[str, int], di
     ):
         raise GECCheckpointError("checkpoint contains a malformed SHA-256 hash entry")
 
-    if (metadata.get("selected_best") is not True
+    if ((not canonical_stage3 and metadata.get("selected_best") is not True)
             or config.get("model_id") != MODEL_ID
             or metadata.get("model_id") != MODEL_ID
             or config.get("model_revision") != MODEL_REVISION
@@ -199,6 +290,14 @@ def _validate_checkpoint(payload: Mapping[str, Any]) -> tuple[dict[str, int], di
     configured_run_id = config.get("run_id")
     if configured_run_id is not None and configured_run_id != metadata.get("run_id"):
         raise GECCheckpointError("checkpoint run identity differs between its config and metadata")
+    if canonical_stage3 and (
+        stage != "stage3"
+        or configured_run_id != STAGE3_RUN_ID
+        or metadata.get("run_id") != STAGE3_RUN_ID
+    ):
+        raise GECCheckpointError(
+            f"Stage 3 epoch 2 checkpoint must belong to run {STAGE3_RUN_ID}"
+        )
     if config.get("keep_label_id") != 0:
         raise GECCheckpointError("checkpoint KEEP label id differs from the inference contract")
     configured_scope = config.get("vocabulary_support_scope")
@@ -230,6 +329,17 @@ def _validate_checkpoint(payload: Mapping[str, Any]) -> tuple[dict[str, int], di
             or actual_vocab_hash != expected_vocab_hash
             or metadata.get("label_vocab_hash") != expected_vocab_hash):
         raise GECCheckpointError("checkpoint label vocabulary hash is missing or inconsistent")
+    if canonical_stage3:
+        if len(label_vocab) != STAGE3_LABEL_VOCAB_SIZE:
+            raise GECCheckpointError(
+                f"Stage 3 epoch 2 requires {STAGE3_LABEL_VOCAB_SIZE} labels; found {len(label_vocab)}"
+            )
+        if expected_vocab_hash != STAGE3_LABEL_VOCAB_SHA256:
+            raise GECCheckpointError("Stage 3 epoch 2 label vocabulary SHA-256 mismatch")
+        if tuple(label_vocab.get(label) for label in STAGE3_APPENDED_LABELS) != (1913, 1914, 1915):
+            raise GECCheckpointError(
+                "Stage 3 epoch 2 vocabulary is missing the three canonical appended labels"
+            )
     source_manifest_hash = hashes.get("phase10_manifest")
     if (not isinstance(source_manifest_hash, str)
             or len(source_manifest_hash) != 64
@@ -262,7 +372,49 @@ def _validate_checkpoint(payload: Mapping[str, Any]) -> tuple[dict[str, int], di
         if actual_shape != expected_shape:
             raise GECCheckpointError("checkpoint model heads do not match its label vocabulary and encoder")
 
-    if stage == "stage3":
+    if stage == "stage3" and canonical_stage3:
+        parent = metadata.get("stage3_parent")
+        config_parent = config.get("stage3_parent_provenance")
+        if not isinstance(parent, Mapping) or not isinstance(config_parent, Mapping):
+            raise GECCheckpointError("canonical Stage 3 checkpoint lacks parent provenance")
+        required_parent_fields = (
+            "run_id",
+            "checkpoint_sha256",
+            "selection_result_sha256",
+            "selection_dev_v2_sha256",
+            "selected_epoch",
+            "label_vocab_sha256",
+            "source_manifest_sha256",
+            "model_id",
+            "model_revision",
+            "model_state_loaded_strictly",
+            "stage3_train_sha256",
+            "stage3_dev_sha256",
+        )
+        if any(parent.get(key) != config_parent.get(key) for key in required_parent_fields):
+            raise GECCheckpointError("canonical Stage 3 parent provenance differs in config and metadata")
+        if (
+            parent.get("run_id") != STAGE2_PARENT_RUN_ID
+            or parent.get("checkpoint_sha256") != STAGE2_PARENT_CHECKPOINT_SHA256
+            or parent.get("selection_result_sha256") != STAGE2_SELECTION_RESULT_SHA256
+            or parent.get("selection_dev_v2_sha256") != STAGE2_SELECTION_DEV_V2_SHA256
+            or parent.get("selected_epoch") != 1
+            or parent.get("label_vocab_sha256") != STAGE3_LABEL_VOCAB_SHA256
+            or parent.get("source_manifest_sha256") != STAGE2_PARENT_SOURCE_MANIFEST_SHA256
+            or parent.get("model_id") != MODEL_ID
+            or parent.get("model_revision") != MODEL_REVISION
+            or parent.get("model_state_loaded_strictly") is not True
+            or parent.get("stage3_train_sha256") != STAGE3_TRAIN_SHA256
+            or parent.get("stage3_dev_sha256") != STAGE3_DEV_SHA256
+        ):
+            raise GECCheckpointError("canonical Stage 3 checkpoint has unexpected Stage 2 parent identity")
+        if (
+            config_hashes.get("resolved_config") != STAGE3_RESOLVED_CONFIG_SHA256
+            or config_hashes.get("stage3_train") != STAGE3_TRAIN_SHA256
+            or config_hashes.get("stage3_dev") != STAGE3_DEV_SHA256
+        ):
+            raise GECCheckpointError("canonical Stage 3 config hashes differ from the selected run")
+    elif stage == "stage3":
         parent = metadata.get("stage3_parent")
         parent_hash = hashes.get("stage2_parent_checkpoint")
         required_config_hashes = {"label_vocab", "phase10_manifest", "stage2_parent_checkpoint"}
@@ -290,6 +442,18 @@ def _validate_checkpoint(payload: Mapping[str, Any]) -> tuple[dict[str, int], di
     elif metadata.get("stage3_parent") is not None or hashes.get("stage2_parent_checkpoint") is not None:
         raise GECCheckpointError("Stage 2 checkpoint unexpectedly declares Stage 3 parent provenance")
 
+    training_state = payload.get("training_state")
+    if canonical_stage3 and (
+        not isinstance(training_state, Mapping)
+        or type(training_state.get("epoch")) is not int
+        or training_state.get("epoch") != STAGE3_EPOCH
+        or type(training_state.get("best_epoch")) is not int
+        or training_state.get("best_epoch") != STAGE3_EPOCH
+    ):
+        raise GECCheckpointError(
+            f"Stage 3 epoch 2 checkpoint training state does not identify epoch {STAGE3_EPOCH}"
+        )
+
     reproducibility = config.get("reproducibility_metadata")
     if reproducibility is None:
         reproducibility = {}
@@ -307,6 +471,8 @@ def _validate_checkpoint(payload: Mapping[str, Any]) -> tuple[dict[str, int], di
         "checkpoint_format_version": payload.get("format_version"),
         "stage": metadata.get("stage"),
         "selected_best": metadata.get("selected_best"),
+        "selected_epoch": training_state.get("best_epoch") if isinstance(training_state, Mapping) else None,
+        "canonical_stage3_epoch2": canonical_stage3,
         "run_id": metadata.get("run_id"),
         "model_id": metadata.get("model_id"),
         "model_revision": metadata.get("model_revision"),
@@ -318,7 +484,9 @@ def _validate_checkpoint(payload: Mapping[str, Any]) -> tuple[dict[str, int], di
         "dataset_status": dataset_status,
         "research_performance_status": research_status,
         "readiness_status": readiness,
-        "transformers_version": TRANSFORMERS_VERSION,
+        "transformers_version": (
+            STAGE3_TRANSFORMERS_VERSION if canonical_stage3 else TRANSFORMERS_VERSION
+        ),
     }
     return label_vocab, safe_metadata
 
@@ -348,6 +516,78 @@ def _snapshot_revision_from_tokenizer(tokenizer: Any) -> str:
             f"tokenizer assets do not prove the pinned model revision {MODEL_REVISION}"
         )
     return next(iter(revisions))
+
+
+def _stage3_tokenizer_snapshot_path(tokenizer: Any) -> Path:
+    """Locate the single revision snapshot proved by the tokenizer's own asset paths."""
+    revision = _snapshot_revision_from_tokenizer(tokenizer)
+    init_kwargs = getattr(tokenizer, "init_kwargs", None) or {}
+    paths = [
+        Path(value).expanduser().resolve()
+        for key, value in init_kwargs.items()
+        if (key.endswith("_file") or key == "tokenizer_file")
+        and isinstance(value, (str, os.PathLike))
+        and value not in (None, "")
+    ]
+    if not paths:
+        raise GECCheckpointError("pinned tokenizer exposes no asset paths to verify")
+    roots: set[Path] = set()
+    for asset_path in paths:
+        parts = asset_path.parts
+        if "snapshots" not in parts:
+            raise GECCheckpointError("pinned tokenizer asset has no verifiable snapshot")
+        index = parts.index("snapshots")
+        if index + 1 >= len(parts) or parts[index + 1].lower() != revision:
+            raise GECCheckpointError("pinned tokenizer assets refer to different revisions")
+        roots.add(Path(*parts[: index + 2]))
+    if len(roots) != 1:
+        raise GECCheckpointError("pinned tokenizer assets do not share one encoder snapshot")
+    root = next(iter(roots))
+    if (
+        root.name.lower() != revision
+        or root.parent.name != "snapshots"
+        or root.parent.parent.name != "models--jcblaise--roberta-tagalog-large"
+    ):
+        raise GECCheckpointError("tokenizer asset paths do not identify the pinned model snapshot")
+    return root
+
+
+def _verify_stage3_tokenizer_assets(
+    tokenizer: Any,
+    *,
+    snapshot_path: Path | None = None,
+) -> dict[str, str]:
+    """Verify the exact cached tokenizer/config bytes for canonical Stage 3."""
+    root = snapshot_path or _stage3_tokenizer_snapshot_path(tokenizer)
+    actual: dict[str, str] = {}
+    for filename, expected_sha256 in STAGE3_ENCODER_ASSET_SHA256.items():
+        asset_path = root / filename
+        if not asset_path.is_file():
+            raise GECCheckpointError(f"pinned tokenizer asset is missing: {filename}")
+        actual[filename] = _sha256_file(asset_path)
+        if actual[filename] != expected_sha256:
+            raise GECCheckpointError(f"pinned encoder/tokenizer asset SHA-256 mismatch: {filename}")
+    return actual
+
+
+def _validate_encoder_config_revision(
+    config: Any,
+    *,
+    canonical_stage3: bool = False,
+    snapshot_assets_verified: bool = False,
+) -> str | None:
+    """Require a commit hash, except after canonical snapshot bytes prove its identity."""
+    commit_hash = getattr(config, "_commit_hash", None)
+    if canonical_stage3:
+        if not snapshot_assets_verified:
+            raise GECCheckpointError(
+                "canonical encoder config requires verified tokenizer/config snapshot assets"
+            )
+        if commit_hash not in (None, MODEL_REVISION):
+            raise GECCheckpointError("loaded encoder config reports a conflicting model revision")
+    elif commit_hash != MODEL_REVISION:
+        raise GECCheckpointError("loaded encoder config does not prove the checkpoint's pinned revision")
+    return commit_hash
 
 
 def _select_device(device: str | None) -> Any:
@@ -381,47 +621,124 @@ def _load_runtime(
     device: str | None,
     cache_dir: str | None,
     local_files_only: bool,
+    checkpoint_profile: str,
 ) -> tuple[Any, Any, dict[str, int], dict[str, Any], Any]:
     if not checkpoint_path.is_file():
         raise FileNotFoundError(f"GEC checkpoint does not exist: {checkpoint_path}")
+    canonical_stage3 = checkpoint_profile == STAGE3_EPOCH2_CHECKPOINT_PROFILE
+    if checkpoint_profile not in {
+        LEGACY_CHECKPOINT_PROFILE,
+        STAGE3_EPOCH2_CHECKPOINT_PROFILE,
+    }:
+        raise GECCheckpointError(
+            "GECTOR_CHECKPOINT_PROFILE must be 'legacy' or 'stage3_epoch2'"
+        )
+    checkpoint_sha256 = (
+        _verify_canonical_stage3_file(checkpoint_path) if canonical_stage3 else None
+    )
     import torch
     import transformers
     from transformers import AutoConfig, AutoModel, AutoTokenizer
 
-    if transformers.__version__ != TRANSFORMERS_VERSION:
+    required_transformers = (
+        STAGE3_TRANSFORMERS_VERSION if canonical_stage3 else TRANSFORMERS_VERSION
+    )
+    if transformers.__version__ != required_transformers:
         raise GECCheckpointError(
-            f"checkpoint was trained with transformers=={TRANSFORMERS_VERSION}; "
+            f"checkpoint profile {checkpoint_profile!r} requires "
+            f"transformers=={required_transformers}; "
             f"found {transformers.__version__}"
         )
     payload = _read_checkpoint(checkpoint_path)
-    label_vocab, metadata = _validate_checkpoint(payload)
-    metadata["checkpoint_path"] = str(checkpoint_path)
-
-    config = AutoConfig.from_pretrained(
-        MODEL_ID,
-        revision=MODEL_REVISION,
-        cache_dir=cache_dir,
-        local_files_only=local_files_only,
+    label_vocab, metadata = _validate_checkpoint(
+        payload,
+        canonical_stage3=canonical_stage3,
     )
-    if getattr(config, "_commit_hash", None) != MODEL_REVISION:
-        raise GECCheckpointError("loaded encoder config does not prove the checkpoint's pinned revision")
+    metadata["checkpoint_path"] = str(checkpoint_path)
+    metadata["checkpoint_profile"] = checkpoint_profile
+    if checkpoint_sha256 is not None:
+        metadata["checkpoint_sha256"] = checkpoint_sha256
+
+    tokenizer = None
+    tokenizer_snapshot = None
+    tokenizer_assets = None
+    if canonical_stage3:
+        # Transformers may omit `_commit_hash` for a locally cached config.
+        # Prove the tokenizer snapshot bytes first, then load the config from
+        # that exact local snapshot before accepting an absent commit hash.
+        tokenizer = AutoTokenizer.from_pretrained(
+            MODEL_ID,
+            revision=MODEL_REVISION,
+            cache_dir=cache_dir,
+            local_files_only=local_files_only,
+            use_fast=True,
+            add_prefix_space=True,
+        )
+        if not getattr(tokenizer, "is_fast", False) or getattr(tokenizer, "add_prefix_space", None) is not True:
+            raise GECCheckpointError("checkpoint inference requires the pinned fast prefix-space tokenizer")
+        tokenizer_snapshot = _stage3_tokenizer_snapshot_path(tokenizer)
+        tokenizer_assets = _verify_stage3_tokenizer_assets(
+            tokenizer,
+            snapshot_path=tokenizer_snapshot,
+        )
+        config = AutoConfig.from_pretrained(
+            str(tokenizer_snapshot),
+            local_files_only=True,
+        )
+        config_revision = _validate_encoder_config_revision(
+            config,
+            canonical_stage3=True,
+            snapshot_assets_verified=True,
+        )
+        metadata["encoder_snapshot_revision"] = MODEL_REVISION
+        metadata["encoder_asset_sha256"] = tokenizer_assets
+    else:
+        # The 5.22.1 local config may omit its commit hash. Verify the exact
+        # pinned snapshot assets before allowing the absent-hash case.
+        tokenizer = AutoTokenizer.from_pretrained(
+            MODEL_ID,
+            revision=MODEL_REVISION,
+            cache_dir=cache_dir,
+            local_files_only=local_files_only,
+            use_fast=True,
+            add_prefix_space=True,
+        )
+        if not getattr(tokenizer, "is_fast", False) or getattr(tokenizer, "add_prefix_space", None) is not True:
+            raise GECCheckpointError("checkpoint inference requires the pinned fast prefix-space tokenizer")
+        tokenizer_snapshot = _stage3_tokenizer_snapshot_path(tokenizer)
+        tokenizer_assets = _verify_stage3_tokenizer_assets(
+            tokenizer,
+            snapshot_path=tokenizer_snapshot,
+        )
+        config = AutoConfig.from_pretrained(
+            str(tokenizer_snapshot),
+            local_files_only=True,
+        )
+        config_revision = _validate_encoder_config_revision(
+            config,
+            canonical_stage3=True,
+            snapshot_assets_verified=True,
+        )
+
     if (getattr(config, "hidden_size", None) != 1024
             or getattr(config, "num_hidden_layers", None) != 24
             or getattr(config, "vocab_size", None) != 30000
             or getattr(config, "max_position_embeddings", None) != 514):
         raise GECCheckpointError("loaded encoder config does not match checkpoint tensor dimensions")
 
-    tokenizer = AutoTokenizer.from_pretrained(
-        MODEL_ID,
-        revision=MODEL_REVISION,
-        cache_dir=cache_dir,
-        local_files_only=local_files_only,
-        use_fast=True,
-        add_prefix_space=True,
-    )
+    if tokenizer is None:
+        tokenizer = AutoTokenizer.from_pretrained(
+            MODEL_ID,
+            revision=MODEL_REVISION,
+            cache_dir=cache_dir,
+            local_files_only=local_files_only,
+            use_fast=True,
+            add_prefix_space=True,
+        )
     if not getattr(tokenizer, "is_fast", False) or getattr(tokenizer, "add_prefix_space", None) is not True:
         raise GECCheckpointError("checkpoint inference requires the pinned fast prefix-space tokenizer")
-    _snapshot_revision_from_tokenizer(tokenizer)
+    metadata["tokenizer_revision"] = _snapshot_revision_from_tokenizer(tokenizer)
+    metadata["encoder_config_revision"] = config_revision
 
     selected_device = _select_device(device)
 
@@ -683,12 +1000,18 @@ class GECService:
         checkpoint_path: str | Path | None = None,
         *,
         device: str | None = None,
+        checkpoint_profile: str | None = None,
         model: Any | None = None,
         tokenizer: Any | None = None,
         label_vocab: Mapping[str, int] | None = None,
         metadata: Mapping[str, Any] | None = None,
     ) -> None:
-        self.checkpoint_path = Path(checkpoint_path).expanduser().resolve() if checkpoint_path else _default_checkpoint_path()
+        self.checkpoint_profile = _checkpoint_profile(checkpoint_profile)
+        self.checkpoint_path = (
+            Path(checkpoint_path).expanduser().resolve()
+            if checkpoint_path
+            else _default_checkpoint_path(self.checkpoint_profile)
+        )
         self.iterations = int(os.environ.get("GECTOR_ITERATIONS", DEFAULT_ITERATIONS))
         if self.iterations < 1:
             raise ValueError("GECTOR_ITERATIONS must be at least one")
@@ -714,6 +1037,7 @@ class GECService:
                 device=device,
                 cache_dir=cache_dir,
                 local_files_only=local_files_only,
+                checkpoint_profile=self.checkpoint_profile,
             )
             import torch
 
@@ -943,14 +1267,47 @@ _gec_service: GECService | None = None
 _gec_service_lock = threading.Lock()
 
 
-def get_gec_service(device: str | None = None) -> GECService:
+def get_gec_service(
+    device: str | None = None,
+    *,
+    checkpoint_profile: str | None = None,
+    checkpoint_path: str | Path | None = None,
+) -> GECService:
     """Return the process-wide model service, initializing it at most once."""
     global _gec_service
+    requested_profile = _checkpoint_profile(checkpoint_profile)
+    requested_checkpoint_path = (
+        Path(checkpoint_path).expanduser().resolve()
+        if checkpoint_path is not None
+        else None
+    )
     if _gec_service is None:
         with _gec_service_lock:
             if _gec_service is None:
-                _gec_service = GECService(device=device)
+                service_options: dict[str, Any] = {
+                    "device": device,
+                    "checkpoint_profile": requested_profile,
+                }
+                if requested_checkpoint_path is not None:
+                    service_options["checkpoint_path"] = requested_checkpoint_path
+                _gec_service = GECService(
+                    **service_options,
+                )
                 logger.info("Loaded GEC checkpoint from %s", _gec_service.checkpoint_path)
+    if _gec_service.checkpoint_profile != requested_profile:
+        raise GECCheckpointError(
+            f"GEC service is already loaded with checkpoint profile "
+            f"{_gec_service.checkpoint_profile!r}; cannot honor requested profile "
+            f"{requested_profile!r} without reloading"
+        )
+    if (
+        requested_checkpoint_path is not None
+        and _gec_service.checkpoint_path != requested_checkpoint_path
+    ):
+        raise GECCheckpointError(
+            f"GEC service is already loaded from {_gec_service.checkpoint_path}; "
+            f"cannot honor requested checkpoint {requested_checkpoint_path} without reloading"
+        )
     if device is not None:
         requested_device = _select_device(device)
         if _gec_service.device != requested_device:

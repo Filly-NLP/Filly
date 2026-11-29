@@ -1,0 +1,64 @@
+{
+  "status": "SHORT_FUNCTION_WORD_DIAGNOSIS_COMPLETE",
+  "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING_DIAGNOSTIC",
+  "frozen_candidate_parquet_sha256": "99a92c4a1199ed496cda7559c0e5f9adaaf2ac460cd576a9cf17d1bc26b147db",
+  "diagnostic_script_sha256": "c1a378b30157882afc7e20614120f1b38244d3d690c217aa526037ee4c3edad3",
+  "function_word_inventory": [
+    "ako",
+    "ang",
+    "at",
+    "ay",
+    "ba",
+    "daw",
+    "di",
+    "din",
+    "ito",
+    "iyan",
+    "iyon",
+    "ka",
+    "kami",
+    "kayo",
+    "kita",
+    "ko",
+    "kung",
+    "lang",
+    "man",
+    "may",
+    "mga",
+    "mo",
+    "na",
+    "ng",
+    "nga",
+    "ni",
+    "oo",
+    "pa",
+    "po",
+    "raw",
+    "rin",
+    "sa",
+    "sana",
+    "si",
+    "sila",
+    "siya",
+    "tayo",
+    "to",
+    "yung"
+  ],
+  "source_occurrences": 77592,
+  "rows": 8199,
+  "outputs": {
+    "candidate_short_function_word_diagnostics.csv": {
+      "sha256": "06ecd2cf59adf7e50f8c344711836499446f53e7a445221a4ebc87252d3d992e",
+      "rows": 156
+    },
+    "candidate_short_function_word_examples.csv": {
+      "sha256": "a9f5b323021c299f0000df487ed69fa30bde47ea759c24adad5d7fade5bcf3c8",
+      "rows": 1088
+    },
+    "candidate_short_function_word_diagnostics.md": {
+      "sha256": "60536dc73e8446d8f6bcc0a376920d81ccefe8bee96dc2b97567be8a75b44b77",
+      "rows": null
+    }
+  },
+  "generated_at_utc": "2026-11-23T14:53:49.541554+00:00"
+}

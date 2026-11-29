@@ -25,7 +25,7 @@
   },
   "base_vocabulary": {
     "path": "backend/normalization/data/base_vocabulary.txt",
-    "sha256": "8832b8c7d54c026a85af104c0f3b78af5a3345d09f7225e34d650d54d2ed809b",
+    "sha256": "7c80a1fba3fc7f48adc2ab8a4db14623c2283cf9590c545b720a81b532fc09d0",
     "entry_count": 18029,
     "provenance_license": "backend/normalization/data/LICENSE.TagalogStemmer.txt"
   },

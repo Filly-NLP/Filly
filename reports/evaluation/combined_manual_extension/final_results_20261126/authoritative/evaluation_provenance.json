@@ -1,0 +1,33 @@
+{
+  "status": "VALIDATED",
+  "artifact_paths": {
+    "gold": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\adapter_v3\\local_evaluation_gold.parquet",
+    "input": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\adapter_v4\\gec_inference_inputs.parquet",
+    "prediction": "C:\\Users\\admin\\Downloads\\stage3_predictions.parquet",
+    "manifest": "C:\\Users\\admin\\Downloads\\gec_inference_manifest.json"
+  },
+  "sha256": {
+    "input": "0bfeb9b9d827c9c865fc405b69b701b580386a93575a296338fa33a6bb2bdb35",
+    "gold": "fd3f72cb8bec6c4b05aa190ff9d548165bface1714051af6493150aaf8166176",
+    "prediction": "8a6b70923f63c581cc0c547eddd1f9757a334073763a51b5dfaa4404a7d07b77",
+    "manifest": "027ae5959fd91d3c7b90df4d229998289fc05dbc7b35ebe24623610bf0c1892b"
+  },
+  "pins": {
+    "input": "0bfeb9b9d827c9c865fc405b69b701b580386a93575a296338fa33a6bb2bdb35",
+    "gold": "fd3f72cb8bec6c4b05aa190ff9d548165bface1714051af6493150aaf8166176",
+    "checkpoint": "90342b41f6971794baabfda31ffb5aea9f091f5c702b4f3de6c383eb257a4449",
+    "revision": "acb6b204dfb1afdd7476eae5da234cbcf8899846",
+    "encoder": "880430de8db2a00b899ddb569370b5792834684f64d41987428a0b09c82f3bde",
+    "prediction": "8a6b70923f63c581cc0c547eddd1f9757a334073763a51b5dfaa4404a7d07b77",
+    "manifest": "027ae5959fd91d3c7b90df4d229998289fc05dbc7b35ebe24623610bf0c1892b"
+  },
+  "samples": 9099,
+  "prediction_rows": 18198,
+  "conditions": {
+    "NORM": 9099,
+    "RAW": 9099
+  },
+  "all_id_joins_and_inputs_match": true,
+  "trace_json_parse": "PASS",
+  "limitation": "Prediction manifest does not record v5 ZIP hash; bundle source and model/input/encoder pins were checked independently."
+}

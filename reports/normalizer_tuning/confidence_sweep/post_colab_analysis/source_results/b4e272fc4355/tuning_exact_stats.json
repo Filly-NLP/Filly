@@ -1,0 +1,19 @@
+{
+  "evaluation_label": "TUNING-SET DIAGNOSTICS",
+  "winner_vs_old_norm": {
+    "first_only_exact": 697,
+    "second_only_exact": 890,
+    "both_exact": 1246,
+    "neither_exact": 5366,
+    "discordant_pairs": 1587,
+    "exact_mcnemar_p_two_sided": "1.39810074E-6"
+  },
+  "winner_vs_gec-only": {
+    "first_only_exact": 1943,
+    "second_only_exact": 0,
+    "both_exact": 0,
+    "neither_exact": 6256,
+    "discordant_pairs": 1943,
+    "exact_mcnemar_p_two_sided": "2.51043176E-585"
+  }
+}

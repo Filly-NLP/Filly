@@ -1,0 +1,3 @@
+# Production concurrency and lifecycle
+
+The real-weight application run used two workers and eight concurrent full-pipeline requests. Their outputs matched serial results, and the same model service instance was retained across requests. The prior focused normalizer test suite covers callback isolation and concurrent calls; the real pipeline probe did not directly prove isolation of arbitrary user callbacks or sustained high-load behavior. Startup failure checks and checkpoint identity tests are included in the backend suite. See [end-to-end evidence](END_TO_END_STAGE3_EPOCH2_REPORT.md) and [independent service review](END_TO_END_SERVICE_INDEPENDENT_REVIEW.md) for method and scope.

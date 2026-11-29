@@ -1,0 +1,42 @@
+{
+  "bundle_manifest": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\normalizer_tuning\\curated_mapping_sweep\\bundle_build_manifest_1387d009d1b1.json",
+  "bundle_sha256": "1387d009d1b1533edbc0073b73cb8befc72a8acef711da81b62895839f6aa393",
+  "bundle_zip": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\normalizer_tuning\\curated_mapping_sweep\\filly_curated_mapping_sweep_8199_1387d009d1b1_bundle.zip",
+  "candidate_artifact": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\normalizer_tuning\\curated_mapping_sweep\\candidate_run_01\\candidate_normalizer_inputs.parquet",
+  "candidate_artifact_sha256": "16a7bdd6bd4115d9301fafb30ff824fc1dad9ee3faddde6c1c764805cda7ba24",
+  "checkpoint_drive_path": "/content/drive/MyDrive/FILLY_GEC/runs/stage3_train_v2/stage3_train_v2_20261123T054508Z_6c3a645b/training/stage3_train_v2_20261123T054508Z_6c3a645b/epoch_002.pt",
+  "companion_notebook": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\normalizer_tuning\\curated_mapping_sweep\\FILLY_CURATED_MAPPING_SWEEP_8199_1387d009d1b1.ipynb",
+  "companion_notebook_sha256": "154566cc87cd9f20006f8ee743265f1b3fd02481763e246e769aeee1200cc82c",
+  "drive_destination": "/content/drive/MyDrive/FILLY_GEC/curated_mapping_sweep_8199",
+  "expected_result_subfolder": "results/16a7bdd6bd41",
+  "full_regeneration": {
+    "all_frozen_generation_diagnostics_match": true,
+    "candidate_artifact_sha256": "16a7bdd6bd4115d9301fafb30ff824fc1dad9ee3faddde6c1c764805cda7ba24",
+    "rows": 32796,
+    "status": "FULL_CANDIDATE_REGENERATION_MATCHED"
+  },
+  "mapping_review_verdict": "CURATED_MAPPING_SET_VALID",
+  "reuse_projection": {
+    "ambiguous_or_conflicting_full_strings_excluded": 0,
+    "anchor_reusable_rows": 8199,
+    "candidate_artifact_sha256": "16a7bdd6bd4115d9301fafb30ff824fc1dad9ee3faddde6c1c764805cda7ba24",
+    "candidate_count": 4,
+    "candidate_rows": 32796,
+    "confidence_cache_hashes": {
+      "candidate_manifest": "86fb15055f4fca6464e01b9b8f3472ddc94ef5d74ffe42466e2f41ffe7241789",
+      "candidates": "b4e272fc43553f8d2e8588f5979ad9919a66cf3bbf72c30b653ea626dea44ccb",
+      "output_manifest": "0176bb69d54d988417a95d7254afce4bb7188487b266acdc7d2682ff9c1ce886",
+      "outputs": "9884d7ba9fd21f293cd8dcb5eb1dcd82351a472ddd92937c8ca61de5c4dc27cd"
+    },
+    "expected_stage3_forward_sentence_inputs": 46,
+    "expected_unique_unresolved_sentence_forms": 46,
+    "reusable_rows": 32710,
+    "unique_unresolved_full_strings": 43,
+    "unresolved_rows": 86,
+    "validated_confidence_prediction_rows": 32796,
+    "validated_prior_prediction_rows_total": 65592,
+    "validated_short_token_prediction_rows": 32796
+  },
+  "status": "CURATED_MAPPING_SWEEP_COLAB_BUNDLE_FROZEN",
+  "test_v2_accessed": false
+}

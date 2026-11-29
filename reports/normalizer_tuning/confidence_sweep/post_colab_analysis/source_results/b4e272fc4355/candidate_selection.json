@@ -1,0 +1,70 @@
+{
+  "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+  "selection_rule_frozen_before_results": true,
+  "primary_metric": "highest aggregate common-source F0.5",
+  "tie_breakers": [
+    "Precision",
+    "ERR",
+    "Recall",
+    "Sentence Exact",
+    "fewer normalizer token edits",
+    "lower declared candidate_complexity",
+    "candidate name"
+  ],
+  "winner": "candidate_confidence_strong",
+  "ranking": [
+    {
+      "rank": 1,
+      "candidate_name": "candidate_confidence_strong",
+      "candidate_config_json": "{\"confidence_min_dld_margin\":3,\"max_edit_distance\":2,\"minimum_token_length_for_dld2\":5,\"use_curated_mappings\":true}",
+      "f0_5": 0.7225611161475699,
+      "precision": 0.7745202997611793,
+      "err": 45.36919256163305,
+      "recall": 0.5696892604034163,
+      "sentence_exact_rate": 0.23698011952677156,
+      "normalizer_token_edit_count": 4909,
+      "candidate_complexity": 3,
+      "selection_rule": "F0.5, precision, ERR, recall, exact rate, fewer normalizer token edits, lower declared candidate complexity, candidate name"
+    },
+    {
+      "rank": 2,
+      "candidate_name": "candidate_confidence_moderate",
+      "candidate_config_json": "{\"confidence_min_dld_margin\":2,\"max_edit_distance\":2,\"minimum_token_length_for_dld2\":5,\"use_curated_mappings\":true}",
+      "f0_5": 0.699948684114068,
+      "precision": 0.7387805632930982,
+      "err": 42.75849536616391,
+      "recall": 0.5783512023744625,
+      "sentence_exact_rate": 0.2353945603122332,
+      "normalizer_token_edit_count": 5701,
+      "candidate_complexity": 2,
+      "selection_rule": "F0.5, precision, ERR, recall, exact rate, fewer normalizer token edits, lower declared candidate complexity, candidate name"
+    },
+    {
+      "rank": 3,
+      "candidate_name": "candidate_confidence_weak",
+      "candidate_config_json": "{\"confidence_min_dld_margin\":1,\"max_edit_distance\":2,\"minimum_token_length_for_dld2\":5,\"use_curated_mappings\":true}",
+      "f0_5": 0.6716041070526847,
+      "precision": 0.6833541927409261,
+      "err": 39.826761160579075,
+      "recall": 0.6283845175358895,
+      "sentence_exact_rate": 0.26356872789364555,
+      "normalizer_token_edit_count": 7954,
+      "candidate_complexity": 1,
+      "selection_rule": "F0.5, precision, ERR, recall, exact rate, fewer normalizer token edits, lower declared candidate complexity, candidate name"
+    },
+    {
+      "rank": 4,
+      "candidate_name": "candidate_anchor_short_lt5_ed1",
+      "candidate_config_json": "{\"confidence_min_dld_margin\":null,\"max_edit_distance\":2,\"minimum_token_length_for_dld2\":5,\"use_curated_mappings\":true}",
+      "f0_5": 0.6691065951388805,
+      "precision": 0.6705651827812137,
+      "err": 41.31685747168211,
+      "recall": 0.6633351505239566,
+      "sentence_exact_rate": 0.2885717770459812,
+      "normalizer_token_edit_count": 9131,
+      "candidate_complexity": 0,
+      "selection_rule": "F0.5, precision, ERR, recall, exact rate, fewer normalizer token edits, lower declared candidate complexity, candidate name"
+    }
+  ],
+  "normalizer_transformations_for_tiebreak": "sum of canonical source-to-frozen-candidate token edit multiset counts"
+}

@@ -1,0 +1,1022 @@
+{
+  "excluded_surface_count": 34,
+  "excluded_surfaces": [
+    {
+      "annotation_targets": {
+        "tuloy": 12
+      },
+      "case_insensitive_key": "2loy",
+      "case_insensitive_reference_target_set": [
+        "magtuluy-tuloy",
+        "tuloy",
+        "tuloy-tuloy",
+        "tuluy-tuloy"
+      ],
+      "categories": [
+        "spelling_variation"
+      ],
+      "exclusion_reasons": [
+        "multiple_normalization_reference_targets"
+      ],
+      "noisy_surface": "2loy",
+      "prior_rejection_reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "reference_targets": {
+        "magtuluy-tuloy": 1,
+        "tuloy": 7,
+        "tuloy-tuloy": 1,
+        "tuluy-tuloy": 3
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [],
+      "support": 12,
+      "unique_contexts": 12
+    },
+    {
+      "annotation_targets": {
+        "ano": 39
+      },
+      "case_insensitive_key": "anu",
+      "case_insensitive_reference_target_set": [
+        "ano",
+        "ano-anong",
+        "anu-ano"
+      ],
+      "categories": [
+        "spelling_variation"
+      ],
+      "exclusion_reasons": [
+        "multiple_normalization_reference_targets"
+      ],
+      "noisy_surface": "anu",
+      "prior_rejection_reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "reference_targets": {
+        "ano": 37,
+        "ano-anong": 1,
+        "anu-ano": 1
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [],
+      "support": 39,
+      "unique_contexts": 38
+    },
+    {
+      "annotation_targets": {
+        "bata": 3
+      },
+      "case_insensitive_key": "bta",
+      "case_insensitive_reference_target_set": [
+        "bata",
+        "bata-bata"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "exclusion_reasons": [
+        "multiple_normalization_reference_targets"
+      ],
+      "noisy_surface": "bta",
+      "prior_rejection_reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "reference_targets": {
+        "bata": 2,
+        "bata-bata": 1
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [],
+      "support": 3,
+      "unique_contexts": 3
+    },
+    {
+      "annotation_targets": {
+        "hindi": 108
+      },
+      "case_insensitive_key": "di",
+      "case_insensitive_reference_target_set": [
+        "hindi",
+        "hinding-hindi"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "exclusion_reasons": [
+        "multiple_normalization_reference_targets"
+      ],
+      "noisy_surface": "di",
+      "prior_rejection_reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "reference_targets": {
+        "hindi": 107,
+        "hinding-hindi": 1
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "source_in_runtime_vocabulary",
+        "possible_valid_lexical_or_english_item",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "support": 108,
+      "unique_contexts": 107
+    },
+    {
+      "annotation_targets": {
+        "dapat": 4
+      },
+      "case_insensitive_key": "dpat",
+      "case_insensitive_reference_target_set": [
+        "dapat",
+        "karapat-dapat"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "exclusion_reasons": [
+        "multiple_normalization_reference_targets"
+      ],
+      "noisy_surface": "dpat",
+      "prior_rejection_reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "reference_targets": {
+        "dapat": 3,
+        "karapat-dapat": 1
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [],
+      "support": 4,
+      "unique_contexts": 4
+    },
+    {
+      "annotation_targets": {
+        "gabi": 4
+      },
+      "case_insensitive_key": "gbi",
+      "case_insensitive_reference_target_set": [
+        "gabi",
+        "gabi-gabi"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "exclusion_reasons": [
+        "multiple_normalization_reference_targets"
+      ],
+      "noisy_surface": "gbi",
+      "prior_rejection_reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "reference_targets": {
+        "gabi": 3,
+        "gabi-gabi": 1
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [],
+      "support": 4,
+      "unique_contexts": 4
+    },
+    {
+      "annotation_targets": {
+        "gabi": 6
+      },
+      "case_insensitive_key": "gvi",
+      "case_insensitive_reference_target_set": [
+        "gabi",
+        "gabi-gabi"
+      ],
+      "categories": [
+        "spelling_variation"
+      ],
+      "exclusion_reasons": [
+        "multiple_normalization_reference_targets"
+      ],
+      "noisy_surface": "gvi",
+      "prior_rejection_reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "reference_targets": {
+        "gabi": 4,
+        "gabi-gabi": 2
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [],
+      "support": 6,
+      "unique_contexts": 6
+    },
+    {
+      "annotation_targets": {
+        "hindi": 85
+      },
+      "case_insensitive_key": "hnd",
+      "case_insensitive_reference_target_set": [
+        "hindi",
+        "hinding-hindi"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "exclusion_reasons": [
+        "multiple_normalization_reference_targets"
+      ],
+      "noisy_surface": "hnd",
+      "prior_rejection_reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "reference_targets": {
+        "hindi": 84,
+        "hinding-hindi": 1
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [],
+      "support": 85,
+      "unique_contexts": 85
+    },
+    {
+      "annotation_targets": {
+        "hindi": 86
+      },
+      "case_insensitive_key": "hndi",
+      "case_insensitive_reference_target_set": [
+        "hindi",
+        "hinding-hindi"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "exclusion_reasons": [
+        "multiple_normalization_reference_targets"
+      ],
+      "noisy_surface": "hndi",
+      "prior_rejection_reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "reference_targets": {
+        "hindi": 84,
+        "hinding-hindi": 2
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [],
+      "support": 86,
+      "unique_contexts": 86
+    },
+    {
+      "annotation_targets": {
+        "ibig": 5
+      },
+      "case_insensitive_key": "ibg",
+      "case_insensitive_reference_target_set": [
+        "pag-ibig"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "exclusion_reasons": [
+        "annotation_target_disagrees_with_reference"
+      ],
+      "noisy_surface": "ibg",
+      "prior_rejection_reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "reference_targets": {
+        "pag-ibig": 5
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [],
+      "support": 5,
+      "unique_contexts": 5
+    },
+    {
+      "annotation_targets": {
+        "isip": 6
+      },
+      "case_insensitive_key": "icp",
+      "case_insensitive_reference_target_set": [
+        "isip",
+        "nag-isip",
+        "nagdadalawang-isip"
+      ],
+      "categories": [
+        "spelling_variation"
+      ],
+      "exclusion_reasons": [
+        "multiple_normalization_reference_targets"
+      ],
+      "noisy_surface": "icp",
+      "prior_rejection_reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "reference_targets": {
+        "isip": 1,
+        "nag-isip": 3,
+        "nagdadalawang-isip": 2
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [],
+      "support": 6,
+      "unique_contexts": 6
+    },
+    {
+      "annotation_targets": {
+        "ka": 7
+      },
+      "case_insensitive_key": "k",
+      "case_insensitive_reference_target_set": [
+        "ka",
+        "ka-bonding",
+        "ka-collab"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "exclusion_reasons": [
+        "multiple_normalization_reference_targets"
+      ],
+      "noisy_surface": "k",
+      "prior_rejection_reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "reference_targets": {
+        "ka": 5,
+        "ka-bonding": 1,
+        "ka-collab": 1
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [],
+      "support": 7,
+      "unique_contexts": 7
+    },
+    {
+      "annotation_targets": {
+        "lahat": 23
+      },
+      "case_insensitive_key": "lhat",
+      "case_insensitive_reference_target_set": [
+        "lahat",
+        "lahat-lahat"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "exclusion_reasons": [
+        "multiple_normalization_reference_targets"
+      ],
+      "noisy_surface": "lhat",
+      "prior_rejection_reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "reference_targets": {
+        "lahat": 22,
+        "lahat-lahat": 1
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [],
+      "support": 23,
+      "unique_contexts": 23
+    },
+    {
+      "annotation_targets": {
+        "mag": 19
+      },
+      "case_insensitive_key": "mg",
+      "case_insensitive_reference_target_set": [
+        "mag-aaway-away",
+        "mag-anak",
+        "mag-asawa",
+        "mag-concert",
+        "mag-cut",
+        "mag-dyowa",
+        "mag-guest",
+        "mag-host",
+        "mag-i-screen",
+        "mag-isip",
+        "mag-isip-isip",
+        "mag-shoutout",
+        "mag-showbiz",
+        "mag-uusap",
+        "mag-viral",
+        "mag-vivamax",
+        "mag-work"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "exclusion_reasons": [
+        "multiple_normalization_reference_targets"
+      ],
+      "noisy_surface": "mg",
+      "prior_rejection_reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "reference_targets": {
+        "mag-aaway-away": 1,
+        "mag-anak": 1,
+        "mag-asawa": 2,
+        "mag-concert": 1,
+        "mag-cut": 1,
+        "mag-dyowa": 1,
+        "mag-guest": 1,
+        "mag-host": 1,
+        "mag-i-screen": 1,
+        "mag-isip": 1,
+        "mag-isip-isip": 1,
+        "mag-shoutout": 1,
+        "mag-showbiz": 1,
+        "mag-uusap": 1,
+        "mag-viral": 2,
+        "mag-vivamax": 1,
+        "mag-work": 1
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [],
+      "support": 19,
+      "unique_contexts": 19
+    },
+    {
+      "annotation_targets": {
+        "may": 72
+      },
+      "case_insensitive_key": "my",
+      "case_insensitive_reference_target_set": [
+        "may",
+        "may-ari"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "exclusion_reasons": [
+        "multiple_normalization_reference_targets"
+      ],
+      "noisy_surface": "my",
+      "prior_rejection_reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "reference_targets": {
+        "may": 70,
+        "may-ari": 2
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "possible_valid_lexical_or_english_item",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "support": 72,
+      "unique_contexts": 71
+    },
+    {
+      "annotation_targets": {
+        "na": 136
+      },
+      "case_insensitive_key": "n",
+      "case_insensitive_reference_target_set": [
+        "na",
+        "na-post",
+        "na-shookt"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "exclusion_reasons": [
+        "multiple_normalization_reference_targets"
+      ],
+      "noisy_surface": "n",
+      "prior_rejection_reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "reference_targets": {
+        "na": 134,
+        "na-post": 1,
+        "na-shookt": 1
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "possible_valid_lexical_or_english_item",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "support": 136,
+      "unique_contexts": 135
+    },
+    {
+      "annotation_targets": {
+        "na": 136
+      },
+      "case_insensitive_key": "nah",
+      "case_insensitive_reference_target_set": [
+        "na",
+        "na-count"
+      ],
+      "categories": [
+        "spelling_variation"
+      ],
+      "exclusion_reasons": [
+        "multiple_normalization_reference_targets"
+      ],
+      "noisy_surface": "nah",
+      "prior_rejection_reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "reference_targets": {
+        "na": 135,
+        "na-count": 1
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "possible_valid_lexical_or_english_item",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "support": 136,
+      "unique_contexts": 136
+    },
+    {
+      "annotation_targets": {
+        "nakaka": 4
+      },
+      "case_insensitive_key": "naka2",
+      "case_insensitive_reference_target_set": [
+        "nakaka-bonding",
+        "nakaka-good",
+        "nakaka-praning",
+        "nakaka-temp"
+      ],
+      "categories": [
+        "spelling_variation"
+      ],
+      "exclusion_reasons": [
+        "multiple_normalization_reference_targets"
+      ],
+      "noisy_surface": "naka2",
+      "prior_rejection_reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "reference_targets": {
+        "nakaka-bonding": 1,
+        "nakaka-good": 1,
+        "nakaka-praning": 1,
+        "nakaka-temp": 1
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [],
+      "support": 4,
+      "unique_contexts": 4
+    },
+    {
+      "annotation_targets": {
+        "hindi": 133
+      },
+      "case_insensitive_key": "ndi",
+      "case_insensitive_reference_target_set": [
+        "hindi",
+        "hinding-hindi"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "exclusion_reasons": [
+        "multiple_normalization_reference_targets"
+      ],
+      "noisy_surface": "ndi",
+      "prior_rejection_reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "reference_targets": {
+        "hindi": 132,
+        "hinding-hindi": 1
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [],
+      "support": 133,
+      "unique_contexts": 132
+    },
+    {
+      "annotation_targets": {
+        "ni": 136
+      },
+      "case_insensitive_key": "ne",
+      "case_insensitive_reference_target_set": [
+        "ni",
+        "ni-livestream"
+      ],
+      "categories": [
+        "spelling_variation"
+      ],
+      "exclusion_reasons": [
+        "multiple_normalization_reference_targets"
+      ],
+      "noisy_surface": "ne",
+      "prior_rejection_reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "reference_targets": {
+        "ni": 135,
+        "ni-livestream": 1
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "possible_valid_lexical_or_english_item",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "support": 136,
+      "unique_contexts": 135
+    },
+    {
+      "annotation_targets": {
+        "ano": 19
+      },
+      "case_insensitive_key": "noh",
+      "case_insensitive_reference_target_set": [
+        "ano",
+        "anu-ano"
+      ],
+      "categories": [
+        "spelling_variation"
+      ],
+      "exclusion_reasons": [
+        "multiple_normalization_reference_targets"
+      ],
+      "noisy_surface": "noh",
+      "prior_rejection_reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "reference_targets": {
+        "ano": 16,
+        "anu-ano": 3
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [],
+      "support": 19,
+      "unique_contexts": 19
+    },
+    {
+      "annotation_targets": {
+        "ano": 18
+      },
+      "case_insensitive_key": "nu",
+      "case_insensitive_reference_target_set": [
+        "ano",
+        "anu-ano"
+      ],
+      "categories": [
+        "spelling_variation"
+      ],
+      "exclusion_reasons": [
+        "multiple_normalization_reference_targets"
+      ],
+      "noisy_surface": "nu",
+      "prior_rejection_reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "reference_targets": {
+        "ano": 17,
+        "anu-ano": 1
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [],
+      "support": 18,
+      "unique_contexts": 18
+    },
+    {
+      "annotation_targets": {
+        "pa": 75
+      },
+      "case_insensitive_key": "p",
+      "case_insensitive_reference_target_set": [
+        "pa",
+        "pa-grand",
+        "pa-thanksgiving"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "exclusion_reasons": [
+        "multiple_normalization_reference_targets"
+      ],
+      "noisy_surface": "p",
+      "prior_rejection_reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "reference_targets": {
+        "pa": 73,
+        "pa-grand": 1,
+        "pa-thanksgiving": 1
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [
+        "possible_valid_lexical_or_english_item",
+        "case_insensitive_match_may_rewrite_valid_source"
+      ],
+      "support": 75,
+      "unique_contexts": 75
+    },
+    {
+      "annotation_targets": {
+        "pare": 2
+      },
+      "case_insensitive_key": "par",
+      "case_insensitive_reference_target_set": [
+        "pare-pareho"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "exclusion_reasons": [
+        "annotation_target_disagrees_with_reference"
+      ],
+      "noisy_surface": "par",
+      "prior_rejection_reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "reference_targets": {
+        "pare-pareho": 2
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [],
+      "support": 2,
+      "unique_contexts": 2
+    },
+    {
+      "annotation_targets": {
+        "pag": 29
+      },
+      "case_insensitive_key": "pg",
+      "case_insensitive_reference_target_set": [
+        "pag",
+        "pag-aaral",
+        "pag-aari",
+        "pag-aaring",
+        "pag-aartista",
+        "pag-aayos",
+        "pag-alala",
+        "pag-amin",
+        "pag-aming",
+        "pag-aresto",
+        "pag-arte",
+        "pag-asa",
+        "pag-execute",
+        "pag-graduate",
+        "pag-ibig",
+        "pag-inom",
+        "pag-intindi",
+        "pag-iwas",
+        "pag-unawa",
+        "pag-uusap",
+        "pag-uusapan"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "exclusion_reasons": [
+        "multiple_normalization_reference_targets"
+      ],
+      "noisy_surface": "pg",
+      "prior_rejection_reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "reference_targets": {
+        "pag": 4,
+        "pag-aaral": 1,
+        "pag-aari": 1,
+        "pag-aaring": 2,
+        "pag-aartista": 1,
+        "pag-aayos": 1,
+        "pag-alala": 1,
+        "pag-amin": 2,
+        "pag-aming": 1,
+        "pag-aresto": 1,
+        "pag-arte": 1,
+        "pag-asa": 2,
+        "pag-execute": 1,
+        "pag-graduate": 1,
+        "pag-ibig": 3,
+        "pag-inom": 1,
+        "pag-intindi": 1,
+        "pag-iwas": 1,
+        "pag-unawa": 1,
+        "pag-uusap": 1,
+        "pag-uusapan": 1
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [],
+      "support": 29,
+      "unique_contexts": 29
+    },
+    {
+      "annotation_targets": {
+        "pang": 23
+      },
+      "case_insensitive_key": "png",
+      "case_insensitive_reference_target_set": [
+        "pang",
+        "pang-10",
+        "pang-forever",
+        "pang-piyansa"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "exclusion_reasons": [
+        "multiple_normalization_reference_targets"
+      ],
+      "noisy_surface": "png",
+      "prior_rejection_reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "reference_targets": {
+        "pang": 20,
+        "pang-10": 1,
+        "pang-forever": 1,
+        "pang-piyansa": 1
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [],
+      "support": 23,
+      "unique_contexts": 23
+    },
+    {
+      "annotation_targets": {
+        "pinagsasabi": 1
+      },
+      "case_insensitive_key": "pngssbi",
+      "case_insensitive_reference_target_set": [],
+      "categories": [
+        "abbreviation"
+      ],
+      "exclusion_reasons": [
+        "no_reference_aligned_target",
+        "reference_alignment_missing_for_occurrence"
+      ],
+      "noisy_surface": "pngssbi",
+      "prior_rejection_reason": "Rejected: insufficient repeated support for a general mapping.",
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "reference_targets": {},
+      "reference_unaligned_support": 1,
+      "risk_flags": [],
+      "support": 1,
+      "unique_contexts": 1
+    },
+    {
+      "annotation_targets": {
+        "relate": 2
+      },
+      "case_insensitive_key": "rel8",
+      "case_insensitive_reference_target_set": [
+        "naka-relate",
+        "nakaka-relate"
+      ],
+      "categories": [
+        "spelling_variation"
+      ],
+      "exclusion_reasons": [
+        "multiple_normalization_reference_targets"
+      ],
+      "noisy_surface": "rel8",
+      "prior_rejection_reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "reference_targets": {
+        "naka-relate": 1,
+        "nakaka-relate": 1
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [],
+      "support": 2,
+      "unique_contexts": 2
+    },
+    {
+      "annotation_targets": {
+        "sabay": 2
+      },
+      "case_insensitive_key": "sbay",
+      "case_insensitive_reference_target_set": [
+        "sabay",
+        "sabay-sabay"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "exclusion_reasons": [
+        "multiple_normalization_reference_targets"
+      ],
+      "noisy_surface": "sbay",
+      "prior_rejection_reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "reference_targets": {
+        "sabay": 1,
+        "sabay-sabay": 1
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [],
+      "support": 2,
+      "unique_contexts": 2
+    },
+    {
+      "annotation_targets": {
+        "sabay": 3
+      },
+      "case_insensitive_key": "sby",
+      "case_insensitive_reference_target_set": [
+        "sabay",
+        "sabay-sabay"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "exclusion_reasons": [
+        "multiple_normalization_reference_targets"
+      ],
+      "noisy_surface": "sby",
+      "prior_rejection_reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "reference_targets": {
+        "sabay": 2,
+        "sabay-sabay": 1
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [],
+      "support": 3,
+      "unique_contexts": 3
+    },
+    {
+      "annotation_targets": {
+        "sabi": 9
+      },
+      "case_insensitive_key": "svi",
+      "case_insensitive_reference_target_set": [
+        "sabi",
+        "sabi-sabi"
+      ],
+      "categories": [
+        "spelling_variation"
+      ],
+      "exclusion_reasons": [
+        "multiple_normalization_reference_targets"
+      ],
+      "noisy_surface": "svi",
+      "prior_rejection_reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "reference_targets": {
+        "sabi": 8,
+        "sabi-sabi": 1
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [],
+      "support": 9,
+      "unique_contexts": 9
+    },
+    {
+      "annotation_targets": {
+        "taga": 1
+      },
+      "case_insensitive_key": "tga",
+      "case_insensitive_reference_target_set": [
+        "taga-network"
+      ],
+      "categories": [
+        "abbreviation"
+      ],
+      "exclusion_reasons": [
+        "annotation_target_disagrees_with_reference"
+      ],
+      "noisy_surface": "tga",
+      "prior_rejection_reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "reference_targets": {
+        "taga-network": 1
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [],
+      "support": 1,
+      "unique_contexts": 1
+    },
+    {
+      "annotation_targets": {
+        "time": 8
+      },
+      "case_insensitive_key": "tym",
+      "case_insensitive_reference_target_set": [
+        "first-time",
+        "nag-time",
+        "time"
+      ],
+      "categories": [
+        "spelling_variation"
+      ],
+      "exclusion_reasons": [
+        "multiple_normalization_reference_targets"
+      ],
+      "noisy_surface": "tym",
+      "prior_rejection_reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "reference_targets": {
+        "first-time": 1,
+        "nag-time": 1,
+        "time": 6
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [],
+      "support": 8,
+      "unique_contexts": 8
+    },
+    {
+      "annotation_targets": {
+        "ulit": 1
+      },
+      "case_insensitive_key": "ulet",
+      "case_insensitive_reference_target_set": [
+        "paulit-ulit"
+      ],
+      "categories": [
+        "spelling_variation"
+      ],
+      "exclusion_reasons": [
+        "annotation_target_disagrees_with_reference"
+      ],
+      "noisy_surface": "ulet",
+      "prior_rejection_reason": "Rejected: conflicting normalized-reference targets in token alignment.",
+      "prior_review_status": "PREVIOUSLY_REJECTED",
+      "reference_targets": {
+        "paulit-ulit": 1
+      },
+      "reference_unaligned_support": 0,
+      "risk_flags": [],
+      "support": 1,
+      "unique_contexts": 1
+    }
+  ],
+  "report_scope": "Ambiguous, inconsistent, unaligned, or already-covered source forms; no target was selected by majority vote."
+}

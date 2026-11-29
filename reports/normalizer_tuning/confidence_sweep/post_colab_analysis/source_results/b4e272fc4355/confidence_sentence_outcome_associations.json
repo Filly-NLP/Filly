@@ -1,0 +1,13 @@
+{
+  "association_rows": 204,
+  "candidate_output_rows": 32796,
+  "candidate_output_sha256": "9884d7ba9fd21f293cd8dcb5eb1dcd82351a472ddd92937c8ca61de5c4dc27cd",
+  "checkpoint_sha256": "90342b41f6971794baabfda31ffb5aea9f091f5c702b4f3de6c383eb257a4449",
+  "diagnostic_events_sha256": "2f2fbb69355448bb50e19f2328b543e76e14dec1984dbdf3c416d0cef9b5c564",
+  "diagnostic_rows": 873380,
+  "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+  "interpretation": "Sentence-level association only; no token-level causal claim is supported.",
+  "output_path": "/content/drive/MyDrive/FILLY_GEC/normalizer_confidence_sweep_8199/results/b4e272fc4355/confidence_sentence_outcome_associations.csv",
+  "status": "CONFIDENCE_OUTCOME_ASSOCIATIONS_COMPLETE",
+  "test_v2_accessed": false
+}

@@ -1,0 +1,282 @@
+{
+  "baseline_control": {
+    "config_path": "candidate_config.baseline_control.json",
+    "config_sha256": "90e64c9178b342d436f22cae282c58b346842a613fcab7a2328b3eef6b16fa2b"
+  },
+  "canonical_scorer": {
+    "path": "scorer/src/filly_gec/evaluation/edit_metrics.py",
+    "sha256": "0359adb921904a355795702d9a2c74d8d7a1ca00582e644cd3bdb3982e46e8e4"
+  },
+  "checkpoint": {
+    "bytes": 4031115873,
+    "epoch": 2,
+    "external_filename": "epoch_002.pt",
+    "included_in_archive": false,
+    "run_id": "stage3_train_v2_20261123T054508Z_6c3a645b",
+    "sha256": "90342b41f6971794baabfda31ffb5aea9f091f5c702b4f3de6c383eb257a4449"
+  },
+  "dataset": {
+    "disclosure": "Checkpoint-selection development set; not an independent final test.",
+    "name": "Stage3 DEV_v2",
+    "path": "input/stage3_dev_v2.parquet",
+    "rows": 50400,
+    "sha256": "f35e1a8bbcd5f6c83975ce522a641925f7b56b17b0461806a76043752326449a"
+  },
+  "excluded_from_archive": [
+    "external Stage3 checkpoint",
+    "smoke and work/ outputs",
+    "__pycache__ and Python bytecode",
+    "TEST_v2 and challenge data"
+  ],
+  "files": [
+    {
+      "bytes": 20512,
+      "path": "baseline/backend/app/services/normalizer.py",
+      "sha256": "a8b0b2f861232accee297adc88e729173e47efe6bf6b6fab9898a414551e1b3b"
+    },
+    {
+      "bytes": 15035,
+      "path": "baseline/backend/artifacts/normalizer/curated_mappings.json",
+      "sha256": "e93b86277d628765b4a3afd55220cf9535bdbb5cca9a87b145b2593d54bd608f"
+    },
+    {
+      "bytes": 2582,
+      "path": "baseline/backend/artifacts/normalizer/metadata.json",
+      "sha256": "b4deb23d50755ca5fd11bb9972414e4d9812b5ee36cff4a16668502c30aa4b71"
+    },
+    {
+      "bytes": 20122,
+      "path": "baseline/backend/artifacts/normalizer/rules.json",
+      "sha256": "90a255b552f86a5a12d5f1651213d85e903573d3b32147a9a987adabd3f26138"
+    },
+    {
+      "bytes": 176236,
+      "path": "baseline/backend/artifacts/normalizer/vocabulary.txt",
+      "sha256": "31a2d2af1e0bff834778bffbdd297ad416ee6770056c1a992dc942b57f31b58c"
+    },
+    {
+      "bytes": 2312255,
+      "path": "baseline/backend/normalization/data/base_vocabulary.txt",
+      "sha256": "7c80a1fba3fc7f48adc2ab8a4db14623c2283cf9590c545b720a81b532fc09d0"
+    },
+    {
+      "bytes": 1100,
+      "path": "baseline/backend/normalization/data/LICENSE.TagalogStemmer.txt",
+      "sha256": "ccd84f08dba4a13f9a1d33f1035e32cd0abde51639fd8030b33bba07d130ec6d"
+    },
+    {
+      "bytes": 20529,
+      "path": "candidate/backend/app/services/normalizer.py",
+      "sha256": "0e1cf88f7bff998e7108ce363e4c305ec9120116d908d36a95f35a684788add9"
+    },
+    {
+      "bytes": 489,
+      "path": "candidate_config.baseline_control.json",
+      "sha256": "90e64c9178b342d436f22cae282c58b346842a613fcab7a2328b3eef6b16fa2b"
+    },
+    {
+      "bytes": 607,
+      "path": "candidate_config.json",
+      "sha256": "8fabf028a542787fc5203bd1a237064a54ea572aa0dd2d6aed502a9368b445a0"
+    },
+    {
+      "bytes": 15815,
+      "path": "infer_stage3_dev.py",
+      "sha256": "e7fed53d98695b16b54a9762a42e620ee16e1e33c7513b8352e58cc8603b3b07"
+    },
+    {
+      "bytes": 10120439,
+      "path": "input/stage3_dev_v2.parquet",
+      "sha256": "f35e1a8bbcd5f6c83975ce522a641925f7b56b17b0461806a76043752326449a"
+    },
+    {
+      "bytes": 78,
+      "path": "normalizer_support/app/__init__.py",
+      "sha256": "f9876714db29136f937b1a1000a431332771ba46583063a77c317f90700757b9"
+    },
+    {
+      "bytes": 73,
+      "path": "normalizer_support/app/schemas/__init__.py",
+      "sha256": "2f62123b79a1582d9b9aeb59a65c7184729588d2eb673fe00efaf49306405dd4"
+    },
+    {
+      "bytes": 307,
+      "path": "normalizer_support/app/schemas/schemas.py",
+      "sha256": "c499d4cd7e1f11ce9a3c714c68ac0670c3e1d2e545f46f05e1360537f4f89b72"
+    },
+    {
+      "bytes": 8176,
+      "path": "prepare_dev_inputs.py",
+      "sha256": "1332190f1ef6268b9a220600f569a0d5ea59838e5bd17dc02ff65371dcd88681"
+    },
+    {
+      "bytes": 6668,
+      "path": "README.md",
+      "sha256": "9e2716b26c80e93338ae73abbd1649af9c07d6b7134d5ddc05a7e37e2e1fffd0"
+    },
+    {
+      "bytes": 85,
+      "path": "requirements.txt",
+      "sha256": "df48ec42da9ffd1f143bcab036744138a499042d4409464f33d76c47e013437c"
+    },
+    {
+      "bytes": 1437,
+      "path": "runtime/lineage/resolved_config.json",
+      "sha256": "6fc8a8e0719e076284d0b494485680ff607805c028176aebc4e3bcc9ab3e843c"
+    },
+    {
+      "bytes": 35383,
+      "path": "runtime/lineage/run_manifest.json",
+      "sha256": "40f8f95918196c7eed4edfac149c9e67c0de8a850935a8afeed88624bd25b439"
+    },
+    {
+      "bytes": 15173,
+      "path": "runtime/lineage/stage2_dev_v2_selection_results.json",
+      "sha256": "64cc845cc219baa476f42597fbf976d6eb22a9bd54ba4d7fd0470f237e8e6e25"
+    },
+    {
+      "bytes": 15173,
+      "path": "runtime/lineage/stage2_selection_results.json",
+      "sha256": "64cc845cc219baa476f42597fbf976d6eb22a9bd54ba4d7fd0470f237e8e6e25"
+    },
+    {
+      "bytes": 0,
+      "path": "runtime/native/app/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "runtime/native/app/services/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 59057,
+      "path": "runtime/native/app/services/gec.py",
+      "sha256": "06cd25df396ea8cb6e39a9e9342c412f2f2b4b00bc28484a67e7f7533f242d83"
+    },
+    {
+      "bytes": 388,
+      "path": "runtime/native/app/services/gec_checkpoint/__init__.py",
+      "sha256": "d47a920fc39d84bc9163c1c2e1630c00802955befd018c3d8148c0ea9bf4b5bc"
+    },
+    {
+      "bytes": 3286,
+      "path": "runtime/native/app/services/gec_checkpoint/balarila_registry.py",
+      "sha256": "05d54c294376c278ec26aa036df0f2d4a6fad9f990d1ab4bf2bbd4bffb859590"
+    },
+    {
+      "bytes": 2780,
+      "path": "runtime/native/app/services/gec_checkpoint/losses.py",
+      "sha256": "416d7f6efb12b356585fd2b4e317f8bb89b0b0da70f2be6eadda4179c849951f"
+    },
+    {
+      "bytes": 5692,
+      "path": "runtime/native/app/services/gec_checkpoint/model.py",
+      "sha256": "d074fc4208142dc7aa1f4c7b7c198cc7c33d49c998b006a28f0ceae18eab0f42"
+    },
+    {
+      "bytes": 6401,
+      "path": "runtime/native/app/services/gec_checkpoint/predictor.py",
+      "sha256": "c3872636118bd9444a062df0fe1e70cdeaef9a5435135719346f32578ad61cd3"
+    },
+    {
+      "bytes": 5926,
+      "path": "runtime/native/app/services/gec_checkpoint/segmentation.py",
+      "sha256": "bfb2768b0cb139bdeafefa8a53950353303d563a405f452e5cbc9dff71d30011"
+    },
+    {
+      "bytes": 4751,
+      "path": "runtime/native/app/services/gec_checkpoint/tokenizer.py",
+      "sha256": "01d3acce69397dfe5753f9151631f73f1447caaf8a05d17ddfdc29bf6f6ec0c9"
+    },
+    {
+      "bytes": 23885,
+      "path": "runtime/native/app/services/gec_checkpoint/transforms.py",
+      "sha256": "d016880ca5f179618cfb00277647537c8d7c35cae1f4d178f48d16d23dc76fcd"
+    },
+    {
+      "bytes": 689,
+      "path": "runtime/tokenizer_reference/asset_sha256.json",
+      "sha256": "880430de8db2a00b899ddb569370b5792834684f64d41987428a0b09c82f3bde"
+    },
+    {
+      "bytes": 717,
+      "path": "runtime/tokenizer_reference/config.json",
+      "sha256": "a42c8a4bb706380fbedcf43011ec251b7a58c8813a253b82519ddc1dba2ca9c8"
+    },
+    {
+      "bytes": 271924,
+      "path": "runtime/tokenizer_reference/merges.txt",
+      "sha256": "59c36608e829462775c973a147031e06fa114e7e770d13aec29b5e5bd9d24941"
+    },
+    {
+      "bytes": 772,
+      "path": "runtime/tokenizer_reference/special_tokens_map.json",
+      "sha256": "c611b1f7d416eb001ee4f293d903ea8c88e703463f1d403f1866a0352743fd00"
+    },
+    {
+      "bytes": 804178,
+      "path": "runtime/tokenizer_reference/tokenizer.json",
+      "sha256": "cabd3923e6ea36f893a795cb969cf8b5ea46a8dde52f3a18732353fb88c22b73"
+    },
+    {
+      "bytes": 1109,
+      "path": "runtime/tokenizer_reference/tokenizer_config.json",
+      "sha256": "ce9d55aa41f019c341fa67a0135192816078cea8c1559e80d6037095bf9f3cad"
+    },
+    {
+      "bytes": 471748,
+      "path": "runtime/tokenizer_reference/vocab.json",
+      "sha256": "1f0873d47572ac985178c802762781b0f602e55e66a5dfd32e852d8599a3438a"
+    },
+    {
+      "bytes": 13347,
+      "path": "score_dev_pipeline.py",
+      "sha256": "c33a899bb656bfc4c550506f9ab77f8f07afc7363dc892ac7945e8f6ab7ae035"
+    },
+    {
+      "bytes": 80,
+      "path": "scorer/src/filly_gec/__init__.py",
+      "sha256": "72cc7a689358515bbd5b46cfac7eeac2df4128bc681e4c931afde208f204895b"
+    },
+    {
+      "bytes": 83,
+      "path": "scorer/src/filly_gec/evaluation/__init__.py",
+      "sha256": "2d36e9ba546fd30f575ffcc1b0e92c03e4e469bf1f4ba0fe40a2e313a6c935a3"
+    },
+    {
+      "bytes": 9066,
+      "path": "scorer/src/filly_gec/evaluation/edit_metrics.py",
+      "sha256": "0359adb921904a355795702d9a2c74d8d7a1ca00582e644cd3bdb3982e46e8e4"
+    },
+    {
+      "bytes": 80,
+      "path": "scorer/src/filly_gec/tagging/__init__.py",
+      "sha256": "48eed2be923052c40ef7a3ae6319908d072badf29e6c44d6c19beb8dc742cfb7"
+    },
+    {
+      "bytes": 4614,
+      "path": "scorer/src/filly_gec/tagging/tokenizer.py",
+      "sha256": "97780941048728aa165a0b2f28f6bb50405000503238ff044d6ff170f88e146e"
+    },
+    {
+      "bytes": 2302,
+      "path": "stage3_dev_cpu_timing.json",
+      "sha256": "a907373b9f9384f02e9d5b4f892bf67afb5cec8c2a1334035c303a2efb8ca827"
+    }
+  ],
+  "purpose": "Reproducible paired Stage3 DEV_v2 normalizer comparison",
+  "schema": "filly.normalizer_dev_eval_bundle_manifest.v1",
+  "selected_candidate": {
+    "artifact_path": "baseline/backend/artifacts/normalizer",
+    "code_path": "candidate/backend/app/services/normalizer.py",
+    "code_sha256": "0e1cf88f7bff998e7108ce363e4c305ec9120116d908d36a95f35a684788add9",
+    "config_path": "candidate_config.json",
+    "config_sha256": "8fabf028a542787fc5203bd1a237064a54ea572aa0dd2d6aed502a9368b445a0",
+    "curated_mappings_unchanged": true,
+    "enabled": true,
+    "minimum_token_length_for_dld2": 4,
+    "name": "short-token-dld1-below-length-4",
+    "selection_scope": "Provisional selection using the separate 78-pair normalizer DEV; end-to-end DEV_v2 comparison remains required."
+  }
+}

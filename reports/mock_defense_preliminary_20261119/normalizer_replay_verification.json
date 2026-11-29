@@ -1,0 +1,15 @@
+{
+  "checked": 8199,
+  "mismatches": 0,
+  "gold_equal_count": 2756,
+  "artifacts": {
+    "curated_mappings.json": "e93b86277d628765b4a3afd55220cf9535bdbb5cca9a87b145b2593d54bd608f",
+    "metadata.json": "b4deb23d50755ca5fd11bb9972414e4d9812b5ee36cff4a16668502c30aa4b71",
+    "rules.json": "90a255b552f86a5a12d5f1651213d85e903573d3b32147a9a987adabd3f26138",
+    "vocabulary.txt": "31a2d2af1e0bff834778bffbdd297ad416ee6770056c1a992dc942b57f31b58c"
+  },
+  "normalizer_source_sha256": "ab6621a1295800b166fedb84bb8c7f37402ac1ea718d8e50a57815912e0000a2",
+  "use_curated_mappings": true,
+  "method": "get_normalizer(settings.NORMALIZER_RULES_PATH, settings.NORMALIZER_VOCAB_PATH).normalize_text(non_normalized_input)[0]",
+  "gold_used_as_model_input": false
+}

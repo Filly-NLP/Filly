@@ -1,0 +1,55 @@
+{
+  "status": "CANDIDATE_D_NORMALIZATION_COMPLETE",
+  "candidate_name": "candidate_D_maximal_curated_one_total_per_sentence",
+  "configuration": {
+    "budget": "total_one",
+    "confidence_min_dld_margin": 3,
+    "curated_mapping_set": "maximal",
+    "selection_order": "exact_curated_then_automatic_confidence_then_start_offset"
+  },
+  "evaluation_label_existing": "PRELIMINARY_SYNTHETIC_TUNING",
+  "evaluation_label_manual": "FILLY_MANUAL_GEC_POSITIVE_EXTENSION",
+  "existing_rows": 8199,
+  "existing_rows_replayed_and_verified": 8199,
+  "manual_rows_normalized": 900,
+  "combined_rows": 9099,
+  "normalization_source_field": "non_normalized_input",
+  "normalization_reference_used_as_input": false,
+  "grammar_target_used_as_input": false,
+  "normalizer_outputs_equal_frozen_candidate_d_artifact": true,
+  "manual_normalization_completed_locally": true,
+  "hashes": {
+    "existing_dataset": "c9b984f0e986907a6dc0c993a75bc28a2f63238a18d2fcae68416ffc8330ce91",
+    "candidate_artifact": "26e84969817e16cb4bd71b95a9b21a8823ce2c0f66ad0f80b8f8e2ffbfb53bda",
+    "normalizer_source": "2c73a835e151eb7d62d8fc9ce562f57e0ed17ce24ec44eb6f91500d3c2e3a402",
+    "candidate_generator": "b607f70916de4ea2e1c21c746100f6014036d1465d33160ba91c33eb2635be47",
+    "maximal_mapping_file": "5db2bfce7e1afc1836b7a27be26bdc89b5da921522e5484ddbf3ccec3df9f014",
+    "rules": "90a255b552f86a5a12d5f1651213d85e903573d3b32147a9a987adabd3f26138",
+    "vocabulary": "31a2d2af1e0bff834778bffbdd297ad416ee6770056c1a992dc942b57f31b58c",
+    "curated_mappings": "e93b86277d628765b4a3afd55220cf9535bdbb5cca9a87b145b2593d54bd608f",
+    "maximal_mapping_payload_sha256": "90ca10d6420aa7d4dc0d155d70f6f25339b3c9691f4b9629765c84f3ba357bdb"
+  },
+  "inputs": {
+    "existing_dataset_sha256": "c9b984f0e986907a6dc0c993a75bc28a2f63238a18d2fcae68416ffc8330ce91",
+    "adapted_manual_dataset_sha256": "88997b7a8aff7ad58f9d207164f2cf55738478cbc862d6f79259741484aaa48b",
+    "frozen_candidate_artifact_sha256": "26e84969817e16cb4bd71b95a9b21a8823ce2c0f66ad0f80b8f8e2ffbfb53bda"
+  },
+  "output": {
+    "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\adapter_v3\\normalization_work\\candidate_d_normalized_inputs.parquet",
+    "sha256": "fd3f72cb8bec6c4b05aa190ff9d548165bface1714051af6493150aaf8166176",
+    "rows": 9099
+  },
+  "manual_operation_count_distribution": {
+    "0": 440,
+    "1": 369,
+    "2": 83,
+    "3": 8
+  },
+  "notes": [
+    "Candidate D source code, generator, mapping set, base normalizer resources, and existing dataset were validated against frozen hashes.",
+    "All 8,199 existing inputs were replayed through the frozen Candidate D selector and matched the frozen D output row-by-row.",
+    "Exactly one selected normalization operation maximum per sentence is enforced by the frozen Candidate D selector.",
+    "normalized_reference and grammar_target were retained for local evaluation only and never passed to Candidate D.",
+    "The existing 8,199 rows were used in Candidate D tuning and remain labeled PRELIMINARY_SYNTHETIC_TUNING."
+  ]
+}

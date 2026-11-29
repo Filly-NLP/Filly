@@ -1,0 +1,61 @@
+{
+  "status": "EQUIVALENCE_REPLAY_COMPLETE",
+  "input_rows": 9099,
+  "verified_frozen_inputs": {
+    "normalizer_source": "2c73a835e151eb7d62d8fc9ce562f57e0ed17ce24ec44eb6f91500d3c2e3a402",
+    "candidate_generator": "b607f70916de4ea2e1c21c746100f6014036d1465d33160ba91c33eb2635be47",
+    "maximal_mapping_file": "5db2bfce7e1afc1836b7a27be26bdc89b5da921522e5484ddbf3ccec3df9f014",
+    "candidate_artifact": "26e84969817e16cb4bd71b95a9b21a8823ce2c0f66ad0f80b8f8e2ffbfb53bda",
+    "synthetic_inputs": "29cfa780f3ae451ebc30181f2e1e116cea3d25780a857419094bc5a52f0aba3f",
+    "pooled_d": "f8ae8ee27f72c51ebf304bb436e039426b53afbe798296e04c74c4dc0aebb3f7",
+    "adapted_manual_dataset": "48b4151500abba377dccd628675608f4d43cf4a351ed45c70aa18e8611448401",
+    "normalizer_rules": "90a255b552f86a5a12d5f1651213d85e903573d3b32147a9a987adabd3f26138",
+    "normalizer_vocabulary": "31a2d2af1e0bff834778bffbdd297ad416ee6770056c1a992dc942b57f31b58c",
+    "normalizer_curated_mappings": "e93b86277d628765b4a3afd55220cf9535bdbb5cca9a87b145b2593d54bd608f"
+  },
+  "current_and_proposed_resource_load_seconds": {
+    "current_candidate_d_normalizer_resource_load_and_mapping_injection_seconds": 0.018555000016931444,
+    "proposed_candidate_d_normalizer_resource_load_and_mapping_compilation_seconds": 0.013321199978236109
+  },
+  "current_and_proposed_throughput_and_generation": {
+    "current_candidate_generation_seconds": 62.5573782020947,
+    "current_candidate_d_confidence_replay_seconds": 1.7886635995819233,
+    "proposed_candidate_generation_seconds": 69.17015280324267,
+    "proposed_overlap_resolution_seconds": 1.1048175005125813,
+    "proposed_selection_seconds": 0.46285239892313257,
+    "current_candidate_d_total_seconds": 64.74448210245464,
+    "proposed_unified_total_seconds": 71.08662399544846,
+    "current_candidate_d_rows_per_second": 140.53707288292654,
+    "proposed_unified_rows_per_second": 127.99876388253564,
+    "current_loop_wall_seconds_including_trace_comparison": 165.29010410001501,
+    "combined_python_tracemalloc_peak_bytes_including_rows_and_traces": 132055833,
+    "candidate_generation_seconds_per_row": {
+      "current_normalizer_text_generation": 0.006875192680744554,
+      "current_candidate_d_confidence_replay": 0.00019657804149707917,
+      "proposed_source_candidate_generation": 0.007601951071902701,
+      "proposed_overlap_resolution": 0.00012142185960133875,
+      "proposed_shared_selection": 5.086849092462167e-05
+    }
+  },
+  "python_memory_note": "tracemalloc includes comparison row/trace objects and excludes native allocator memory; no OS peak RSS claim",
+  "poc_module_sha256": "7bc6be332dd078673e789bfe8e2a1a14ac0c6bebc5ce69a8d000d77ac3fcfc65",
+  "harness_source_sha256_at_launch": "2f8af256461cdfd15d3d45c60ecbddb0c7d337c0b21f4654aea66b10bce5a9db",
+  "row_level_parquet_sha256": "5a3bfad7b7b363a08fb5cb13f9055adc85de5eb201464723dca93867ae285176",
+  "determinism_replay": {
+    "replayed_rows": 9099,
+    "trace_hash_mismatch_rows": 0,
+    "mismatch_sample_ids_first_20": [],
+    "deterministic_trace_sha256": "9d4183caf66e663b4464682821be29fab2251293ece20b22df80e967d0e43d2d",
+    "elapsed_seconds": 16.184342900000047,
+    "rows_per_second": 562.2100357253289
+  },
+  "post_run_scope_notes": {
+    "added_after_replay": true,
+    "row_level_parquet_unchanged": true,
+    "no_op_curated_matches_in_full_replay": 0,
+    "unmeasured_behavior_dimensions": [
+      "Diagnostic callback side effects for automatic tokens that overlap curated matches were not compared.",
+      "Rejected automatic-token diagnostics where generation has no best candidate were not compared."
+    ]
+  }
+}

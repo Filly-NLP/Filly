@@ -1,0 +1,9 @@
+{
+  "source_sha256": "ab42b64af922c6f045f4413de5dad1033c073767125402e7a17b1d178234c9a8",
+  "sidecar_sha256": "9a9b4d699a9a19305699c75473aad2d557ff24cfe5fe6fdfcabe3a35964852f7",
+  "gold_sha256": "fd3f72cb8bec6c4b05aa190ff9d548165bface1714051af6493150aaf8166176",
+  "output_sha256": "1149c2c0c03d4dc8971a904936f9afe9210064c47441f4b8e712f559eb109fbf",
+  "rows": 14,
+  "correction": "Source-reference status counter matched exact UNRESOLVED rather than prefixed corrected statuses; joins v2 sidecar and counts both UNRESOLVED_* statuses. Runtime alignment and TP/FP/FN unchanged.",
+  "manual_unresolved": 189
+}

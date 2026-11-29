@@ -1,0 +1,116 @@
+﻿ M README.md
+ M backend/app/__pycache__/__init__.cpython-314.pyc
+ M backend/app/__pycache__/main.cpython-314.pyc
+ M backend/app/api/__pycache__/__init__.cpython-314.pyc
+ M backend/app/api/__pycache__/endpoints.cpython-314.pyc
+ M backend/app/core/__pycache__/__init__.cpython-314.pyc
+ M backend/app/core/__pycache__/config.cpython-314.pyc
+ M backend/app/core/config.py
+ M backend/app/database/__pycache__/__init__.cpython-314.pyc
+ M backend/app/database/__pycache__/database.cpython-314.pyc
+ M backend/app/models/__pycache__/__init__.cpython-314.pyc
+ M backend/app/models/__pycache__/models.cpython-314.pyc
+ M backend/app/schemas/__pycache__/schemas.cpython-314.pyc
+ M backend/app/services/__pycache__/__init__.cpython-314.pyc
+ M backend/app/services/__pycache__/gec.cpython-314.pyc
+ M backend/app/services/__pycache__/normalizer.cpython-314.pyc
+ M backend/app/services/alignment.py
+ M backend/app/services/filly_pipeline.py
+ M backend/app/services/gec.py
+ M backend/artifacts/normalizer/metadata.json
+ M backend/artifacts/normalizer/rules.json
+ M backend/artifacts/normalizer/vocabulary.txt
+ M backend/tests/test_api.py
+ M frontend/src/fillyApp.js
+ M frontend/src/fillyTemplate.html
+ M frontend/src/index.css
+ M frontend/src/presentation.js
+ M frontend/src/suggestions.js
+ M frontend/tests/decisions.test.js
+ M frontend/tests/suggestions.test.js
+?? .stage3-remediation/
+?? backend/reports/bounded_duplication_git_finalization.json
+?? backend/reports/bounded_duplication_git_finalization.md
+?? backend/reports/bounded_finalization_staged_Filly.diff
+?? backend/reports/bounded_finalization_staged_Grammar-Error-Correction.diff
+?? backend/reports/bounded_finalization_staged_Grammar-Error-Generator.diff
+?? backend/reports/diverse_duplicate_preparation/baseline_git_state.json
+?? backend/reports/diverse_duplicate_preparation/continuation_preflight.json
+?? backend/reports/diverse_duplicate_preparation/continuation_preflight_final.json
+?? backend/reports/diverse_duplicate_preparation/continuation_preflight_final_e1.json
+?? backend/reports/diverse_duplicate_preparation/files_changed_manifest.json
+?? backend/reports/diverse_duplicate_preparation/final_git_state.json
+?? backend/reports/diverse_duplicate_preparation/gec_unittest_discover.log
+?? backend/reports/diverse_duplicate_preparation/next_training_command.ps1
+?? backend/reports/diverse_duplicate_preparation/protected_baseline.json
+?? backend/reports/diverse_duplicate_preparation/protected_validation.json
+?? backend/reports/diverse_duplicate_preparation/scoped_whitespace_validation.json
+?? backend/reports/duplicate-all-five-final2-pytest/
+?? backend/reports/duplicate-backend-pytest/
+?? backend/reports/duplicate-baseline-pytest/
+?? backend/reports/duplicate-focused-final3-pytest/
+?? backend/reports/duplicate-geg-pytest/
+?? backend/reports/duplicate_bounded_focused_evaluation.md
+?? backend/reports/duplicate_checks.json
+?? backend/reports/duplicate_data_dev_stress.csv
+?? backend/reports/duplicate_data_duplicate_examples.csv
+?? backend/reports/duplicate_data_duplicate_token_distribution.csv
+?? backend/reports/duplicate_data_final_train_examples.csv
+?? backend/reports/duplicate_data_geg_duplicate_token_distribution.csv
+?? backend/reports/duplicate_data_identity_repeat_examples.csv
+?? backend/reports/duplicate_data_identity_repeat_examples.json
+?? backend/reports/duplicate_data_identity_repeats.json
+?? backend/reports/duplicate_data_identity_repeats.md
+?? backend/reports/duplicate_data_report.json
+?? backend/reports/duplicate_data_report.md
+?? backend/reports/duplicate_data_tag_distribution.csv
+?? backend/reports/duplicate_evaluator_counts.json
+?? backend/reports/duplicate_evaluator_findings.md
+?? backend/reports/duplicate_file_inventory.md
+?? backend/reports/duplicate_files_manifest.json
+?? backend/reports/duplicate_git_state.txt
+?? backend/reports/duplicate_historical_category_baseline.json
+?? backend/reports/duplicate_inference_benchmark_facts.json
+?? backend/reports/duplicate_inference_benchmark_predictions.jsonl
+?? backend/reports/duplicate_inference_benchmark_report.md
+?? backend/reports/duplicate_inference_facts.json
+?? backend/reports/duplicate_inference_predictions.jsonl
+?? backend/reports/duplicate_inference_predictions_raw.jsonl
+?? backend/reports/duplicate_inference_rejections.json
+?? backend/reports/duplicate_inference_report.md
+?? backend/reports/duplicate_inference_selection_ranks.json
+?? backend/reports/duplicate_inference_stress_cases.jsonl
+?? backend/reports/duplicate_inference_stress_manifest.json
+?? backend/reports/duplicate_near_overlap.csv
+?? backend/reports/duplicate_near_overlap.json
+?? backend/reports/duplicate_preservation.json
+?? backend/reports/duplicate_protected_hashes.json
+?? backend/reports/duplicate_regression_results.md
+?? backend/reports/duplicate_review.md
+?? backend/reports/duplicate_stress_alignment.json
+?? backend/reports/duplicate_stress_alignment_initial.json
+?? backend/reports/duplicate_training_experiment.md
+?? backend/reports/duplicate_twenty_example_trace.json
+?? backend/reports/duplicate_word_baseline.json
+?? backend/reports/duplicate_word_failures.csv
+?? backend/reports/duplicate_word_investigation.md
+?? backend/reports/duplicate_word_plan.md
+?? backend/reports/duplicate_word_stress_results.csv
+?? backend/reports/duplicate_word_stress_summary.json
+?? backend/scripts/audit_duplicate_data.py
+?? backend/scripts/audit_duplicate_identity_repeats.py
+?? backend/scripts/audit_duplicate_near_overlap.py
+?? backend/scripts/finalize_duplicate_bounded_saved_predictions.py
+?? backend/scripts/summarize_duplicate_bounded_parent_run.py
+?? backend/tests/test_duplicate_data_audit.py
+?? backend/tests/test_duplicate_evaluation.py
+?? backend/tests/test_duplicate_near_overlap.py
+?? backend/tests/test_finalize_duplicate_bounded_saved_predictions.py
+?? backend/tests/test_informal_challenge_v1.py
+?? defense_outputs/
+?? docs/program_documentation/
+?? frontend/src/analysisUiState.js
+?? frontend/tests/presentation.test.js
+?? reports/
+?? resources/
+?? scripts/

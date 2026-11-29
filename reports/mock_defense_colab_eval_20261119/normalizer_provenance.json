@@ -1,0 +1,46 @@
+{
+  "status": "VERIFIED_MATCH",
+  "evaluation_label": "PRELIMINARY SYNTHETIC-ONLY",
+  "rows": 8199,
+  "verified_rows": 8199,
+  "mismatch_count": 0,
+  "source_dataset_sha256": "c9b984f0e986907a6dc0c993a75bc28a2f63238a18d2fcae68416ffc8330ce91",
+  "normalizer_outputs_parquet_sha256": "29cfa780f3ae451ebc30181f2e1e116cea3d25780a857419094bc5a52f0aba3f",
+  "produced_by": "get_normalizer(rules_path=Settings.NORMALIZER_RULES_PATH, vocabulary_path=Settings.NORMALIZER_VOCAB_PATH).normalize_text(non_normalized_input)[0]",
+  "configuration": {
+    "max_edit_distance": 2,
+    "use_curated_mappings": true,
+    "max_ngram": 2,
+    "candidate_cutoff": 100
+  },
+  "normalizer_metadata_parameters": {
+    "min_ngram": 2,
+    "max_ngram": 2,
+    "candidate_cutoff": 100,
+    "candidate_ranking": "unrestricted Damerau-Levenshtein distance",
+    "candidate_vocabulary_filter": true
+  },
+  "normalizer_resource_files": {
+    "rules_json": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\artifacts\\normalizer\\rules.json",
+      "sha256": "90a255b552f86a5a12d5f1651213d85e903573d3b32147a9a987adabd3f26138",
+      "bytes": 20122
+    },
+    "vocabulary_txt": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\artifacts\\normalizer\\vocabulary.txt",
+      "sha256": "31a2d2af1e0bff834778bffbdd297ad416ee6770056c1a992dc942b57f31b58c",
+      "bytes": 176236
+    },
+    "metadata_json": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\artifacts\\normalizer\\metadata.json",
+      "sha256": "b4deb23d50755ca5fd11bb9972414e4d9812b5ee36cff4a16668502c30aa4b71",
+      "bytes": 2582
+    },
+    "curated_mappings_json": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\artifacts\\normalizer\\curated_mappings.json",
+      "sha256": "e93b86277d628765b4a3afd55220cf9535bdbb5cca9a87b145b2593d54bd608f",
+      "bytes": 15035
+    }
+  },
+  "mismatches": []
+}

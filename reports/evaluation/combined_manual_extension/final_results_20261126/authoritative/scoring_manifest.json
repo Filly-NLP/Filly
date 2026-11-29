@@ -1,0 +1,127 @@
+{
+  "status": "POST_COLAB_SCORED",
+  "candidate_name": "candidate_D_maximal_curated_one_total_per_sentence",
+  "scorer_path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\final_results_20261126\\scoring_work\\score_final_results_optimized.py",
+  "scorer_sha256": "cd38407b3595c93b6b4939165272bedc21eb417ffc36fe926ac6e863eb688afe",
+  "aligner_sha256": "b9fb083ac25a5fc02aab280fdcf8f1366dfdce2220c6a5baa18afdb3dd21bf25",
+  "tag_registry_sha256": "ed74685cfaa1f9dc52a111ca125e547c37edbb164c9812034138a80d1c414bcf",
+  "overall_edit_scorer_sha256": "0359adb921904a355795702d9a2c74d8d7a1ca00582e644cd3bdb3982e46e8e4",
+  "scoring_tokenizer_sha256": "97780941048728aa165a0b2f28f6bb50405000503238ff044d6ff170f88e146e",
+  "inputs": {
+    "local_gold": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\adapter_v3\\local_evaluation_gold.parquet",
+      "sha256": "fd3f72cb8bec6c4b05aa190ff9d548165bface1714051af6493150aaf8166176",
+      "rows": 9099
+    },
+    "inference_inputs": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\adapter_v4\\gec_inference_inputs.parquet",
+      "sha256": "0bfeb9b9d827c9c865fc405b69b701b580386a93575a296338fa33a6bb2bdb35",
+      "rows": 18198
+    },
+    "predictions": {
+      "path": "C:\\Users\\admin\\Downloads\\stage3_predictions.parquet",
+      "sha256": "8a6b70923f63c581cc0c547eddd1f9757a334073763a51b5dfaa4404a7d07b77",
+      "rows": 18198
+    },
+    "prediction_manifest": {
+      "path": "C:\\Users\\admin\\Downloads\\gec_inference_manifest.json",
+      "sha256": "027ae5959fd91d3c7b90df4d229998289fc05dbc7b35ebe24623610bf0c1892b"
+    },
+    "provenance_gate": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\final_results_20261126\\provenance_gate.json",
+      "sha256": "9a1cd94e388e97f8dcc9b4a6a750a554f298df53954bd4f5b3f6427854c299d7",
+      "status": "VALIDATED",
+      "pins": {
+        "input": "0bfeb9b9d827c9c865fc405b69b701b580386a93575a296338fa33a6bb2bdb35",
+        "gold": "fd3f72cb8bec6c4b05aa190ff9d548165bface1714051af6493150aaf8166176",
+        "checkpoint": "90342b41f6971794baabfda31ffb5aea9f091f5c702b4f3de6c383eb257a4449",
+        "revision": "acb6b204dfb1afdd7476eae5da234cbcf8899846",
+        "encoder": "880430de8db2a00b899ddb569370b5792834684f64d41987428a0b09c82f3bde",
+        "prediction": "8a6b70923f63c581cc0c547eddd1f9757a334073763a51b5dfaa4404a7d07b77",
+        "manifest": "027ae5959fd91d3c7b90df4d229998289fc05dbc7b35ebe24623610bf0c1892b"
+      }
+    },
+    "manual_tag_reassessment": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\adapter_v3\\manual_extension_tag_alignment_reassessment_v2.csv",
+      "sha256": "9a9b4d699a9a19305699c75473aad2d557ff24cfe5fe6fdfcabe3a35964852f7",
+      "rows": 900
+    }
+  },
+  "inference_trace_summary": {
+    "by_condition": {
+      "NORM": {
+        "samples": 9099,
+        "iteration_records": 9099,
+        "native_token_records": 249162,
+        "applied_token_records": 249162
+      },
+      "RAW": {
+        "samples": 9099,
+        "iteration_records": 9099,
+        "native_token_records": 249134,
+        "applied_token_records": 249134
+      }
+    },
+    "native_tag_vocabulary_size": 420,
+    "applied_tag_vocabulary_size": 420
+  },
+  "output_hashes": {
+    "row_level_condition_scores.parquet": "e1ded04c8aecb269a9013962b5531ed09621182cc64a35776811d8e9367c65bd",
+    "paired_row_metrics.parquet": "617a394a678f8b30d72e7d47b351668c022cb6259e86ce206b32419b8ee665a2",
+    "aggregate_metrics.csv": "a791f9d05886de9a1e9516b339e76b5436f4391a66808fc63b5e194c16a2dda1",
+    "normalization_only_metrics.csv": "b023b21ed0fc4b84641eeb1bbe1db9547993cf17c8b38d7df1042a79cf6f176a",
+    "gec_stage_local_metrics.csv": "62adee229646a1248b571ea01f78393d95f18128d554006151c4d20ec9f3372c",
+    "common_source_metrics.csv": "0304fc8e6260207d3362225186b5ce6212a804254ad96d9b2bae91c69f5c4542",
+    "per_tag_metrics.csv": "4a6c5677e485261f5a8dd23ce9880b5d948d32fa12bfc0e08ee5ace43445fcc6",
+    "per_tag_coverage.csv": "f08793c3aa65b2b76920dbc21e594b0dc40018e0b941f22162c03b7349bbc02c",
+    "per_full_label_metrics.csv": "105219c185675e07154e137a35813de645a741b16b48fbbe4f187d099389a1b9",
+    "outside_ontology_label_metrics.csv": "30757b4b0bee3ed3da3f262d53b1223a69b0ad956a2f75c938e09dcc18956e5c",
+    "per_family_metrics.csv": "5e47bbcc09fbc9ca75f73c82fc106cd6d643e8bf53bfef061be19f4f07394cb9",
+    "support_cross_tabs.csv": "5a0cb26e2e5af62fd62dc1ef6c4ad03d9f08559fd80ac7baa711a8e5d40755a5",
+    "inference_trace_diagnostics.csv": "d0fb6ea42aa395e8b8fd04684518569a1c2a3e5ea472a2f7fe6bddcd8d40e124"
+  },
+  "manual_adapter_tag_status_counts": {
+    "RESOLVED_SINGLE_REGISTERED": 599,
+    "UNRESOLVED_UNREGISTERED_FALLBACK": 188,
+    "UNRESOLVED_IDENTITY_CONFLICT": 1,
+    "PARTIAL_REGISTERED_WITH_FALLBACK": 11,
+    "RESOLVED_MULTIPLE_REGISTERED": 101
+  },
+  "manual_adapter_reference_interpretation_counts": {
+    "EXACT_SINGLE_REGISTERED_TAG": 599,
+    "EXACT_SINGLE_UNREGISTERED_FALLBACK": 182,
+    "IDENTITY_ALIGNMENT_NO_GOLD_EDIT": 1,
+    "EXACT_MULTI_EDIT_MIXED_REGISTERED_AND_FALLBACK": 11,
+    "EXACT_MULTIPLE_REGISTERED_TAGS_DETERMINISTIC": 101,
+    "EXACT_MULTI_EDIT_UNREGISTERED_FALLBACK_ONLY": 6
+  },
+  "metric_semantics": {
+    "edit_identity": "same sample, source token index, source character span, and canonical aligned transformation label",
+    "overall_edit_identity": "the frozen Stage 3 project's final_output_edit_counts operation multiset (same source-relative token position, operation type, before token, and after token); it applies to every tokenizable row independently of tag registry coverage",
+    "canonical_tag_taxonomy": "per_tag_metrics.csv groups on the registered base label before @; per_full_label_metrics.csv preserves and scores the complete aligner label including any @ suffix, with token index and source span",
+    "canonical_tag_resolution": "only labels in the frozen registry enter canonical per-tag denominators. Other labels remain in full-label metrics, outside_ontology_label_metrics.csv, and per_tag_coverage.csv. Unregistered labels are excluded from methodology-family P/R/F0.5 to prevent unrelated fallback labels from becoming family true positives. Runtime alignment is branch-specific and governed by actual source-to-target and source-to-output alignments. The project aligner reports a deterministic label path and target replay, not a calibrated ambiguity probability. The v2 adapter reassessment separates deterministic multi-edit, fallback, and identity-conflict cases; multiple edits are not treated as ambiguity",
+    "F0.5": "1.25*TP/(1.25*TP+0.25*FN+FP)",
+    "ERR": "100*(E_before-E_after)/E_before; null when E_before=0",
+    "micro_zero_denominator": "precision/recall/F0.5 are null when their corpus denominator is zero",
+    "row_zero_denominator": "undefined row metrics are null and reported in aggregate undefined counts; paired tests use complete pairs only",
+    "per_tag_family_denominator": "only rows with successful canonical input-to-target and input-to-final alignments contribute; alignment failures are separately counted",
+    "unknown_tag_family": "tag labels absent from the frozen canonical registry are retained in OUTSIDE_GEC_ONTOLOGY and not forced into a methodology family",
+    "normalization_reference": "used only as local normalization metric target; not supplied to model inference",
+    "paired_common_source": "non_normalized_input is the source for both NORM and RAW end-to-end branches"
+  },
+  "files": [
+    "row_level_condition_scores.parquet",
+    "paired_row_metrics.parquet",
+    "aggregate_metrics.csv",
+    "normalization_only_metrics.csv",
+    "gec_stage_local_metrics.csv",
+    "common_source_metrics.csv",
+    "per_tag_metrics.csv",
+    "per_tag_coverage.csv",
+    "per_full_label_metrics.csv",
+    "outside_ontology_label_metrics.csv",
+    "per_family_metrics.csv",
+    "support_cross_tabs.csv",
+    "inference_trace_diagnostics.csv"
+  ]
+}

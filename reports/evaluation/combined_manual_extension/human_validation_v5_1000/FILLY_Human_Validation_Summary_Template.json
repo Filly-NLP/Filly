@@ -1,0 +1,22 @@
+{
+  "status": "AWAITING_HUMAN_RESPONSES",
+  "sample_size": 1000,
+  "overall": {
+    "validated": null,
+    "Yes": null,
+    "No": null,
+    "missing": null,
+    "reasonable_rate": null,
+    "wilson_95_ci": null
+  },
+  "by_noise_type": {},
+  "by_error_family": {},
+  "by_registered_gec_tag": {},
+  "by_source_stratum": {},
+  "interpretation": {
+    "tag_and_family_groups_overlap": true,
+    "overlap_note": "Rows with multiple gold tags or error families appear in every applicable group; per-group counts must not be summed to recover total N.",
+    "tag_rates_are_descriptive": true,
+    "tag_rate_note": "Human ratings by tag describe overlapping sentence groups and are not automated precision, recall, or F0.5 metrics."
+  }
+}

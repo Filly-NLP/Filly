@@ -1,0 +1,27 @@
+{
+  "script_sha256": "7f3e1c557365156b1dc199422ddfa325a043d2d3d7c46ccbb7555c550b5c1d74",
+  "outputs": {
+    "mapping_candidate_inventory.csv": {
+      "sha256": "a980c50edafb6af26647cde49572b2768b91402c40b7eb5716c51713e8e480cc",
+      "bytes": 130928
+    },
+    "proposed_mapping_set_pre_review.json": {
+      "sha256": "4674adbf7ea0257b343aaa2ba391478ee8b4d464188f988c44e0e909e1229037",
+      "bytes": 2852
+    },
+    "mapping_set_payload.json": {
+      "sha256": "ac43aa38b11b9f9ca9aae52b088d22eed77f59b0652e798b1f37e20873813361",
+      "bytes": 348
+    },
+    "mapping_inventory_summary.json": {
+      "sha256": "2e809f978d764f9a248a495266e09bee122ee5455b1b08517fe04e72141d0524",
+      "bytes": 25919
+    },
+    "mapping_inventory_summary.md": {
+      "sha256": "ab99eab367b6cd016ab00998d9cbcb105a69441201623c5be120189aeb7ebbed",
+      "bytes": 4188
+    }
+  },
+  "mapping_set_sha256": "2c38c349bec31b28c02fb5f544ac54dbb57c44cbe2b4bb61da42c984f5b26bcc",
+  "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING"
+}

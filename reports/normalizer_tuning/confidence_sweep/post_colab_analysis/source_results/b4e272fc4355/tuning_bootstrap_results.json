@@ -1,0 +1,47 @@
+{
+  "evaluation_label": "TUNING-SET DIAGNOSTICS",
+  "winner_vs_old_norm": {
+    "precision": {
+      "low": 0.166671034348121,
+      "high": 0.17976223069625458
+    },
+    "recall": {
+      "low": -0.13877050460026563,
+      "high": -0.12908988235164587
+    },
+    "f0_5": {
+      "low": 0.09766946638479194,
+      "high": 0.10873718366589374
+    },
+    "err": {
+      "low": 12.397661210535134,
+      "high": 14.530483824166248
+    },
+    "method": "paired category-stratified percentile bootstrap over sample IDs",
+    "replicates": 2000,
+    "seed": 20261124,
+    "delta_direction": "first branch minus second branch"
+  },
+  "winner_vs_gec-only": {
+    "precision": {
+      "low": -0.11749248263095276,
+      "high": -0.10316870159475218
+    },
+    "recall": {
+      "low": 0.17850772273045012,
+      "high": 0.18636373963812616
+    },
+    "f0_5": {
+      "low": 0.013495690513064493,
+      "high": 0.024025994940804894
+    },
+    "err": {
+      "low": 6.700137792868921,
+      "high": 8.067349040033918
+    },
+    "method": "paired category-stratified percentile bootstrap over sample IDs",
+    "replicates": 2000,
+    "seed": 20261124,
+    "delta_direction": "first branch minus second branch"
+  }
+}

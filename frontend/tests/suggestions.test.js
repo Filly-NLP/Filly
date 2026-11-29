@@ -5,6 +5,7 @@ import {
   applySuggestionsSafely,
   codePointOffsetToUtf16,
   normalizeSuggestions,
+  rebasePendingSuggestionsAfterAcceptance,
 } from '../src/suggestions.js'
 
 test('converts Python code-point offsets to UTF-16 offsets after astral characters', () => {
@@ -23,6 +24,7 @@ test('keeps suggestions only when the original surface matches at the converted 
   assert.equal(suggestions.length, 1)
   assert.equal(suggestions[0].start, 3)
   assert.equal(suggestions[0].type, 'norm')
+  assert.equal(suggestions[0].tag, 'NORMALIZATION')
 })
 
 test('distinguishes normalization, GEC, and combined alignment sources', () => {
@@ -64,6 +66,48 @@ test('accept all applies every suggestion together from the analyzed source', ()
   assert.deepEqual(applyAcceptedSuggestionsSafely('aq nsa', suggestions), {
     ok: true,
     text: 'ako nasa',
+  })
+})
+
+test('accepting one correction keeps later pending corrections usable at shifted offsets', () => {
+  const suggestions = [
+    { id: 'first', start: 0, end: 2, original: 'aq', replacement: 'ako', status: 'accepted' },
+    { id: 'second', start: 3, end: 6, original: 'nsa', replacement: 'nasa', status: 'pending' },
+    { id: 'third', start: 7, end: 10, original: 'kse', replacement: 'kasi', status: 'pending' },
+  ]
+  const rebased = rebasePendingSuggestionsAfterAcceptance(suggestions)
+  assert.deepEqual(rebased.map(({ id, start, end }) => ({ id, start, end })), [
+    { id: 'second', start: 4, end: 7 },
+    { id: 'third', start: 8, end: 11 },
+  ])
+  assert.deepEqual(applySuggestionsSafely('ako nsa kse', rebased), {
+    ok: true,
+    text: 'ako nasa kasi',
+  })
+})
+
+test('rebasing keeps an adjacent insertion outside the pending correction span', () => {
+  const pending = { id: 'pending', start: 0, end: 2, original: 'ab', replacement: 'AB', status: 'pending' }
+  const acceptedInsertion = { id: 'insert', start: 2, end: 2, original: '', replacement: 'X', status: 'accepted' }
+  const rebased = rebasePendingSuggestionsAfterAcceptance([pending, acceptedInsertion])
+
+  assert.deepEqual(rebased.map(({ start, end }) => ({ start, end })), [{ start: 0, end: 2 }])
+  assert.deepEqual(applySuggestionsSafely('abXc', rebased), { ok: true, text: 'ABXc' })
+})
+
+test('rebasing handles deletions and Unicode replacement lengths', () => {
+  const deletion = { id: 'delete', start: 0, end: 2, original: '旧', replacement: '', status: 'accepted' }
+  const pendingAfterDeletion = { id: 'later', start: 3, end: 5, original: '猫狗', replacement: '動物', status: 'pending' }
+  const rebasedDeletion = rebasePendingSuggestionsAfterAcceptance([deletion, pendingAfterDeletion])
+  assert.deepEqual(rebasedDeletion.map(({ start, end }) => ({ start, end })), [{ start: 1, end: 3 }])
+
+  const unicodeExpansion = { id: 'expand', start: 0, end: 1, original: 'a', replacement: '🙂🙂', status: 'accepted' }
+  const pending = { id: 'after', start: 2, end: 3, original: 'b', replacement: 'B', status: 'pending' }
+  const rebasedExpansion = rebasePendingSuggestionsAfterAcceptance([unicodeExpansion, pending])
+  assert.deepEqual(rebasedExpansion.map(({ start, end }) => ({ start, end })), [{ start: 5, end: 6 }])
+  assert.deepEqual(applySuggestionsSafely('🙂🙂 b', rebasedExpansion), {
+    ok: true,
+    text: '🙂🙂 B',
   })
 })
 

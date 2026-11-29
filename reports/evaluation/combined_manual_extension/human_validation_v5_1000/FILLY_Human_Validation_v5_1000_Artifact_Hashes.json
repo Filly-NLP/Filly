@@ -1,0 +1,11 @@
+{
+  "FILLY_Human_Validation_v5_1000_Audit.parquet": "4d783cc806a4354c6ff0354cc923bd93f6a47f3a87e432732be00d460666bbe7",
+  "FILLY_Human_Validation_v5_1000_Audit.csv": "33f2ddd05bcaee6da1da7154efd48f66497514294cbd6b7e7d5cb79b30986c28",
+  "FILLY_Human_Validation_v5_1000_Tag_Distribution.csv": "f136d3b56ed172a664f9cad434f3f04f555bbf79ef63cf35d10afb255c7f4964",
+  "FILLY_Human_Validation_v5_1000_Tag_Noise_Crosstab.csv": "13a5595faa6ffe04f8a70c1f6414b982839981e43a61b5f28cca73d48ec9ea81",
+  "FILLY_Human_Validation_v5_1000_Family_Distribution.csv": "eb34b8319ec83dd2f564fe57d8d346f1857428f1544c5008fddb96b7110c8603",
+  "FILLY_Human_Validation_v5_1000_Distribution.json": "0d912631f0ff6a6f976428099da36afe91607c8f94407bba13dd2c6bb3b6cfbe",
+  "FILLY_Human_Validation_v5_1000_Manifest.json": "8e0c52569c58ea7c46930596cf7d8405381c13f82f73e675f7f6dd47e01cd9e0",
+  "FILLY_Human_Validation_Exclusions.csv": "aa231db40ac5f6e7134b9141864251a526c26f2e2792a3360854b9b150285479",
+  "FILLY_Human_Validation_v5_1000.xlsx": "32200907035b037df6fa6e990686280301d51a95900c06120fc764cf1f4b387e"
+}

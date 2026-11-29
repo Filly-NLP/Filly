@@ -1,0 +1,69 @@
+{
+  "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+  "selection_rule_frozen_before_results": true,
+  "primary_metric": "highest aggregate common-source F0.5",
+  "tie_breakers": [
+    "Precision",
+    "ERR",
+    "Recall",
+    "Sentence Exact",
+    "fewer normalizer token edits",
+    "simpler configuration/name"
+  ],
+  "winner": "candidate_short_lt5_ed1",
+  "ranking": [
+    {
+      "rank": 1,
+      "candidate_name": "candidate_short_lt5_ed1",
+      "candidate_config_json": "{\"max_edit_distance\":2,\"minimum_token_length_for_dld2\":5,\"use_curated_mappings\":true}",
+      "f0_5": 0.6691065951388805,
+      "precision": 0.6705651827812137,
+      "err": 41.31685747168211,
+      "recall": 0.6633351505239566,
+      "sentence_exact_rate": 0.2885717770459812,
+      "normalizer_token_edit_count": 9131,
+      "configuration_complexity": 3,
+      "selection_rule": "F0.5, precision, ERR, recall, exact rate, fewer normalizer token edits, simpler configuration/name"
+    },
+    {
+      "rank": 2,
+      "candidate_name": "candidate_short_lt3_ed1",
+      "candidate_config_json": "{\"max_edit_distance\":2,\"minimum_token_length_for_dld2\":3,\"use_curated_mappings\":true}",
+      "f0_5": 0.6247507141702151,
+      "precision": 0.608004616030214,
+      "err": 32.994124416984675,
+      "recall": 0.7021018838209462,
+      "sentence_exact_rate": 0.2643005244542017,
+      "normalizer_token_edit_count": 11880,
+      "configuration_complexity": 3,
+      "selection_rule": "F0.5, precision, ERR, recall, exact rate, fewer normalizer token edits, simpler configuration/name"
+    },
+    {
+      "rank": 3,
+      "candidate_name": "candidate_short_gate",
+      "candidate_config_json": "{\"max_edit_distance\":2,\"minimum_token_length_for_dld2\":4,\"use_curated_mappings\":true}",
+      "f0_5": 0.6219403271942023,
+      "precision": 0.6117319988879621,
+      "err": 32.22484705312254,
+      "recall": 0.6664243745835605,
+      "sentence_exact_rate": 0.24539577997316747,
+      "normalizer_token_edit_count": 10808,
+      "configuration_complexity": 3,
+      "selection_rule": "F0.5, precision, ERR, recall, exact rate, fewer normalizer token edits, simpler configuration/name"
+    },
+    {
+      "rank": 4,
+      "candidate_name": "candidate_current",
+      "candidate_config_json": "{\"max_edit_distance\":2,\"minimum_token_length_for_dld2\":null,\"use_curated_mappings\":true}",
+      "f0_5": 0.6192090756911791,
+      "precision": 0.6011904761904762,
+      "err": 31.891695438851535,
+      "recall": 0.7035556363195833,
+      "sentence_exact_rate": 0.2605195755579949,
+      "normalizer_token_edit_count": 12140,
+      "configuration_complexity": 3,
+      "selection_rule": "F0.5, precision, ERR, recall, exact rate, fewer normalizer token edits, simpler configuration/name"
+    }
+  ],
+  "normalizer_transformations_for_tiebreak": "sum of canonical source-to-frozen-candidate token edit multiset counts"
+}

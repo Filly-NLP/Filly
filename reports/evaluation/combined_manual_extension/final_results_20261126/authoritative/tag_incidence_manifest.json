@@ -1,0 +1,7 @@
+{
+  "source_row_level_sha256": "e1ded04c8aecb269a9013962b5531ed09621182cc64a35776811d8e9367c65bd",
+  "source_tag_metrics_sha256": "4a6c5677e485261f5a8dd23ce9880b5d948d32fa12bfc0e08ee5ace43445fcc6",
+  "output_sha256": "fc91916f470a50b6e38a1e87e2fe8af0919cb378af19bf2d93066fb3d7ab95c6",
+  "rows": 624,
+  "note": "Counts distinct sample IDs with a registered aligned gold tag within each matching source/noise/pooled group; only rows whose gold and prediction alignments both resolve are eligible, matching source tag metric denominator."
+}

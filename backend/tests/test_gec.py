@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import hashlib
 import os
 import sys
 import types
@@ -17,7 +18,14 @@ from app.services.gec import (
     GECService,
     MODEL_ID,
     MODEL_REVISION,
+    STAGE3_APPENDED_LABELS,
+    STAGE3_CHECKPOINT_SHA256,
+    STAGE3_RUN_ID,
     _select_device,
+    _stage3_tokenizer_snapshot_path,
+    _verify_canonical_stage3_file,
+    _validate_encoder_config_revision,
+    _verify_stage3_tokenizer_assets,
     _read_checkpoint,
     _vocabulary_sha256,
     _validate_checkpoint,
@@ -165,6 +173,44 @@ def make_checkpoint_payload(
             "detection_head.bias": torch.zeros((2,)),
         },
     }
+
+
+def make_canonical_stage3_payload():
+    dollar = chr(36)
+    vocab = {f"{dollar}KEEP": 0}
+    vocab.update({f"{dollar}REPLACE_tag{index:04d}": index for index in range(1, 1913)})
+    vocab.update({label: 1913 + offset for offset, label in enumerate(STAGE3_APPENDED_LABELS)})
+    payload = make_checkpoint_payload(stage="stage3", vocab=vocab)
+    payload["config"]["run_id"] = STAGE3_RUN_ID
+    payload["metadata"]["run_id"] = STAGE3_RUN_ID
+    payload["metadata"]["selected_best"] = False
+    payload["training_state"] = {"epoch": 2, "best_epoch": 2}
+    vocab_sha = _vocabulary_sha256(vocab)
+    payload["hashes"]["label_vocab"] = vocab_sha
+    payload["metadata"]["label_vocab_hash"] = vocab_sha
+    payload["config"]["expected_hashes"]["label_vocab"] = vocab_sha
+    parent = payload["metadata"]["stage3_parent"]
+    parent.update({
+        "run_id": gec_module.STAGE2_PARENT_RUN_ID,
+        "checkpoint_sha256": gec_module.STAGE2_PARENT_CHECKPOINT_SHA256,
+        "selection_result_sha256": gec_module.STAGE2_SELECTION_RESULT_SHA256,
+        "selection_dev_v2_sha256": gec_module.STAGE2_SELECTION_DEV_V2_SHA256,
+        "selected_epoch": 1,
+        "label_vocab_sha256": vocab_sha,
+        "source_manifest_sha256": gec_module.STAGE2_PARENT_SOURCE_MANIFEST_SHA256,
+        "model_id": MODEL_ID,
+        "model_revision": MODEL_REVISION,
+        "model_state_loaded_strictly": True,
+        "stage3_train_sha256": gec_module.STAGE3_TRAIN_SHA256,
+        "stage3_dev_sha256": gec_module.STAGE3_DEV_SHA256,
+    })
+    payload["config"]["stage3_parent_provenance"] = dict(parent)
+    payload["config"]["expected_hashes"].update({
+        "resolved_config": gec_module.STAGE3_RESOLVED_CONFIG_SHA256,
+        "stage3_train": gec_module.STAGE3_TRAIN_SHA256,
+        "stage3_dev": gec_module.STAGE3_DEV_SHA256,
+    })
+    return payload
 
 
 class SentenceBatchTokenizer(FakeTokenizer):
@@ -485,6 +531,40 @@ def test_missing_checkpoint_fails_instead_of_using_rule_based_fallback():
         GECService(checkpoint_path=missing)
 
 
+def test_gec_service_explicit_profile_overrides_process_profile(monkeypatch):
+    monkeypatch.setenv("GECTOR_CHECKPOINT_PROFILE", "legacy")
+    monkeypatch.delenv("GECTOR_MODEL_PATH", raising=False)
+    service = GECService(
+        model=FakeModel(),
+        tokenizer=FakeTokenizer(),
+        label_vocab={"$KEEP": 0, "$REPLACE_y": 1, "$REPLACE_z": 2},
+        device="cpu",
+        checkpoint_profile="stage3_epoch2",
+    )
+
+    assert service.checkpoint_profile == "stage3_epoch2"
+    assert service.checkpoint_path.name == "epoch_002.pt"
+
+
+def test_default_checkpoint_path_uses_repository_local_profile_defaults(monkeypatch):
+    from app.services.gec import _default_checkpoint_path
+    from app.core.config import settings
+
+    monkeypatch.delenv("GECTOR_MODEL_PATH", raising=False)
+    monkeypatch.setattr(settings, "GECTOR_MODEL_PATH", None)
+    repository_root = Path(__file__).resolve().parents[2]
+    assert _default_checkpoint_path("legacy") == repository_root / "best.pt"
+    assert _default_checkpoint_path("stage3_epoch2") == repository_root / "epoch_002.pt"
+
+
+def test_default_checkpoint_path_honors_explicit_environment_override(monkeypatch, tmp_path):
+    from app.services.gec import _default_checkpoint_path
+
+    configured_path = tmp_path / "canonical-epoch.pt"
+    monkeypatch.setenv("GECTOR_MODEL_PATH", str(configured_path))
+    assert _default_checkpoint_path("stage3_epoch2") == configured_path.resolve()
+
+
 def test_checkpoint_fixtures_accept_stage2_scopes_and_require_stage3_union():
     stage2_legacy = make_checkpoint_payload(stage="stage2", scope="train_only")
     stage2_union = make_checkpoint_payload(
@@ -495,6 +575,236 @@ def test_checkpoint_fixtures_accept_stage2_scopes_and_require_stage3_union():
     assert _validate_checkpoint(stage2_legacy)[1]["vocabulary_support_scope"] == "train_only"
     assert _validate_checkpoint(stage2_union)[1]["vocabulary_support_scope"] == "train_stage2_and_stage3_union"
     assert _validate_checkpoint(stage3_union)[1]["stage"] == "stage3"
+
+
+def test_canonical_stage3_epoch2_accepts_the_pinned_unselected_container(monkeypatch):
+    payload = make_canonical_stage3_payload()
+    monkeypatch.setattr(
+        gec_module,
+        "STAGE3_LABEL_VOCAB_SHA256",
+        _vocabulary_sha256(payload["label_vocab"]),
+    )
+    with pytest.raises(GECCheckpointError, match="selected model"):
+        _validate_checkpoint(payload)
+
+    vocabulary, metadata = _validate_checkpoint(payload, canonical_stage3=True)
+    assert len(vocabulary) == 1916
+    assert metadata["run_id"] == STAGE3_RUN_ID
+    assert metadata["selected_epoch"] == 2
+    assert metadata["canonical_stage3_epoch2"] is True
+    assert tuple(vocabulary.get(label) for label in STAGE3_APPENDED_LABELS) == (1913, 1914, 1915)
+
+
+def test_canonical_stage3_epoch2_rejects_wrong_epoch_or_run_identity(monkeypatch):
+    payload = make_canonical_stage3_payload()
+    monkeypatch.setattr(
+        gec_module,
+        "STAGE3_LABEL_VOCAB_SHA256",
+        _vocabulary_sha256(payload["label_vocab"]),
+    )
+    payload["training_state"]["epoch"] = 1
+    with pytest.raises(GECCheckpointError, match="training state"):
+        _validate_checkpoint(payload, canonical_stage3=True)
+
+    payload = make_canonical_stage3_payload()
+    payload["metadata"]["run_id"] = "another-run"
+    with pytest.raises(GECCheckpointError, match="run identity|run stage3_train"):
+        _validate_checkpoint(payload, canonical_stage3=True)
+
+
+def test_canonical_stage3_file_requires_epoch_filename_and_pinned_sha(monkeypatch, tmp_path):
+    canonical_name = tmp_path / "epoch_002.pt"
+    canonical_name.write_bytes(b"fixture")
+    monkeypatch.setattr(gec_module, "_sha256_file", lambda _path: STAGE3_CHECKPOINT_SHA256)
+    assert _verify_canonical_stage3_file(canonical_name) == STAGE3_CHECKPOINT_SHA256
+
+    alternate_name = tmp_path / "best.pt"
+    alternate_name.write_bytes(b"fixture")
+    with pytest.raises(GECCheckpointError, match="requires the checkpoint to be named epoch_002.pt"):
+        _verify_canonical_stage3_file(alternate_name)
+
+    monkeypatch.setattr(gec_module, "_sha256_file", lambda _path: "0" * 64)
+    with pytest.raises(GECCheckpointError, match="SHA-256 mismatch"):
+        _verify_canonical_stage3_file(canonical_name)
+
+
+def test_stage3_config_without_commit_hash_requires_verified_snapshot_assets():
+    config = types.SimpleNamespace(_commit_hash=None)
+    with pytest.raises(GECCheckpointError, match="does not prove.*pinned revision"):
+        _validate_encoder_config_revision(config)
+    with pytest.raises(GECCheckpointError, match="requires verified tokenizer/config snapshot assets"):
+        _validate_encoder_config_revision(config, canonical_stage3=True)
+    assert _validate_encoder_config_revision(
+        config,
+        canonical_stage3=True,
+        snapshot_assets_verified=True,
+    ) is None
+
+    config._commit_hash = "0" * 40
+    with pytest.raises(GECCheckpointError, match="conflicting model revision"):
+        _validate_encoder_config_revision(
+            config,
+            canonical_stage3=True,
+            snapshot_assets_verified=True,
+        )
+
+
+def test_stage3_tokenizer_verification_derives_and_checks_one_snapshot(monkeypatch, tmp_path):
+    snapshot = (
+        tmp_path
+        / "models--jcblaise--roberta-tagalog-large"
+        / "snapshots"
+        / MODEL_REVISION
+    )
+    snapshot.mkdir(parents=True)
+    filenames = (
+        "config.json",
+        "merges.txt",
+        "special_tokens_map.json",
+        "tokenizer.json",
+        "tokenizer_config.json",
+        "vocab.json",
+    )
+    contents = {name: f"fixture:{name}".encode() for name in filenames}
+    expected_hashes = {
+        name: hashlib.sha256(content).hexdigest()
+        for name, content in contents.items()
+    }
+    for name, content in contents.items():
+        (snapshot / name).write_bytes(content)
+    monkeypatch.setattr(gec_module, "STAGE3_ENCODER_ASSET_SHA256", expected_hashes)
+    tokenizer = types.SimpleNamespace(
+        init_kwargs={
+            "config_file": str(snapshot / "config.json"),
+            "merges_file": str(snapshot / "merges.txt"),
+            "special_tokens_map_file": str(snapshot / "special_tokens_map.json"),
+            "tokenizer_file": str(snapshot / "tokenizer.json"),
+            "tokenizer_config_file": str(snapshot / "tokenizer_config.json"),
+            "vocab_file": str(snapshot / "vocab.json"),
+        }
+    )
+
+    assert _stage3_tokenizer_snapshot_path(tokenizer) == snapshot.resolve()
+    assert _verify_stage3_tokenizer_assets(tokenizer) == expected_hashes
+    (snapshot / "config.json").write_text("tampered", encoding="utf-8")
+    with pytest.raises(GECCheckpointError, match="asset SHA-256 mismatch: config.json"):
+        _verify_stage3_tokenizer_assets(tokenizer)
+
+
+def test_stage3_runtime_loads_config_from_verified_snapshot_without_commit_hash(
+    monkeypatch,
+    tmp_path,
+):
+    from app.services.gec_checkpoint import model as model_module
+
+    payload = make_canonical_stage3_payload()
+    vocab_sha = _vocabulary_sha256(payload["label_vocab"])
+    monkeypatch.setattr(gec_module, "STAGE3_LABEL_VOCAB_SHA256", vocab_sha)
+    monkeypatch.setattr(gec_module, "_read_checkpoint", lambda _path: payload)
+    monkeypatch.setattr(
+        gec_module,
+        "_verify_canonical_stage3_file",
+        lambda _path: STAGE3_CHECKPOINT_SHA256,
+    )
+
+    snapshot = (
+        tmp_path
+        / "models--jcblaise--roberta-tagalog-large"
+        / "snapshots"
+        / MODEL_REVISION
+    )
+    snapshot.mkdir(parents=True)
+    filenames = (
+        "config.json",
+        "merges.txt",
+        "special_tokens_map.json",
+        "tokenizer.json",
+        "tokenizer_config.json",
+        "vocab.json",
+    )
+    contents = {name: f"runtime:{name}".encode() for name in filenames}
+    for name, content in contents.items():
+        (snapshot / name).write_bytes(content)
+    asset_hashes = {
+        name: hashlib.sha256(content).hexdigest()
+        for name, content in contents.items()
+    }
+    monkeypatch.setattr(gec_module, "STAGE3_ENCODER_ASSET_SHA256", asset_hashes)
+    monkeypatch.setattr(
+        gec_module,
+        "_verify_canonical_stage3_file",
+        lambda _path: STAGE3_CHECKPOINT_SHA256,
+    )
+
+    tokenizer = FakeTokenizer()
+    tokenizer.init_kwargs = {
+        "config_file": str(snapshot / "config.json"),
+        "merges_file": str(snapshot / "merges.txt"),
+        "special_tokens_map_file": str(snapshot / "special_tokens_map.json"),
+        "tokenizer_file": str(snapshot / "tokenizer.json"),
+        "tokenizer_config_file": str(snapshot / "tokenizer_config.json"),
+        "vocab_file": str(snapshot / "vocab.json"),
+    }
+    config = types.SimpleNamespace(
+        _commit_hash=None,
+        hidden_size=1024,
+        num_hidden_layers=24,
+        vocab_size=30000,
+        max_position_embeddings=514,
+    )
+    config_loads = []
+    fake_transformers = types.ModuleType("transformers")
+    fake_transformers.__version__ = gec_module.STAGE3_TRANSFORMERS_VERSION
+    fake_transformers.AutoTokenizer = types.SimpleNamespace(
+        from_pretrained=lambda *args, **kwargs: tokenizer,
+    )
+
+    def load_config(path, **kwargs):
+        config_loads.append((path, kwargs))
+        return config
+
+    fake_transformers.AutoConfig = types.SimpleNamespace(from_pretrained=load_config)
+    fake_transformers.AutoModel = types.SimpleNamespace(from_config=lambda _config: object())
+    monkeypatch.setitem(sys.modules, "transformers", fake_transformers)
+
+    class TinyGECModel:
+        def __init__(self, *_args, **_kwargs):
+            self.training = True
+            self.device = None
+            self.loaded_state = None
+
+        def load_state_dict(self, state, *, strict, assign):
+            assert strict is True
+            assert assign is True
+            self.loaded_state = state
+
+        def to(self, device):
+            self.device = device
+            return self
+
+        def eval(self):
+            self.training = False
+            return self
+
+    monkeypatch.setattr(model_module, "GECToRTagalogLarge", TinyGECModel)
+    checkpoint = tmp_path / "epoch_002.pt"
+    checkpoint.touch()
+    model, loaded_tokenizer, label_vocab, metadata, _config = gec_module._load_runtime(
+        checkpoint,
+        device="cpu",
+        cache_dir=None,
+        local_files_only=True,
+        checkpoint_profile="stage3_epoch2",
+    )
+
+    assert config_loads == [(str(snapshot.resolve()), {"local_files_only": True})]
+    assert model.training is False
+    assert model.device == torch.device("cpu")
+    assert loaded_tokenizer is tokenizer
+    assert len(label_vocab) == 1916
+    assert metadata["encoder_config_revision"] is None
+    assert metadata["encoder_snapshot_revision"] == MODEL_REVISION
+    assert metadata["encoder_asset_sha256"] == asset_hashes
 
 
 @pytest.mark.parametrize("stage", ["stage4", "", [], None])
@@ -776,7 +1086,12 @@ def test_raw_gap_change_maps_through_filly_pipeline_suggestions():
 
 
 def test_validated_tiny_checkpoint_initializes_runtime_model_and_tokenizer(monkeypatch, tmp_path):
-    payload = make_checkpoint_payload(stage="stage3")
+    payload = make_canonical_stage3_payload()
+    monkeypatch.setattr(
+        gec_module,
+        "STAGE3_LABEL_VOCAB_SHA256",
+        _vocabulary_sha256(payload["label_vocab"]),
+    )
     checkpoint = tmp_path / "fixture.pt"
     checkpoint.touch()
     monkeypatch.setattr(gec_module, "_read_checkpoint", lambda _path: payload)
@@ -790,18 +1105,29 @@ def test_validated_tiny_checkpoint_initializes_runtime_model_and_tokenizer(monke
             hidden = torch.zeros((*input_ids.shape, 1024), device=input_ids.device)
             return type("EncoderOutput", (), {"last_hidden_state": hidden})()
 
+    snapshot = tmp_path / "models--jcblaise--roberta-tagalog-large" / "snapshots" / MODEL_REVISION
+    snapshot.mkdir(parents=True)
+    asset_hashes = {}
+    for name in gec_module.STAGE3_ENCODER_ASSET_SHA256:
+        content = name.encode("utf-8")
+        (snapshot / name).write_bytes(content)
+        asset_hashes[name] = hashlib.sha256(content).hexdigest()
+    monkeypatch.setattr(gec_module, "STAGE3_ENCODER_ASSET_SHA256", asset_hashes)
+    monkeypatch.setattr(
+        gec_module,
+        "_verify_canonical_stage3_file",
+        lambda _path: STAGE3_CHECKPOINT_SHA256,
+    )
+
     class PinnedTokenizer(FakeTokenizer):
         def __init__(self):
             super().__init__()
             self.init_kwargs = {
-                "vocab_file": (
-                    "models--jcblaise--roberta-tagalog-large/snapshots/"
-                    f"{MODEL_REVISION}/vocab.json"
-                ),
+                "vocab_file": str(snapshot / "vocab.json"),
             }
 
     config = types.SimpleNamespace(
-        _commit_hash=MODEL_REVISION,
+        _commit_hash=None,
         hidden_size=1024,
         num_hidden_layers=24,
         vocab_size=30000,
@@ -820,12 +1146,23 @@ def test_validated_tiny_checkpoint_initializes_runtime_model_and_tokenizer(monke
     )
     monkeypatch.setitem(sys.modules, "transformers", fake_transformers)
 
-    service = GECService(checkpoint_path=checkpoint, device="cpu")
+    service = GECService(
+        checkpoint_path=checkpoint,
+        device="cpu",
+        checkpoint_profile="stage3_epoch2",
+    )
 
     assert service.metadata["stage"] == "stage3"
     assert service.label_vocab == payload["label_vocab"]
     assert service.model.training is False
     assert service.correct_once("x").output_text == "x"
+    (snapshot / "config.json").write_text("tampered", encoding="utf-8")
+    with pytest.raises(GECCheckpointError, match="asset.*mismatch"):
+        GECService(
+            checkpoint_path=checkpoint,
+            device="cpu",
+            checkpoint_profile="stage3_epoch2",
+        )
 
 
 @pytest.mark.skipif(
@@ -872,8 +1209,9 @@ def test_device_rejects_unavailable_explicit_cuda_index(monkeypatch):
 
 def test_get_gec_service_forwards_device_and_rejects_conflicting_reuse(monkeypatch):
     class StubService:
-        def __init__(self, *, device):
+        def __init__(self, *, device, checkpoint_profile):
             self.device = _select_device(device)
+            self.checkpoint_profile = checkpoint_profile
             self.checkpoint_path = Path("test-checkpoint.pt")
 
     monkeypatch.setattr(gec_module, "GECService", StubService)
@@ -888,3 +1226,47 @@ def test_get_gec_service_forwards_device_and_rejects_conflicting_reuse(monkeypat
     monkeypatch.setattr(torch.cuda, "device_count", lambda: 1)
     with pytest.raises(GECCheckpointError, match="already loaded on cpu"):
         gec_module.get_gec_service("cuda")
+
+
+def test_get_gec_service_forwards_and_pins_checkpoint_profile(monkeypatch):
+    class StubService:
+        def __init__(self, *, device, checkpoint_profile):
+            self.device = _select_device(device)
+            self.checkpoint_profile = checkpoint_profile
+            self.checkpoint_path = Path("test-checkpoint.pt")
+
+    monkeypatch.setattr(gec_module, "GECService", StubService)
+    monkeypatch.setattr(gec_module, "_gec_service", None)
+    monkeypatch.setattr(torch.cuda, "is_available", lambda: False)
+
+    service = gec_module.get_gec_service("cpu", checkpoint_profile="stage3_epoch2")
+    assert service.checkpoint_profile == "stage3_epoch2"
+    assert gec_module.get_gec_service("cpu", checkpoint_profile="stage3_epoch2") is service
+    with pytest.raises(GECCheckpointError, match="already loaded with checkpoint profile"):
+        gec_module.get_gec_service("cpu", checkpoint_profile="legacy")
+
+
+def test_get_gec_service_forwards_and_pins_checkpoint_path(monkeypatch, tmp_path):
+    class StubService:
+        def __init__(self, *, device, checkpoint_profile, checkpoint_path=None):
+            self.device = _select_device(device)
+            self.checkpoint_profile = checkpoint_profile
+            self.checkpoint_path = Path(checkpoint_path or "test-checkpoint.pt").resolve()
+
+    monkeypatch.setattr(gec_module, "GECService", StubService)
+    monkeypatch.setattr(gec_module, "_gec_service", None)
+    monkeypatch.setattr(torch.cuda, "is_available", lambda: False)
+    checkpoint = tmp_path / "epoch_002.pt"
+
+    service = gec_module.get_gec_service(
+        "cpu", checkpoint_profile="stage3_epoch2", checkpoint_path=checkpoint,
+    )
+
+    assert service.checkpoint_path == checkpoint.resolve()
+    assert gec_module.get_gec_service(
+        "cpu", checkpoint_profile="stage3_epoch2", checkpoint_path=checkpoint,
+    ) is service
+    with pytest.raises(GECCheckpointError, match="cannot honor requested checkpoint"):
+        gec_module.get_gec_service(
+            "cpu", checkpoint_profile="stage3_epoch2", checkpoint_path=tmp_path / "other.pt",
+        )

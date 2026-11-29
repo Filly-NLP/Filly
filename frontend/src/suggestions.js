@@ -128,6 +128,24 @@ export function applyAcceptedSuggestionsSafely(text, suggestions) {
   )
 }
 
+export function rebasePendingSuggestionsAfterAcceptance(suggestions) {
+  const accepted = suggestions.filter((suggestion) => suggestion.status === 'accepted')
+  return suggestions
+    .filter((suggestion) => suggestion.status === 'pending')
+    .map((suggestion) => {
+      const shift = accepted.reduce((total, edit) => {
+        if (edit.end > suggestion.start) return total
+        return total + edit.replacement.length - (edit.end - edit.start)
+      }, 0)
+      return {
+        ...suggestion,
+        start: suggestion.start + shift,
+        end: suggestion.end + shift,
+        status: 'pending',
+      }
+    })
+}
+
 // Keep the existing full-correction preview: pending/accepted apply; ignored preserve source.
 export function deriveResolvedOutput(originalText, suggestions) {
   return applySelectedSuggestionsSafely(originalText, suggestions.filter(

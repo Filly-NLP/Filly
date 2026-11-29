@@ -1,0 +1,120 @@
+{
+  "status": "PREPARED_FOR_COLAB_INFERENCE",
+  "evaluation_label": "PRELIMINARY_SYNTHETIC_ONLY",
+  "model_selection_status": "DEFINITIVE_STAGE3_SELECTED_MODEL",
+  "task": "paired NORMALIZED_GEC and NON_NORMALIZED_GEC inference; no training or checkpoint selection",
+  "dataset": {
+    "rows": 8199,
+    "path_in_bundle": "input/normalizer_outputs.parquet",
+    "frozen_challenge_sha256": "c9b984f0e986907a6dc0c993a75bc28a2f63238a18d2fcae68416ffc8330ce91",
+    "prepared_normalizer_outputs_sha256": "29cfa780f3ae451ebc30181f2e1e116cea3d25780a857419094bc5a52f0aba3f",
+    "category_counts": {
+      "SLANG": 2733,
+      "ABBREVIATION": 2733,
+      "SPELLING_VARIATION": 2733
+    },
+    "unique_sample_ids": 8199,
+    "unique_canonical_parents": 8199
+  },
+  "normalization": {
+    "input_field_for_condition_a": "normalizer_output",
+    "condition_a_source": "get_normalizer(...).normalize_text(non_normalized_input)[0]",
+    "gold_reference_not_used_as_input": true,
+    "normalizer_provenance_file": "normalizer_provenance.json",
+    "replay_verification_file": "normalizer_replay_verification.json"
+  },
+  "checkpoint": {
+    "run_id": "stage3_train_v2_20261123T054508Z_6c3a645b",
+    "stage": "stage3",
+    "selected_epoch": 2,
+    "filename": "epoch_002.pt",
+    "canonical_production_checkpoint": true,
+    "external_colab_path_default": "MyDrive/FILLY_GEC/runs/stage3_train_v2/stage3_train_v2_20261123T054508Z_6c3a645b/training/stage3_train_v2_20261123T054508Z_6c3a645b/epoch_002.pt",
+    "sha256": "90342b41f6971794baabfda31ffb5aea9f091f5c702b4f3de6c383eb257a4449",
+    "bytes": null,
+    "model_id": "jcblaise/roberta-tagalog-large",
+    "model_revision": "acb6b204dfb1afdd7476eae5da234cbcf8899846",
+    "label_vocab_size": 1916,
+    "label_vocab_sha256": "bdd25157621dbefc05b1f312c297222f0a5291bf913f5139927b74e466f7e747",
+    "selected_best_metadata_note": "Canonical epoch_002.pt is selected by the Stage 3 run manifest (best_epoch=2); epoch checkpoint metadata selected_best may be false because that flag is reserved for best.pt. Validate run_id, stage, epoch, best_epoch, SHA and vocabulary contract.",
+    "parent_stage2_checkpoint_sha256": "231d66eea531228bc7888689cd883ae692597c6c00aac70579e87368ea3e35fc"
+  },
+  "inference": {
+    "passes": 1,
+    "initial_batch_size": 64,
+    "device": "cuda",
+    "precision_request": "auto; BF16 if supported, otherwise FP32",
+    "resume": "Drive JSONL progress keyed by sentence SHA; exact same checkpoint/input/revision/resolved precision required; failed forms are retried on resume",
+    "output": "mock_defense_inference_outputs_8199.parquet"
+  },
+  "completion_status": "PENDING_COLAB_STAGE3_SMOKE_AND_GPU_INFERENCE",
+  "local_cpu_model_forwards_after_user_stop": 0,
+  "normalizer_provenance": {
+    "status": "VERIFIED_MATCH",
+    "evaluation_label": "PRELIMINARY SYNTHETIC-ONLY",
+    "rows": 8199,
+    "verified_rows": 8199,
+    "mismatch_count": 0,
+    "source_dataset_sha256": "c9b984f0e986907a6dc0c993a75bc28a2f63238a18d2fcae68416ffc8330ce91",
+    "normalizer_outputs_parquet_sha256": "29cfa780f3ae451ebc30181f2e1e116cea3d25780a857419094bc5a52f0aba3f",
+    "produced_by": "get_normalizer(rules_path=Settings.NORMALIZER_RULES_PATH, vocabulary_path=Settings.NORMALIZER_VOCAB_PATH).normalize_text(non_normalized_input)[0]",
+    "configuration": {
+      "max_edit_distance": 2,
+      "use_curated_mappings": true,
+      "max_ngram": 2,
+      "candidate_cutoff": 100
+    },
+    "normalizer_metadata_parameters": {
+      "min_ngram": 2,
+      "max_ngram": 2,
+      "candidate_cutoff": 100,
+      "candidate_ranking": "unrestricted Damerau-Levenshtein distance",
+      "candidate_vocabulary_filter": true
+    },
+    "normalizer_resource_files": {
+      "rules_json": {
+        "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\artifacts\\normalizer\\rules.json",
+        "sha256": "90a255b552f86a5a12d5f1651213d85e903573d3b32147a9a987adabd3f26138",
+        "bytes": 20122
+      },
+      "vocabulary_txt": {
+        "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\artifacts\\normalizer\\vocabulary.txt",
+        "sha256": "31a2d2af1e0bff834778bffbdd297ad416ee6770056c1a992dc942b57f31b58c",
+        "bytes": 176236
+      },
+      "metadata_json": {
+        "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\artifacts\\normalizer\\metadata.json",
+        "sha256": "b4deb23d50755ca5fd11bb9972414e4d9812b5ee36cff4a16668502c30aa4b71",
+        "bytes": 2582
+      },
+      "curated_mappings_json": {
+        "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\artifacts\\normalizer\\curated_mappings.json",
+        "sha256": "e93b86277d628765b4a3afd55220cf9535bdbb5cca9a87b145b2593d54bd608f",
+        "bytes": 15035
+      }
+    },
+    "mismatches": []
+  },
+  "normalizer_replay_verification": {
+    "checked": 8199,
+    "mismatches": 0,
+    "gold_equal_count": 2756,
+    "artifacts": {
+      "curated_mappings.json": "e93b86277d628765b4a3afd55220cf9535bdbb5cca9a87b145b2593d54bd608f",
+      "metadata.json": "b4deb23d50755ca5fd11bb9972414e4d9812b5ee36cff4a16668502c30aa4b71",
+      "rules.json": "90a255b552f86a5a12d5f1651213d85e903573d3b32147a9a987adabd3f26138",
+      "vocabulary.txt": "31a2d2af1e0bff834778bffbdd297ad416ee6770056c1a992dc942b57f31b58c"
+    },
+    "normalizer_source_sha256": "ab6621a1295800b166fedb84bb8c7f37402ac1ea718d8e50a57815912e0000a2",
+    "use_curated_mappings": true,
+    "method": "get_normalizer(settings.NORMALIZER_RULES_PATH, settings.NORMALIZER_VOCAB_PATH).normalize_text(non_normalized_input)[0]",
+    "gold_used_as_model_input": false
+  },
+  "runtime": {
+    "transformers": "5.22.1",
+    "torch_training_runtime": "2.14.1+cu130",
+    "cuda_training_runtime": "13.0",
+    "inference_torch_policy": "Preserve Colab CUDA-enabled PyTorch; do not pip downgrade torch"
+  },
+  "not_final_test_v2": true
+}

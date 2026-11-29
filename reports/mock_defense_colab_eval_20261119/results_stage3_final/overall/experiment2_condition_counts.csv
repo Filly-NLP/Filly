@@ -1,0 +1,3 @@
+﻿evaluation_scope,Condition,No. of Sentences,TP,FP,FN,Errors Before,Errors After
+PRELIMINARY SYNTHETIC-ONLY,Normalized input → GEC,8199,6373,881,11129,17502,11244
+PRELIMINARY SYNTHETIC-ONLY,Non-normalized input → GEC,8199,6389,832,10120,16509,10244

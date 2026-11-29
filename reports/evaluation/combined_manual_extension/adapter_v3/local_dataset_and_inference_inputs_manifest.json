@@ -1,0 +1,68 @@
+{
+  "status": "LOCAL_GOLD_AND_INFERENCE_INPUTS_READY",
+  "candidate_d_normalization_manifest_sha256": "8f6acb805ca95c71a17b256044595df8ad4f018341e1a2ed5550a7902057ea69",
+  "candidate_d_normalized_input_sha256": "fd3f72cb8bec6c4b05aa190ff9d548165bface1714051af6493150aaf8166176",
+  "combined_rows": 9099,
+  "unique_sample_ids": 9099,
+  "source_counts": {
+    "PRELIMINARY_SYNTHETIC_TUNING": 8199,
+    "FILLY_MANUAL_GEC_POSITIVE_EXTENSION": 900
+  },
+  "source_dataset_label": {
+    "existing": "PRELIMINARY_SYNTHETIC_TUNING",
+    "manual": "FILLY_MANUAL_GEC_POSITIVE_EXTENSION"
+  },
+  "normalization_condition_input": "system_normalized_input",
+  "raw_condition_input": "non_normalized_input",
+  "normalized_reference_or_grammar_target_in_inference_input": false,
+  "inference_columns": [
+    "inference_id",
+    "sample_id",
+    "condition",
+    "model_input"
+  ],
+  "inference": {
+    "samples": 9099,
+    "branch_rows": 18198,
+    "unique_model_inputs": 16591,
+    "deduplication_savings": 1607,
+    "condition_counts": {
+      "NORM": 9099,
+      "RAW": 9099
+    },
+    "sha256": "0bfeb9b9d827c9c865fc405b69b701b580386a93575a296338fa33a6bb2bdb35"
+  },
+  "outputs": {
+    "combined_evaluation_dataset.parquet": {
+      "sha256": "fd3f72cb8bec6c4b05aa190ff9d548165bface1714051af6493150aaf8166176",
+      "bytes": 3267956
+    },
+    "candidate_d_normalized_inputs.parquet": {
+      "sha256": "fd3f72cb8bec6c4b05aa190ff9d548165bface1714051af6493150aaf8166176",
+      "bytes": 3267956
+    },
+    "local_evaluation_gold.parquet": {
+      "sha256": "fd3f72cb8bec6c4b05aa190ff9d548165bface1714051af6493150aaf8166176",
+      "bytes": 3267956
+    },
+    "gec_inference_inputs.parquet": {
+      "sha256": "0bfeb9b9d827c9c865fc405b69b701b580386a93575a296338fa33a6bb2bdb35",
+      "bytes": 639100
+    }
+  },
+  "gold_separation": {
+    "local_gold_contains": [
+      "normalized_reference",
+      "grammar_target",
+      "GEC declared and derived tags",
+      "source provenance"
+    ],
+    "model_facing_inference_contains_only": [
+      "inference_id",
+      "sample_id",
+      "condition",
+      "model_input"
+    ],
+    "model_facing_gold_accessible": false
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "branch_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+  "counts": {
+    "challenge_rows": 8199,
+    "excluded_ambiguous_or_conflicting_surface_count": 34,
+    "included_abbreviation_mapping_count": 120,
+    "included_previously_rejected_count": 204,
+    "included_previously_reviewed_safe_count": 3,
+    "included_spelling_variation_mapping_count": 87,
+    "included_unique_surface_count": 207,
+    "included_with_case_insensitive_collision_count": 40,
+    "inventory_surface_count": 241,
+    "risky_surface_count": 46
+  },
+  "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+  "mapping_set_mutable_after_freeze": false,
+  "mapping_set_path": "maximal_mapping_set.json",
+  "mapping_set_sha256": "90ca10d6420aa7d4dc0d155d70f6f25339b3c9691f4b9629765c84f3ba357bdb",
+  "mapping_set_sha256_definition": "SHA-256 of compact, key-sorted UTF-8 JSON for the full maximal_mapping_set.json object.",
+  "prior_mapping_review_verdict": "CURATED_MAPPING_SET_VALID",
+  "selection_method": "Direct normalization annotations were located by source offsets, then each occurrence was independently aligned to the frozen normalized_reference with deterministic token SequenceMatcher alignment. A surface is included only when every occurrence is reference-aligned, reference and annotation targets agree, and the casefolded surface has one target. Slang rows are omitted. Existing curated mappings with the same target are not duplicated; target collisions are excluded.",
+  "source_hashes": {
+    "backend/artifacts/normalizer/curated_mappings.json": "e93b86277d628765b4a3afd55220cf9535bdbb5cca9a87b145b2593d54bd608f",
+    "backend/artifacts/normalizer/vocabulary.txt": "31a2d2af1e0bff834778bffbdd297ad416ee6770056c1a992dc942b57f31b58c",
+    "reports/normalizer_tuning/challenge_8199_tuning/bundle_contents/prepared_challenge.parquet": "29cfa780f3ae451ebc30181f2e1e116cea3d25780a857419094bc5a52f0aba3f",
+    "reports/normalizer_tuning/curated_mapping_sweep/independent_mapping_review.json": "9deb0c82533ba4ad90a48f5f40107dd728374fbd3d7aadaff07456d4ea6ec825",
+    "reports/normalizer_tuning/curated_mapping_sweep/mapping_candidate_inventory.csv": "a980c50edafb6af26647cde49572b2768b91402c40b7eb5716c51713e8e480cc"
+  },
+  "stage3_results_accessed": false,
+  "status": "MAXIMAL_MAPPING_SET_FROZEN_PRE_STAGE3",
+  "test_v2_accessed": false
+}

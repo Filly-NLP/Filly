@@ -1,0 +1,30 @@
+﻿ M backend/app/__pycache__/__init__.cpython-314.pyc
+ M backend/app/__pycache__/main.cpython-314.pyc
+ M backend/app/api/__pycache__/__init__.cpython-314.pyc
+ M backend/app/api/__pycache__/endpoints.cpython-314.pyc
+ M backend/app/core/__pycache__/__init__.cpython-314.pyc
+ M backend/app/core/__pycache__/config.cpython-314.pyc
+ M backend/app/database/__pycache__/__init__.cpython-314.pyc
+ M backend/app/database/__pycache__/database.cpython-314.pyc
+ M backend/app/models/__pycache__/__init__.cpython-314.pyc
+ M backend/app/models/__pycache__/models.cpython-314.pyc
+ M backend/app/schemas/__pycache__/schemas.cpython-314.pyc
+ M backend/app/services/__pycache__/__init__.cpython-314.pyc
+ M backend/app/services/__pycache__/gec.cpython-314.pyc
+ M backend/app/services/__pycache__/normalizer.cpython-314.pyc
+ M backend/app/services/alignment.py
+ M backend/app/services/filly_pipeline.py
+ M backend/artifacts/normalizer/metadata.json
+ M backend/artifacts/normalizer/rules.json
+ M backend/artifacts/normalizer/vocabulary.txt
+ M backend/tests/test_api.py
+ M frontend/src/fillyApp.js
+ M frontend/src/fillyTemplate.html
+ M frontend/src/index.css
+ M frontend/src/suggestions.js
+ M frontend/tests/suggestions.test.js
+?? .stage3-remediation/
+?? frontend/src/analysisUiState.js
+?? frontend/src/presentation.js
+?? frontend/tests/presentation.test.js
+?? reports/

@@ -1,0 +1,19 @@
+{
+  "curated_rows_total": 1000,
+  "curated_valid_mapping_rows": 576,
+  "curated_distinct_mapping_pairs": 542,
+  "training_distinct_pairs": 303,
+  "training_curated_pair_overlap": 284,
+  "runtime_accepted_exact_mappings": 97,
+  "runtime_ambiguous_inputs": 1,
+  "mapping_table_rows": 561,
+  "mapping_counts_by_category_and_seen_status": {
+    "MIXED_AMBIGUOUS|SEEN": 23,
+    "SPELLING_VARIATION|UNSEEN": 72,
+    "SPELLING_VARIATION|SEEN": 95,
+    "ABBREVIATION|SEEN": 185,
+    "SLANG|SEEN": 97,
+    "ABBREVIATION|UNSEEN": 64,
+    "MIXED_AMBIGUOUS|UNSEEN": 25
+  }
+}

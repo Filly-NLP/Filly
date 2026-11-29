@@ -1,0 +1,47 @@
+{
+  "rows": 8199,
+  "counts": {
+    "SLANG/UNSEEN": 350,
+    "ABBREVIATION/UNSEEN": 646,
+    "SPELLING_VARIATION/UNSEEN": 645,
+    "SLANG/SEEN": 2383,
+    "ABBREVIATION/SEEN": 2087,
+    "SPELLING_VARIATION/SEEN": 2088
+  },
+  "failures": {
+    "normalization_replay": 0,
+    "gec_replay": 0,
+    "overlap": 0,
+    "references": 0,
+    "duplicate_parent": 0,
+    "duplicate_sample_id": 0
+  },
+  "mean_gec_edit_count": 1.2485668984022442,
+  "median_gec_edit_count": 1,
+  "maximum_mapping_reuse": 136,
+  "mapping_counts": {
+    "SLANG": 34,
+    "ABBREVIATION": 141,
+    "SPELLING_VARIATION": 100
+  },
+  "gec_tag_derivation": {
+    "project_gec_alignment": 8199
+  },
+  "parent_geg_tag_counts": {
+    "replace": 6001,
+    "duplicate": 437,
+    "append": 387,
+    "case": 840,
+    "add_punctuation": 481,
+    "change_punctuation": 53
+  },
+  "status": "FILLY_INFORMAL_CHALLENGE_SYNTHETIC_READY",
+  "manual_rows": 0,
+  "synthetic_seed": 20261119,
+  "deterministic_repeat_equal": true,
+  "canonical_parent_matches": 8199,
+  "canonical_parent_mismatches": 0,
+  "overlap_candidate_rejections": 66083,
+  "reviewer_verdict": "Approved revised dataset against three identified defects",
+  "unseen_slang_target_deviation": "350; preferred 547, below approximate fallback 410; redistributed"
+}

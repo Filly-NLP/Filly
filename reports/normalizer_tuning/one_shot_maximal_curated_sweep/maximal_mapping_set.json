@@ -1,0 +1,836 @@
+{
+  "accepted": {
+    "abbreviation": [
+      {
+        "canonical_form": "abutin",
+        "noisy_form": "abutn"
+      },
+      {
+        "canonical_form": "ba",
+        "noisy_form": "b"
+      },
+      {
+        "canonical_form": "bakit",
+        "noisy_form": "bat"
+      },
+      {
+        "canonical_form": "because",
+        "noisy_form": "bcos"
+      },
+      {
+        "canonical_form": "bagay",
+        "noisy_form": "bgay"
+      },
+      {
+        "canonical_form": "bagyo",
+        "noisy_form": "bgyo"
+      },
+      {
+        "canonical_form": "bahay",
+        "noisy_form": "bhay"
+      },
+      {
+        "canonical_form": "baka",
+        "noisy_form": "bka"
+      },
+      {
+        "canonical_form": "bakit",
+        "noisy_form": "bkt"
+      },
+      {
+        "canonical_form": "basta",
+        "noisy_form": "bsta"
+      },
+      {
+        "canonical_form": "bawat",
+        "noisy_form": "bwat"
+      },
+      {
+        "canonical_form": "dahil",
+        "noisy_form": "dahl"
+      },
+      {
+        "canonical_form": "dapat",
+        "noisy_form": "dat"
+      },
+      {
+        "canonical_form": "dahil",
+        "noisy_form": "dhil"
+      },
+      {
+        "canonical_form": "din",
+        "noisy_form": "dn"
+      },
+      {
+        "canonical_form": "doon",
+        "noisy_form": "don"
+      },
+      {
+        "canonical_form": "diretso",
+        "noisy_form": "drtso"
+      },
+      {
+        "canonical_form": "deserve",
+        "noisy_form": "dsurv"
+      },
+      {
+        "canonical_form": "dito",
+        "noisy_form": "dto"
+      },
+      {
+        "canonical_form": "diyan",
+        "noisy_form": "dyn"
+      },
+      {
+        "canonical_form": "from",
+        "noisy_form": "frm"
+      },
+      {
+        "canonical_form": "hanggang",
+        "noisy_form": "gang"
+      },
+      {
+        "canonical_form": "gaano",
+        "noisy_form": "gano"
+      },
+      {
+        "canonical_form": "ganito",
+        "noisy_form": "ganto"
+      },
+      {
+        "canonical_form": "gagawin",
+        "noisy_form": "ggwin"
+      },
+      {
+        "canonical_form": "ginagawa",
+        "noisy_form": "gnagawa"
+      },
+      {
+        "canonical_form": "ginawa",
+        "noisy_form": "gnawa"
+      },
+      {
+        "canonical_form": "gawa",
+        "noisy_form": "gwa"
+      },
+      {
+        "canonical_form": "habang",
+        "noisy_form": "habng"
+      },
+      {
+        "canonical_form": "hangin",
+        "noisy_form": "hangn"
+      },
+      {
+        "canonical_form": "hanggang",
+        "noisy_form": "hnggng"
+      },
+      {
+        "canonical_form": "huwag",
+        "noisy_form": "hwag"
+      },
+      {
+        "canonical_form": "pinsan",
+        "noisy_form": "insan"
+      },
+      {
+        "canonical_form": "kailangan",
+        "noisy_form": "kailngan"
+      },
+      {
+        "canonical_form": "akala",
+        "noisy_form": "kala"
+      },
+      {
+        "canonical_form": "ikaw",
+        "noisy_form": "kaw"
+      },
+      {
+        "canonical_form": "kahit",
+        "noisy_form": "khit"
+      },
+      {
+        "canonical_form": "kami",
+        "noisy_form": "kmi"
+      },
+      {
+        "canonical_form": "kung",
+        "noisy_form": "kng"
+      },
+      {
+        "canonical_form": "kasama",
+        "noisy_form": "ksma"
+      },
+      {
+        "canonical_form": "kung",
+        "noisy_form": "kun"
+      },
+      {
+        "canonical_form": "kaya",
+        "noisy_form": "kya"
+      },
+      {
+        "canonical_form": "wala",
+        "noisy_form": "la"
+      },
+      {
+        "canonical_form": "alam",
+        "noisy_form": "lam"
+      },
+      {
+        "canonical_form": "lahat",
+        "noisy_form": "lht"
+      },
+      {
+        "canonical_form": "lang",
+        "noisy_form": "lng"
+      },
+      {
+        "canonical_form": "mo",
+        "noisy_form": "m"
+      },
+      {
+        "canonical_form": "maganda",
+        "noisy_form": "mganda"
+      },
+      {
+        "canonical_form": "magagawa",
+        "noisy_form": "mggwa"
+      },
+      {
+        "canonical_form": "maging",
+        "noisy_form": "mging"
+      },
+      {
+        "canonical_form": "magsalita",
+        "noisy_form": "mgsalita"
+      },
+      {
+        "canonical_form": "mahal",
+        "noisy_form": "mhal"
+      },
+      {
+        "canonical_form": "malaki",
+        "noisy_form": "mlaki"
+      },
+      {
+        "canonical_form": "malapit",
+        "noisy_form": "mlapit"
+      },
+      {
+        "canonical_form": "man",
+        "noisy_form": "mn"
+      },
+      {
+        "canonical_form": "morning",
+        "noisy_form": "morng"
+      },
+      {
+        "canonical_form": "marami",
+        "noisy_form": "mrami"
+      },
+      {
+        "canonical_form": "mas",
+        "noisy_form": "ms"
+      },
+      {
+        "canonical_form": "masama",
+        "noisy_form": "msma"
+      },
+      {
+        "canonical_form": "mawalan",
+        "noisy_form": "mwalan"
+      },
+      {
+        "canonical_form": "mawala",
+        "noisy_form": "mwla"
+      },
+      {
+        "canonical_form": "nagpapakita",
+        "noisy_form": "nagppakita"
+      },
+      {
+        "canonical_form": "nakikita",
+        "noisy_form": "nakkita"
+      },
+      {
+        "canonical_form": "naikuwento",
+        "noisy_form": "nakwento"
+      },
+      {
+        "canonical_form": "namin",
+        "noisy_form": "namn"
+      },
+      {
+        "canonical_form": "hindi",
+        "noisy_form": "nd"
+      },
+      {
+        "canonical_form": "nangyari",
+        "noisy_form": "ngyari"
+      },
+      {
+        "canonical_form": "nangyari",
+        "noisy_form": "ngyri"
+      },
+      {
+        "canonical_form": "nangyayari",
+        "noisy_form": "ngyyri"
+      },
+      {
+        "canonical_form": "niyo",
+        "noisy_form": "nio"
+      },
+      {
+        "canonical_form": "nakaraang",
+        "noisy_form": "nkraang"
+      },
+      {
+        "canonical_form": "nila",
+        "noisy_form": "nl"
+      },
+      {
+        "canonical_form": "nila",
+        "noisy_form": "nla"
+      },
+      {
+        "canonical_form": "naman",
+        "noisy_form": "nman"
+      },
+      {
+        "canonical_form": "namang",
+        "noisy_form": "nmang"
+      },
+      {
+        "canonical_form": "naman",
+        "noisy_form": "nmn"
+      },
+      {
+        "canonical_form": "noon",
+        "noisy_form": "non"
+      },
+      {
+        "canonical_form": "nasa",
+        "noisy_form": "nsa"
+      },
+      {
+        "canonical_form": "nasabi",
+        "noisy_form": "nsabi"
+      },
+      {
+        "canonical_form": "natin",
+        "noisy_form": "ntin"
+      },
+      {
+        "canonical_form": "natatawa",
+        "noisy_form": "nttwa"
+      },
+      {
+        "canonical_form": "nawalan",
+        "noisy_form": "nwln"
+      },
+      {
+        "canonical_form": "niya",
+        "noisy_form": "nya"
+      },
+      {
+        "canonical_form": "niyan",
+        "noisy_form": "nyan"
+      },
+      {
+        "canonical_form": "niyo",
+        "noisy_form": "nyo"
+      },
+      {
+        "canonical_form": "kapag",
+        "noisy_form": "pag"
+      },
+      {
+        "canonical_form": "paano",
+        "noisy_form": "pano"
+      },
+      {
+        "canonical_form": "pala",
+        "noisy_form": "pla"
+      },
+      {
+        "canonical_form": "pamilya",
+        "noisy_form": "pmilya"
+      },
+      {
+        "canonical_form": "pamilya",
+        "noisy_form": "pmlya"
+      },
+      {
+        "canonical_form": "para",
+        "noisy_form": "pra"
+      },
+      {
+        "canonical_form": "parang",
+        "noisy_form": "prang"
+      },
+      {
+        "canonical_form": "parang",
+        "noisy_form": "prng"
+      },
+      {
+        "canonical_form": "pero",
+        "noisy_form": "pro"
+      },
+      {
+        "canonical_form": "sarap",
+        "noisy_form": "rap"
+      },
+      {
+        "canonical_form": "sa",
+        "noisy_form": "s"
+      },
+      {
+        "canonical_form": "saan",
+        "noisy_form": "san"
+      },
+      {
+        "canonical_form": "sabihin",
+        "noisy_form": "sbihin"
+      },
+      {
+        "canonical_form": "pasensya",
+        "noisy_form": "sensya"
+      },
+      {
+        "canonical_form": "signal",
+        "noisy_form": "sgnal"
+      },
+      {
+        "canonical_form": "samahan",
+        "noisy_form": "smahan"
+      },
+      {
+        "canonical_form": "sana",
+        "noisy_form": "sna"
+      },
+      {
+        "canonical_form": "sinasabi",
+        "noisy_form": "snsabi"
+      },
+      {
+        "canonical_form": "tapos",
+        "noisy_form": "tas"
+      },
+      {
+        "canonical_form": "takot",
+        "noisy_form": "tkot"
+      },
+      {
+        "canonical_form": "talaga",
+        "noisy_form": "tlg"
+      },
+      {
+        "canonical_form": "talaga",
+        "noisy_form": "tlga"
+      },
+      {
+        "canonical_form": "tuluyan",
+        "noisy_form": "tluyan"
+      },
+      {
+        "canonical_form": "itong",
+        "noisy_form": "tong"
+      },
+      {
+        "canonical_form": "huwag",
+        "noisy_form": "uag"
+      },
+      {
+        "canonical_form": "ulit",
+        "noisy_form": "ult"
+      },
+      {
+        "canonical_form": "yun",
+        "noisy_form": "un"
+      },
+      {
+        "canonical_form": "yung",
+        "noisy_form": "ung"
+      },
+      {
+        "canonical_form": "your",
+        "noisy_form": "ur"
+      },
+      {
+        "canonical_form": "gusto",
+        "noisy_form": "usto"
+      },
+      {
+        "canonical_form": "huwag",
+        "noisy_form": "wag"
+      },
+      {
+        "canonical_form": "walang",
+        "noisy_form": "walng"
+      },
+      {
+        "canonical_form": "wala",
+        "noisy_form": "wla"
+      },
+      {
+        "canonical_form": "hayaan",
+        "noisy_form": "yaan"
+      },
+      {
+        "canonical_form": "yan",
+        "noisy_form": "yn"
+      }
+    ],
+    "spelling_variation": [
+      {
+        "canonical_form": "totoo",
+        "noisy_form": "22o"
+      },
+      {
+        "canonical_form": "tuluyan",
+        "noisy_form": "2luyan"
+      },
+      {
+        "canonical_form": "ako",
+        "noisy_form": "aku"
+      },
+      {
+        "canonical_form": "narito",
+        "noisy_form": "andito"
+      },
+      {
+        "canonical_form": "ang",
+        "noisy_form": "anq"
+      },
+      {
+        "canonical_form": "hintayin",
+        "noisy_form": "antayin"
+      },
+      {
+        "canonical_form": "ate",
+        "noisy_form": "ante"
+      },
+      {
+        "canonical_form": "ako",
+        "noisy_form": "aq"
+      },
+      {
+        "canonical_form": "bahay",
+        "noisy_form": "bahai"
+      },
+      {
+        "canonical_form": "bakit",
+        "noisy_form": "bk8"
+      },
+      {
+        "canonical_form": "buhay",
+        "noisy_form": "bohai"
+      },
+      {
+        "canonical_form": "bagyo",
+        "noisy_form": "bqyo"
+      },
+      {
+        "canonical_form": "si",
+        "noisy_form": "c"
+      },
+      {
+        "canonical_form": "control",
+        "noisy_form": "c0ntr0l"
+      },
+      {
+        "canonical_form": "siguro",
+        "noisy_form": "cgro"
+      },
+      {
+        "canonical_form": "siguro",
+        "noisy_form": "cguro"
+      },
+      {
+        "canonical_form": "siya",
+        "noisy_form": "cia"
+      },
+      {
+        "canonical_form": "sila",
+        "noisy_form": "cla"
+      },
+      {
+        "canonical_form": "simula",
+        "noisy_form": "cmula"
+      },
+      {
+        "canonical_form": "sinabi",
+        "noisy_form": "cnabi"
+      },
+      {
+        "canonical_form": "sino",
+        "noisy_form": "cno"
+      },
+      {
+        "canonical_form": "sino",
+        "noisy_form": "cnu"
+      },
+      {
+        "canonical_form": "dito",
+        "noisy_form": "d2"
+      },
+      {
+        "canonical_form": "the",
+        "noisy_form": "da"
+      },
+      {
+        "canonical_form": "dahil",
+        "noisy_form": "dahel"
+      },
+      {
+        "canonical_form": "this",
+        "noisy_form": "ds"
+      },
+      {
+        "canonical_form": "babae",
+        "noisy_form": "ea"
+      },
+      {
+        "canonical_form": "lalaki",
+        "noisy_form": "eka"
+      },
+      {
+        "canonical_form": "for",
+        "noisy_form": "f0r"
+      },
+      {
+        "canonical_form": "galing",
+        "noisy_form": "galeng"
+      },
+      {
+        "canonical_form": "sige",
+        "noisy_form": "gege"
+      },
+      {
+        "canonical_form": "good",
+        "noisy_form": "gud"
+      },
+      {
+        "canonical_form": "gusto",
+        "noisy_form": "gus2"
+      },
+      {
+        "canonical_form": "ito",
+        "noisy_form": "i2"
+      },
+      {
+        "canonical_form": "init",
+        "noisy_form": "inet"
+      },
+      {
+        "canonical_form": "iniisip",
+        "noisy_form": "iniicp"
+      },
+      {
+        "canonical_form": "diyan",
+        "noisy_form": "jn"
+      },
+      {
+        "canonical_form": "kayo",
+        "noisy_form": "kau"
+      },
+      {
+        "canonical_form": "kasi",
+        "noisy_form": "kc"
+      },
+      {
+        "canonical_form": "kasi",
+        "noisy_form": "kci"
+      },
+      {
+        "canonical_form": "kailan",
+        "noisy_form": "kelan"
+      },
+      {
+        "canonical_form": "kailangan",
+        "noisy_form": "kelangan"
+      },
+      {
+        "canonical_form": "kaysa",
+        "noisy_form": "kesa"
+      },
+      {
+        "canonical_form": "kami",
+        "noisy_form": "kme"
+      },
+      {
+        "canonical_form": "cute",
+        "noisy_form": "kyut"
+      },
+      {
+        "canonical_form": "lalaki",
+        "noisy_form": "la2ki"
+      },
+      {
+        "canonical_form": "lagi",
+        "noisy_form": "lage"
+      },
+      {
+        "canonical_form": "lang",
+        "noisy_form": "langs"
+      },
+      {
+        "canonical_form": "laro",
+        "noisy_form": "laru"
+      },
+      {
+        "canonical_form": "morning",
+        "noisy_form": "m0rning"
+      },
+      {
+        "canonical_form": "maging",
+        "noisy_form": "mageng"
+      },
+      {
+        "canonical_form": "mahirap",
+        "noisy_form": "maherap"
+      },
+      {
+        "canonical_form": "medyo",
+        "noisy_form": "mejo"
+      },
+      {
+        "canonical_form": "mayroon",
+        "noisy_form": "meron"
+      },
+      {
+        "canonical_form": "magkaroon",
+        "noisy_form": "mgkr0n"
+      },
+      {
+        "canonical_form": "mo",
+        "noisy_form": "mu"
+      },
+      {
+        "canonical_form": "naroon",
+        "noisy_form": "nandun"
+      },
+      {
+        "canonical_form": "nangyayari",
+        "noisy_form": "nangya2ri"
+      },
+      {
+        "canonical_form": "natin",
+        "noisy_form": "naten"
+      },
+      {
+        "canonical_form": "niya",
+        "noisy_form": "nea"
+      },
+      {
+        "canonical_form": "ngayon",
+        "noisy_form": "ngaun"
+      },
+      {
+        "canonical_form": "ngayon",
+        "noisy_form": "ngyun"
+      },
+      {
+        "canonical_form": "anak",
+        "noisy_form": "nhak"
+      },
+      {
+        "canonical_form": "nanay",
+        "noisy_form": "nhay"
+      },
+      {
+        "canonical_form": "nako",
+        "noisy_form": "nku"
+      },
+      {
+        "canonical_form": "namin",
+        "noisy_form": "nmen"
+      },
+      {
+        "canonical_form": "niyo",
+        "noisy_form": "nyu"
+      },
+      {
+        "canonical_form": "po",
+        "noisy_form": "pi"
+      },
+      {
+        "canonical_form": "palagi",
+        "noisy_form": "plage"
+      },
+      {
+        "canonical_form": "po",
+        "noisy_form": "poe"
+      },
+      {
+        "canonical_form": "po",
+        "noisy_form": "pu"
+      },
+      {
+        "canonical_form": "sakit",
+        "noisy_form": "saet"
+      },
+      {
+        "canonical_form": "sabi",
+        "noisy_form": "savi"
+      },
+      {
+        "canonical_form": "sayo",
+        "noisy_form": "sayu"
+      },
+      {
+        "canonical_form": "siya",
+        "noisy_form": "sha"
+      },
+      {
+        "canonical_form": "school",
+        "noisy_form": "skul"
+      },
+      {
+        "canonical_form": "super",
+        "noisy_form": "sofer"
+      },
+      {
+        "canonical_form": "susunod",
+        "noisy_form": "su2nod"
+      },
+      {
+        "canonical_form": "tayo",
+        "noisy_form": "tau"
+      },
+      {
+        "canonical_form": "tayo",
+        "noisy_form": "tayu"
+      },
+      {
+        "canonical_form": "tayo",
+        "noisy_form": "teu"
+      },
+      {
+        "canonical_form": "ito",
+        "noisy_form": "toh"
+      },
+      {
+        "canonical_form": "tulungan",
+        "noisy_form": "tulongan"
+      },
+      {
+        "canonical_form": "tayo",
+        "noisy_form": "ty0"
+      },
+      {
+        "canonical_form": "sa",
+        "noisy_form": "xa"
+      },
+      {
+        "canonical_form": "sabi",
+        "noisy_form": "xabi"
+      },
+      {
+        "canonical_form": "siya",
+        "noisy_form": "xia"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "FILLY_Human_Validation_v5_1000.xlsx": "32200907035b037df6fa6e990686280301d51a95900c06120fc764cf1f4b387e",
+  "FILLY_Human_Validation_v5_1000_Audit.parquet": "4d783cc806a4354c6ff0354cc923bd93f6a47f3a87e432732be00d460666bbe7",
+  "FILLY_Human_Validation_v5_1000_Tag_Distribution.csv": "f136d3b56ed172a664f9cad434f3f04f555bbf79ef63cf35d10afb255c7f4964",
+  "FILLY_Human_Validation_v5_1000_Tag_Noise_Crosstab.csv": "13a5595faa6ffe04f8a70c1f6414b982839981e43a61b5f28cca73d48ec9ea81",
+  "FILLY_Human_Validation_v5_1000_Family_Distribution.csv": "eb34b8319ec83dd2f564fe57d8d346f1857428f1544c5008fddb96b7110c8603",
+  "FILLY_Human_Validation_v5_1000_Distribution.json": "0d912631f0ff6a6f976428099da36afe91607c8f94407bba13dd2c6bb3b6cfbe",
+  "FILLY_Human_Validation_v5_1000_Manifest.json": "8e0c52569c58ea7c46930596cf7d8405381c13f82f73e675f7f6dd47e01cd9e0",
+  "FILLY_Human_Validation_Exclusions.csv": "aa231db40ac5f6e7134b9141864251a526c26f2e2792a3360854b9b150285479",
+  "FILLY_Human_Validation_v5_1000_Sample_IDs.json": "032d68c94b0c7d3a1683c997be7c965516db9dbdc2480fab78003149964985f4",
+  "build_human_validation_sample.py": "b6631502caea87aad647f3fad40332649e03e88805d5ff838e210397385cb58a",
+  "build_human_validation_workbook.mjs": "13de1d3ce2feeaafe98f331ffac95559abb22d76905813055c0cc4e6711e1857",
+  "score_human_validation_v5.py": "77b6a7736d9d89cead1d739b2bc47287d6df5cb4b6602d41bb9cd50c1296ae9e",
+  "FILLY_HUMAN_VALIDATION_METHOD_UPDATE.md": "bdf27d20e19953a910338545d25b2b1d94eec06eafee6364f2a594266a00a76b",
+  "FILLY_HUMAN_VALIDATION_SAMPLE_JUSTIFICATION.md": "c9a1eec68f3e43220806513e44b5de37f9ce291218592423a5a6c951700484b2",
+  "ANTIGRAVITY_HUMAN_VALIDATION_V5_1000_REVIEW.md": "4e4e28243c38b2d1ecc18474a12acea2e2757adaf165da37bb699f86bf4a5829",
+  "source_gold_sha256": "fd3f72cb8bec6c4b05aa190ff9d548165bface1714051af6493150aaf8166176",
+  "source_joined_sha256": "e1ded04c8aecb269a9013962b5531ed09621182cc64a35776811d8e9367c65bd",
+  "original_prediction_sha256": "8a6b70923f63c581cc0c547eddd1f9757a334073763a51b5dfaa4404a7d07b77",
+  "FILLY_HUMAN_VALIDATION_REVIEW_RECORD.md": "b04aa3afa46da4cc3697b6b3aa01b69962916eaa68e348223ada8b3dfe507feb"
+}

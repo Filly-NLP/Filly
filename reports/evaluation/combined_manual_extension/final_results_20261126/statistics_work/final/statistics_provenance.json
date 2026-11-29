@@ -1,0 +1,22 @@
+{
+  "status": "STATISTICS_AND_TABLES_COMPLETE",
+  "input_row_count": 9099,
+  "scored_rows_sha256": "617a394a678f8b30d72e7d47b351668c022cb6259e86ce206b32419b8ee665a2",
+  "aggregate_metrics_sha256": "a791f9d05886de9a1e9516b339e76b5436f4391a66808fc63b5e194c16a2dda1",
+  "prediction_sha256": "8a6b70923f63c581cc0c547eddd1f9757a334073763a51b5dfaa4404a7d07b77",
+  "inference_input_sha256": "0bfeb9b9d827c9c865fc405b69b701b580386a93575a296338fa33a6bb2bdb35",
+  "checkpoint_sha256": "90342b41f6971794baabfda31ffb5aea9f091f5c702b4f3de6c383eb257a4449",
+  "model_revision": "acb6b204dfb1afdd7476eae5da234cbcf8899846",
+  "tables": {
+    "table_01": "table_01.csv",
+    "table_02": "table_02.csv",
+    "table_03": "table_03.csv",
+    "table_04": "table_04.csv",
+    "table_05": "table_05.csv",
+    "table_06": "table_06.csv",
+    "table_07": "table_07.csv",
+    "table_08": "table_08.csv",
+    "table_09": "table_09.csv",
+    "table_10": "table_10.csv"
+  }
+}

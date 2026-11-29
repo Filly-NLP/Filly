@@ -1,0 +1,112 @@
+{
+  "api_contracts": {
+    "5000_character_boundary_200": true,
+    "5001_character_boundary_422": true,
+    "legacy_analyze_schema": true,
+    "malformed_422": true,
+    "v1_analyze_success": 100,
+    "v1_gec_only_success": 100,
+    "v1_normalize_success_without_gec": true
+  },
+  "checkpoint_sha256": "90342b41f6971794baabfda31ffb5aea9f091f5c702b4f3de6c383eb257a4449",
+  "cold_start_seconds": 12.884951299987733,
+  "concurrency": {
+    "deterministic_match": true,
+    "requests": 8,
+    "workers": 2
+  },
+  "cuda_available": false,
+  "external_working_set_snapshot_bytes": {
+    "max": 1831268352,
+    "min": 1818308608,
+    "peak_measured": false
+  },
+  "frozen_normalizer_equal_rows": 100,
+  "full_analyze_throughput_requests_per_second": 3.2689910251943717,
+  "gec_changed_rows": 72,
+  "gec_only_matches_full_pipeline_rows": 100,
+  "gec_only_throughput_requests_per_second": 3.366460970058408,
+  "identities": {
+    "checkpoint_path": "C:\\Users\\admin\\Downloads\\epoch_002.pt",
+    "checkpoint_profile": "stage3_epoch2",
+    "checkpoint_sha256": "90342b41f6971794baabfda31ffb5aea9f091f5c702b4f3de6c383eb257a4449",
+    "device": "cpu",
+    "epoch": 2,
+    "iterations": 1,
+    "label_vocab_size": 1916,
+    "model_revision": "acb6b204dfb1afdd7476eae5da234cbcf8899846",
+    "normalizer_class": "UnifiedFilipinoNormalizer",
+    "run_id": "stage3_train_v2_20261123T054508Z_6c3a645b",
+    "torch": "2.14.0+cpu",
+    "transformers": "5.22.1"
+  },
+  "inputs": 100,
+  "normalization_gec_case_counts": {
+    "gec_only": 36,
+    "neither_changed": 11,
+    "normalization_and_gec_changed": 36,
+    "normalization_only": 17
+  },
+  "normalizer_handoff_equal_rows": 100,
+  "normalizer_selected_rows": 53,
+  "rss_after_bytes": null,
+  "rss_before_bytes": null,
+  "rss_measurement_note": "psutil unavailable in the app process; external Get-Process working-set observations are point-in-time snapshots, not peak RSS",
+  "sealed_TEST_v2_accessed": false,
+  "single_model_service_lifecycle": {
+    "model_reloaded_per_request": false,
+    "same_service_object_through_requests": true
+  },
+  "source_columns_read": [
+    "sample_id",
+    "source_type",
+    "primary_noise_type",
+    "source_gec_error_family",
+    "non_normalized_input",
+    "candidate_d_operation_trace_json"
+  ],
+  "source_dataset": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\normalization_work\\candidate_d_normalized_inputs.parquet",
+  "source_sha256": "f8ae8ee27f72c51ebf304bb436e039426b53afbe798296e04c74c4dc0aebb3f7",
+  "status": "END_TO_END_STAGE3_EPOCH2_VALIDATION_COMPLETE",
+  "strata": {
+    "gec_family": {
+      "Duplicate words": 5,
+      "Improper word casing": 5,
+      "Missing words": 5,
+      "Morphological errors": 5,
+      "None": 50,
+      "Wrong use of ang/ng pronouns": 5,
+      "Wrong use of enclitics": 5,
+      "Wrong use of hyphens": 5,
+      "Wrong use of nang vs. ng": 5,
+      "Wrong use of punctuation marks": 5,
+      "Wrong use of spaces": 5
+    },
+    "informal_type": {
+      "ABBREVIATION": 34,
+      "SLANG": 34,
+      "SPELLING_VARIATION": 32
+    },
+    "selected_operation_kind": {
+      "AUTO_NGRAM": 5,
+      "CURATED": 48,
+      "none": 47
+    },
+    "source_type": {
+      "manual_excel": 50,
+      "synthetic": 50
+    },
+    "suppressed_automatic_candidates": 3
+  },
+  "warm_api_latency_seconds": {
+    "full_analyze_p50": 0.2879788000136614,
+    "full_analyze_p95": 0.38659910002024844,
+    "gec_only_p50": 0.2894696499861311,
+    "gec_only_p95": 0.43628359999274835,
+    "normalizer_legacy_p50": 0.00025209999876096845,
+    "normalizer_legacy_p95": 0.0018779000383801758,
+    "normalizer_unified_p50": 0.0006435000104829669,
+    "normalizer_unified_p95": 0.002347300003748387,
+    "normalizer_unified_to_legacy_p50_ratio": 2.5525585626563565
+  }
+}

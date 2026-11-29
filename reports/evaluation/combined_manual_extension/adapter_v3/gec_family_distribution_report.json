@@ -1,0 +1,64 @@
+{
+  "derived_exact_alignment_support": 599,
+  "derived_registered_family_counts": {
+    "casing": 61,
+    "duplicate_word": 88,
+    "enclitic": 88,
+    "hyphen": 58,
+    "ng_nang": 85,
+    "pronoun": 90,
+    "punctuation": 87,
+    "space": 42
+  },
+  "source_family_by_noise_type": {
+    "ABBREVIATION": {
+      "casing": 30,
+      "duplicate_word": 30,
+      "enclitic": 30,
+      "hyphen": 30,
+      "missing_word": 30,
+      "morphology": 30,
+      "ng_nang": 30,
+      "pronoun": 30,
+      "punctuation": 30,
+      "space": 30
+    },
+    "SLANG": {
+      "casing": 30,
+      "duplicate_word": 30,
+      "enclitic": 29,
+      "hyphen": 31,
+      "missing_word": 30,
+      "morphology": 30,
+      "ng_nang": 30,
+      "pronoun": 30,
+      "punctuation": 30,
+      "space": 30
+    },
+    "SPELLING_VARIATION": {
+      "casing": 30,
+      "duplicate_word": 30,
+      "enclitic": 30,
+      "hyphen": 30,
+      "missing_word": 30,
+      "morphology": 30,
+      "ng_nang": 30,
+      "pronoun": 30,
+      "punctuation": 30,
+      "space": 30
+    }
+  },
+  "source_family_counts": {
+    "casing": 90,
+    "duplicate_word": 90,
+    "enclitic": 89,
+    "hyphen": 91,
+    "missing_word": 90,
+    "morphology": 90,
+    "ng_nang": 90,
+    "pronoun": 90,
+    "punctuation": 90,
+    "space": 90
+  },
+  "source_row_support": 900
+}

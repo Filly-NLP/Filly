@@ -1,0 +1,92 @@
+{
+  "input_sha256": "e1ded04c8aecb269a9013962b5531ed09621182cc64a35776811d8e9367c65bd",
+  "denominator_note": "Sample coverage requires nonempty gold edits all registered and both gold and prediction alignment success, consistent with exact-tag metric denominator; identity samples are reported separately. Edit coverage uses successfully aligned rows.",
+  "groups": [
+    {
+      "samples": 900,
+      "aligned_samples": 862,
+      "samples_with_fully_registered_nonempty_gold": 213,
+      "aligned_gold_edits": 1721,
+      "registered_gold_edits": 885,
+      "samples_with_unregistered_gold_edits": 648,
+      "fallback_gold_edits": 835,
+      "identity_gold_samples": 1,
+      "alignment_unresolved_samples": 38,
+      "unregistered_nonfallback_gold_edits": 1,
+      "group": "FILLY_MANUAL_GEC_POSITIVE_EXTENSION",
+      "condition": "NORM",
+      "fully_registered_nonempty_gold_sample_fraction": 0.23666666666666666,
+      "registered_edit_fraction": 0.5142359093550262
+    },
+    {
+      "samples": 900,
+      "aligned_samples": 898,
+      "samples_with_unregistered_gold_edits": 875,
+      "aligned_gold_edits": 2095,
+      "fallback_gold_edits": 1139,
+      "registered_gold_edits": 956,
+      "samples_with_fully_registered_nonempty_gold": 23,
+      "alignment_unresolved_samples": 2,
+      "group": "FILLY_MANUAL_GEC_POSITIVE_EXTENSION",
+      "condition": "RAW",
+      "fully_registered_nonempty_gold_sample_fraction": 0.025555555555555557,
+      "registered_edit_fraction": 0.45632458233890216
+    },
+    {
+      "samples": 9099,
+      "aligned_samples": 9061,
+      "samples_with_unregistered_gold_edits": 5071,
+      "aligned_gold_edits": 12209,
+      "fallback_gold_edits": 6344,
+      "registered_gold_edits": 5864,
+      "samples_with_fully_registered_nonempty_gold": 3989,
+      "identity_gold_samples": 1,
+      "alignment_unresolved_samples": 38,
+      "unregistered_nonfallback_gold_edits": 1,
+      "group": "POOLED_COMBINED",
+      "condition": "NORM",
+      "fully_registered_nonempty_gold_sample_fraction": 0.4383998241565007,
+      "registered_edit_fraction": 0.48030141698746825
+    },
+    {
+      "samples": 9099,
+      "aligned_samples": 9097,
+      "samples_with_unregistered_gold_edits": 8565,
+      "aligned_gold_edits": 18502,
+      "fallback_gold_edits": 11583,
+      "registered_gold_edits": 6919,
+      "samples_with_fully_registered_nonempty_gold": 532,
+      "alignment_unresolved_samples": 2,
+      "group": "POOLED_COMBINED",
+      "condition": "RAW",
+      "fully_registered_nonempty_gold_sample_fraction": 0.0584679635124739,
+      "registered_edit_fraction": 0.37395957193816887
+    },
+    {
+      "samples": 8199,
+      "aligned_samples": 8199,
+      "samples_with_unregistered_gold_edits": 4423,
+      "aligned_gold_edits": 10488,
+      "fallback_gold_edits": 5509,
+      "registered_gold_edits": 4979,
+      "samples_with_fully_registered_nonempty_gold": 3776,
+      "group": "PRELIMINARY_SYNTHETIC_TUNING",
+      "condition": "NORM",
+      "fully_registered_nonempty_gold_sample_fraction": 0.4605439687766801,
+      "registered_edit_fraction": 0.4747330282227307
+    },
+    {
+      "samples": 8199,
+      "aligned_samples": 8199,
+      "samples_with_unregistered_gold_edits": 7690,
+      "aligned_gold_edits": 16407,
+      "fallback_gold_edits": 10444,
+      "registered_gold_edits": 5963,
+      "samples_with_fully_registered_nonempty_gold": 509,
+      "group": "PRELIMINARY_SYNTHETIC_TUNING",
+      "condition": "RAW",
+      "fully_registered_nonempty_gold_sample_fraction": 0.06208074155384803,
+      "registered_edit_fraction": 0.3634424331078198
+    }
+  ]
+}

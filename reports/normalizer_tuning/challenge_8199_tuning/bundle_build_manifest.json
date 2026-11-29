@@ -1,0 +1,12 @@
+{
+  "status": "BUNDLE_BUILT",
+  "archive": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\normalizer_tuning\\challenge_8199_tuning\\filly_normalizer_8199_gec_only_colab_bundle.zip",
+  "archive_sha256": "7b66347512686613ced17541372ad3d2fbcb84829070f96bd43064507908ead1",
+  "archive_bytes": 21170848,
+  "notebook": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\normalizer_tuning\\challenge_8199_tuning\\FILLY_NORMALIZER_8199_TUNING.ipynb",
+  "notebook_sha256": "c700d51b36f5189ea531f10b04b8846a874480e051fbe313b29a932fd493ca96",
+  "candidate_artifact_sha256": "99a92c4a1199ed496cda7559c0e5f9adaaf2ac460cd576a9cf17d1bc26b147db",
+  "file_count": 41,
+  "checkpoint_sha256_required": "90342b41f6971794baabfda31ffb5aea9f091f5c702b4f3de6c383eb257a4449",
+  "candidate_manifest": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\normalizer_tuning\\challenge_8199_tuning\\candidate_normalizer_manifest.json"
+}

@@ -1,0 +1,12 @@
+{
+  "status": "LOCAL_CANDIDATE_INPUTS_FROZEN",
+  "candidate_rows": 32796,
+  "candidate_artifact_path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\normalizer_tuning\\one_shot_maximal_curated_sweep\\candidate_normalizer_inputs.parquet",
+  "candidate_artifact_sha256": "26e84969817e16cb4bd71b95a9b21a8823ce2c0f66ad0f80b8f8e2ffbfb53bda",
+  "candidate_a_exact_reproduction": {
+    "rows": 8199,
+    "mismatches": 0,
+    "reference_artifact_sha256": "16a7bdd6bd4115d9301fafb30ff824fc1dad9ee3faddde6c1c764805cda7ba24"
+  },
+  "maximal_mapping_set_sha256": "90ca10d6420aa7d4dc0d155d70f6f25339b3c9691f4b9629765c84f3ba357bdb"
+}

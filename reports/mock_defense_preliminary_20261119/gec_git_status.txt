@@ -1,0 +1,22 @@
+﻿ M src/filly_gec/cli.py
+?? GEC_CPU_DEFENSE_HANDOFF.md
+?? defense_outputs/
+?? defense_prereqs/
+?? experiments/duplicate_bounded_colab_v1/baseline_git_state.json
+?? experiments/duplicate_bounded_colab_v1/files_changed_manifest.json
+?? experiments/duplicate_bounded_colab_v1/final_git_state.json
+?? experiments/duplicate_bounded_colab_v1/local_validation/
+?? experiments/duplicate_bounded_colab_v1/local_validation_config.json
+?? experiments/duplicate_bounded_colab_v1/local_validation_final/
+?? experiments/duplicate_bounded_evaluation_v1/
+?? reports/duplicate_bounded_candidate_evaluation.md
+?? reports/stage2_train_v2_preflight_20261119/BLOCKED.md
+?? reports/stage2_train_v2_preflight_20261119/local_cpu_model_smoke_evidence.json
+?? reports/stage2_train_v2_preflight_20261119/tokenizer_length_scan.json
+?? scripts/prepare_legacy_manifest_for_cpu_demo.py
+?? tests/test_bounded_sampling_provenance.py
+?? tests/test_cpu_defense_cli.py
+?? tests/test_legacy_manifest_cpu_demo.py
+?? tmp/
+?? training_bundles/stage2_train_v2_olddev_20261119.zip
+?? training_bundles/stage2_train_v2_olddev_20261119/

@@ -1,0 +1,15 @@
+{
+  "enabled": true,
+  "name": "short-token-dld1-below-length-4",
+  "code_path": "candidate/backend/app/services/normalizer.py",
+  "artifact_dir": "baseline/backend/artifacts/normalizer",
+  "class_name": "FilipinoNormalizer",
+  "code_paths": [],
+  "resource_paths": [],
+  "init_kwargs": {
+    "max_edit_distance": 2,
+    "minimum_token_length_for_dld2": 4,
+    "use_curated_mappings": true
+  },
+  "notes": "Selected provisional candidate for full Stage3 DEV_v2 end-to-end comparison. Tokens shorter than four characters are limited to DLD1 for automatic normalization; curated mappings remain unchanged."
+}

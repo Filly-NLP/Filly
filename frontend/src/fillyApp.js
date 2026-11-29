@@ -8,7 +8,8 @@ import {
   normalizeSuggestions,
   segmentText,
 } from './suggestions.js'
-import { formatSuggestionSource } from './presentation.js'
+import { createAnalysisUiState, transitionAnalysisUiState } from './analysisUiState.js'
+import { buildFinalOutputMarkup, formatGecTagForUser, formatSuggestionSource } from './presentation.js'
 
 // ══════════════════════════════════════════════
 // DATA
@@ -157,7 +158,12 @@ let activeTooltip = null;
 let currentAnalysisText = null;
 let analysisRequestId = 0;
 let activeSuggestionId = null;
-let reanalysisTimer = null;
+let analysisUiState = createAnalysisUiState();
+
+function updateAnalysisUiState(action) {
+  analysisUiState = transitionAnalysisUiState(analysisUiState, action);
+  window.analysisResult = analysisUiState.result;
+}
 
 function initWrite() {
   const ta = document.getElementById('editorTextarea');
@@ -193,15 +199,7 @@ function initWrite() {
 
   ta.addEventListener('input', () => {
     if (!window.isProgrammaticEdit) {
-      const checkButton = document.getElementById('checkBtn');
-      const reanalyze = currentAnalysisText !== null || reanalysisTimer !== null || checkButton.disabled;
-      invalidateAnalysis();
-      if (reanalyze) {
-        reanalysisTimer = setTimeout(() => {
-          reanalysisTimer = null;
-          if (ta.value.trim()) processText();
-        }, 650);
-      }
+      markAnalysisStale();
     }
     updateStats();
   });
@@ -211,7 +209,7 @@ document.getElementById('copyBtn').addEventListener('click', () => {
     if(!text){showToast('There is no analyzed text to copy.');return;}
     if(text){ navigator.clipboard.writeText(text).then(()=>{      const b=document.getElementById('copyBtn');
       b.textContent='Copied!';
-      setTimeout(()=>{b.textContent='Copy accepted text';},2000);
+      setTimeout(()=>{b.textContent='Copy corrected text';},2000);
     });}
   });
   
@@ -224,7 +222,7 @@ document.getElementById('copyBtn').addEventListener('click', () => {
         window.isProgrammaticEdit = true;
         ta.value = limitWords(ev.target.result);
         window.isProgrammaticEdit = false;
-        invalidateAnalysis();
+        markAnalysisStale();
         updateStats();
       }; r.readAsText(f);
     };
@@ -284,29 +282,21 @@ if(!text){showToast('There is no analyzed text to save.');return;}  const rawTit
   a.click();
   a.remove();
   URL.revokeObjectURL(url);
-  showToast('Accepted text downloaded.');
+  showToast('Corrected text downloaded.');
 }
 
-function invalidateAnalysis() {
+function markAnalysisStale() {
   analysisRequestId += 1;
-  clearTimeout(reanalysisTimer);
-  reanalysisTimer = null;
+  updateAnalysisUiState({ type: 'input-edited' });
   currentAnalysisText = null;
   activeSuggestionId = null;
   window.segments = [];
   window.suggestions = {};
-  window.analysisResult = null;
   removeActiveTooltip();
   setAnalyzeLoading(false);
   clearEditorHighlights();
-  renderOutputPlaceholder();
-
-  const body = document.getElementById('recsBody');
-  if (body) body.innerHTML = '<div class="recs-empty"><p>No current suggestions.</p><span>Analyze the edited text to check it again.</span></div>';
-  const count = document.getElementById('recsCount');
-  if (count) count.textContent = 'Suggestions (0)';
-  const bulkActions = document.querySelector('.recs-bulk-actions');
-  if (bulkActions) bulkActions.style.display = 'none';
+  renderOutputDisplay();
+  renderRecs();
 }
 
 function clearEditorHighlights() {
@@ -375,8 +365,6 @@ function processApiResponse(text, data) {
 async function processText() {
   const editor = document.getElementById('editorTextarea');
   const text = editor.value;
-  clearTimeout(reanalysisTimer);
-  reanalysisTimer = null;
   if (!text.trim()) {
     showToast('Please enter some text to check.');
     editor.focus();
@@ -384,10 +372,10 @@ async function processText() {
   }
 
   const requestId = ++analysisRequestId;
+  updateAnalysisUiState({ type: 'check-started' });
   currentAnalysisText = null;
   window.segments = [];
   window.suggestions = {};
-  window.analysisResult = null;
   activeSuggestionId = null;
   removeActiveTooltip();
   clearEditorHighlights();
@@ -408,14 +396,22 @@ async function processText() {
     currentAnalysisText = text;
     window.segments = analysis.segments;
     window.suggestions = analysis.suggestions;
-    window.analysisResult = analysis.result;
+    updateAnalysisUiState({ type: 'check-succeeded', text, result: analysis.result });
     trackAnalytics(Object.values(analysis.suggestions));
     reRenderAll();
   } catch (error) {
     if (requestId !== analysisRequestId || editor.value !== text) return;
+    updateAnalysisUiState({ type: 'check-failed' });
     showAnalysisError(error);
   } finally {
-    if (requestId === analysisRequestId) setAnalyzeLoading(false);
+    if (requestId === analysisRequestId) {
+      if (analysisUiState.loading) {
+        updateAnalysisUiState({ type: 'check-failed' });
+        renderOutputDisplay();
+        renderRecs();
+      }
+      setAnalyzeLoading(false);
+    }
   }
 }
 function reRenderAll() {
@@ -425,9 +421,7 @@ function reRenderAll() {
 }
 
 function suggestionKind(suggestion) {
-  if (suggestion.type === 'norm') return 'Normalization';
-  if (suggestion.type === 'combined') return 'Combined correction';
-  return 'Grammar';
+  return formatGecTagForUser(suggestion.tag);
 }
 
 function suggestionClass(suggestion) {
@@ -472,28 +466,24 @@ function renderEditor() {
 }
 function renderOutputDisplay() {
   const out = document.getElementById('outputDisplay');
-  const result = window.analysisResult;
+  const result = analysisUiState.result;
   if (!result) {
     renderOutputPlaceholder();
     return;
   }
 
-  const resolved = deriveResolvedOutput(currentAnalysisText, Object.values(window.suggestions));
-  if (!resolved.ok) { showToast(resolved.reason); return; }
-  resolvedOutputText = resolved.text;
-  const normalized = escH(result.normalized_text);
-  const corrected = escH(resolvedOutputText);
-  out.innerHTML = '<section class="result-stage normalization-stage">'
-    + '<h4>After normalization</h4><div class="output-text">' + normalized + '</div></section>'
-    + '<section class="result-stage grammar-stage">'
-    + '<h4>Correction preview (includes pending suggestions)</h4><div class="output-text">' + corrected + '</div></section>';
+  if (!analysisUiState.stale) {
+    const resolved = deriveResolvedOutput(analysisUiState.submittedText, Object.values(window.suggestions));
+    if (!resolved.ok) { showToast(resolved.reason); return; }
+    resolvedOutputText = resolved.text;
+  }
+  out.innerHTML = buildFinalOutputMarkup({ ...result, corrected_text: resolvedOutputText }, analysisUiState.stale);
   document.getElementById('outputChars').textContent =
     Array.from(resolvedOutputText).length + ' characters';
 }
 
 function getOutputPlainText() {
-  const editor = document.getElementById('editorTextarea');
-  return window.analysisResult && currentAnalysisText === editor.value ? resolvedOutputText : '';
+  return analysisUiState.result ? resolvedOutputText : '';
 }
 function renderRecs() {
   const body = document.getElementById('recsBody');
@@ -504,8 +494,20 @@ function renderRecs() {
   document.getElementById('recsCount').textContent = 'Suggestions (' + pending.length + ')';
 
   if (suggestions.length === 0) {
-    body.innerHTML = '<div class="recs-empty"><p>No pending suggestions.</p>'
-      + '<span>The backend returned ' + suggestions.length + ' correction(s).</span></div>';
+    let emptyMessage;
+    if (suggestions.length > 0) {
+      emptyMessage = '<p>No pending suggestions.</p><span>The backend returned '
+        + suggestions.length + ' correction(s).</span>';
+    } else if (analysisUiState.stale) {
+      emptyMessage = '<p>Recommendations are from the previous check.</p>'
+        + '<span>Click Check Text to analyze the edited text.</span>';
+    } else if (analysisUiState.result) {
+      emptyMessage = '<p>No corrections found.</p><span>Your text is ready.</span>';
+    } else {
+      emptyMessage = '<p>Click Check Text to see recommendations.</p>'
+        + '<span>Suggestions appear after the analysis completes.</span>';
+    }
+    body.innerHTML = '<div class="recs-empty">' + emptyMessage + '</div>';
     return;
   }
 
@@ -520,7 +522,7 @@ function renderRecs() {
     card.style.animationDelay = (index * 0.06) + 's';
     const kind = suggestionKind(suggestion);
     card.innerHTML = '<div class="sug-header"><button class="sug-select sug-tag '
-      + 'tag-' + suggestionClass(suggestion) + '" type="button">' + formatSuggestionSource(suggestion.source) + '</button>'
+      + 'tag-' + suggestionClass(suggestion) + '" type="button">' + formatSuggestionSource(suggestion.source) + '</button><span class="sug-kind">' + escH(kind) + '</span>'
       + '</div><div class="sug-from">' + escH(suggestion.original) + '</div>'
       + '<div class="sug-to">&rarr; ' + escH(suggestion.replacement) + '</div>'
       + '<div class="sug-actions"><button class="sug-btn sug-accept" type="button">Accept</button>'
@@ -562,7 +564,7 @@ function acceptSuggestion(id) {
 function ignoreSuggestion(id) {
   const suggestion = window.suggestions[id];
   if (!suggestion || suggestion.status !== 'pending') return;
-  if (currentAnalysisText !== document.getElementById('editorTextarea').value) { invalidateAnalysis(); return; }
+  if (currentAnalysisText !== document.getElementById('editorTextarea').value) { markAnalysisStale(); return; }
   suggestion.status = 'ignored';
   removeActiveTooltip();
   activeSuggestionId = null;
@@ -587,7 +589,7 @@ function acceptSuggestions(selectedSuggestions) {
     : { ok: false, reason: 'The editor text changed after analysis.' };
 
   if (!applied.ok) {
-    invalidateAnalysis();
+    markAnalysisStale();
     showToast('Suggestions were stale. Analyze the current text again.');
     return;
   }
@@ -600,7 +602,7 @@ function acceptSuggestions(selectedSuggestions) {
 }
 
 function ignoreAllSuggestions() {
-  if (currentAnalysisText !== document.getElementById('editorTextarea').value) { invalidateAnalysis(); return; }
+  if (currentAnalysisText !== document.getElementById('editorTextarea').value) { markAnalysisStale(); return; }
   removeActiveTooltip();
   const pending = Object.values(window.suggestions).filter((suggestion) => suggestion.status === 'pending');
   pending.forEach((suggestion) => { suggestion.status = 'ignored'; });
@@ -614,7 +616,7 @@ function selectSuggestion(id) {
   const suggestion = window.suggestions[id];
   if (!suggestion || suggestion.status !== 'pending') return;
   if (currentAnalysisText !== document.getElementById('editorTextarea').value) {
-    invalidateAnalysis();
+    markAnalysisStale();
     showToast('The editor text changed. Analyze it again to refresh suggestions.');
     return;
   }

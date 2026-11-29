@@ -1,0 +1,1086 @@
+{
+  "accelerator_device": "cuda",
+  "batch_plan": {
+    "attempt": 0,
+    "configured_effective_batch_size": 32,
+    "effective_batch_size": 32,
+    "gradient_accumulation_steps": 1,
+    "max_oom_retries": 3,
+    "micro_batch_size": 32,
+    "oom_retry_count": 0,
+    "world_size": 1
+  },
+  "best_checkpoint_sha256": "74354dbdf49f0f703a9028c9b6bbcc1fe877a9067300f6c8f056be54fe6471c7",
+  "best_epoch": 2,
+  "best_metric": 0.834142002264273,
+  "best_rank": [
+    0.8261085758739884,
+    0.8294480009663002,
+    0.8645833333333334,
+    -2.0
+  ],
+  "config": {
+    "detection_loss_weight": 1.0,
+    "dev_data_path": "/content/filly_stage3_tagged_d67e1efe40/dev",
+    "dev_split": "dev",
+    "durable_output_dir": "/content/drive/.shortcut-targets-by-id/1nXN8ITSscxRJo5eED57ZdIk758yDBVRD/FILLY_GEC/runs/stage3_train_v2/stage3_train_v2_20261123T054508Z_6c3a645b/training/stage3_train_v2_20261123T054508Z_6c3a645b",
+    "early_stopping_metric": null,
+    "early_stopping_min_delta": 0.0,
+    "early_stopping_patience": null,
+    "effective_batch_size": 32,
+    "expected_hashes": {
+      "label_vocab": "bdd25157621dbefc05b1f312c297222f0a5291bf913f5139927b74e466f7e747",
+      "phase10_manifest": "e3d753c91416043fa2e0283c23a9fc4f6b1d82abedcf52a5a8cc4d4b8e8c9843",
+      "resolved_config": "eaaaab6dd29ee2954775a8caad4f2566af1d78e48a8ea40da521bad4b3b5a1b3",
+      "stage3_dev": "f35e1a8bbcd5f6c83975ce522a641925f7b56b17b0461806a76043752326449a",
+      "stage3_train": "6c1a46c48a0006404ced9d2e1ec07e5b5189aa83a1ef6e5d6bcecfa28d714b2c"
+    },
+    "freeze_encoder_epochs": 0,
+    "grad_clip_norm": 1.0,
+    "gradient_accumulation_steps": 1,
+    "head_learning_rate": 0.0001,
+    "initialize_from_checkpoint": null,
+    "keep_label_id": 0,
+    "learning_rate": 5e-06,
+    "max_epochs": 3,
+    "max_oom_retries": 3,
+    "micro_batch_size": 32,
+    "model_id": "jcblaise/roberta-tagalog-large",
+    "model_revision": "acb6b204dfb1afdd7476eae5da234cbcf8899846",
+    "precision": "bf16",
+    "reproducibility_metadata": {
+      "effective_batch_size": 32,
+      "gradient_checkpointing": true,
+      "manifest_kind": "stage3_train_v2_handoff",
+      "phase10_manifest_hash_slot_meaning": "compact Stage 3 handoff manifest SHA-256",
+      "resolved_config_sha256": "eaaaab6dd29ee2954775a8caad4f2566af1d78e48a8ea40da521bad4b3b5a1b3",
+      "selection_split": "dev",
+      "stage2_parent_checkpoint_sha256": "231d66eea531228bc7888689cd883ae692597c6c00aac70579e87368ea3e35fc",
+      "stage2_parent_source_manifest_sha256": "cece9c03cb0b0067cbba1c7e9e0c6c4b723a4e8c4bf7bfb7a77f8c83d42be75e",
+      "stage2_selection_result_sha256": "64cc845cc219baa476f42597fbf976d6eb22a9bd54ba4d7fd0470f237e8e6e25",
+      "stage3_dev_sha256": "f35e1a8bbcd5f6c83975ce522a641925f7b56b17b0461806a76043752326449a",
+      "stage3_train_sha256": "6c1a46c48a0006404ced9d2e1ec07e5b5189aa83a1ef6e5d6bcecfa28d714b2c",
+      "test_used": false
+    },
+    "require_configured_batch_plan": true,
+    "resume_from_checkpoint": null,
+    "run_artifacts": {
+      "resolved_config.json": "/content/stage3_train_v2_20261123T054508Z_6c3a645b_resolved_config.json",
+      "stage2_selection_results.json": "/content/drive/.shortcut-targets-by-id/1nXN8ITSscxRJo5eED57ZdIk758yDBVRD/FILLY_GEC/runs/stage2_train_v2_olddev_provisional/stage2_train_v2_20261119T034227Z_8562c670/training/stage2_train_v2_20261119T034227Z_8562c670/stage2_dev_v2_selection_results.json"
+    },
+    "run_id": "stage3_train_v2_20261123T054508Z_6c3a645b",
+    "seed": 42,
+    "selection_metric": "dev_correction_f0_5",
+    "shared_sampling_provenance": {},
+    "stage": "stage3",
+    "stage3_parent_provenance": {
+      "checkpoint_sha256": "231d66eea531228bc7888689cd883ae692597c6c00aac70579e87368ea3e35fc",
+      "label_vocab_sha256": "bdd25157621dbefc05b1f312c297222f0a5291bf913f5139927b74e466f7e747",
+      "model_id": "jcblaise/roberta-tagalog-large",
+      "model_revision": "acb6b204dfb1afdd7476eae5da234cbcf8899846",
+      "model_state_loaded_strictly": true,
+      "run_id": "stage2_train_v2_20261119T034227Z_8562c670",
+      "selected_epoch": 1,
+      "selection_dev_v2_sha256": "882f4749c4245a85392e6e63700692325e6a1e7496d58229217f31687b681746",
+      "selection_result_path": "/content/drive/.shortcut-targets-by-id/1nXN8ITSscxRJo5eED57ZdIk758yDBVRD/FILLY_GEC/runs/stage2_train_v2_olddev_provisional/stage2_train_v2_20261119T034227Z_8562c670/training/stage2_train_v2_20261119T034227Z_8562c670/stage2_dev_v2_selection_results.json",
+      "selection_result_sha256": "64cc845cc219baa476f42597fbf976d6eb22a9bd54ba4d7fd0470f237e8e6e25",
+      "source_manifest_sha256": "cece9c03cb0b0067cbba1c7e9e0c6c4b723a4e8c4bf7bfb7a77f8c83d42be75e",
+      "stage3_dev_sha256": "f35e1a8bbcd5f6c83975ce522a641925f7b56b17b0461806a76043752326449a",
+      "stage3_train_sha256": "6c1a46c48a0006404ced9d2e1ec07e5b5189aa83a1ef6e5d6bcecfa28d714b2c"
+    },
+    "sweep_budget_epochs": null,
+    "sweep_plan_sha256": null,
+    "sweep_round_index": null,
+    "sweep_trial_id": null,
+    "train_data_path": "/content/filly_stage3_tagged_d67e1efe40/train",
+    "train_split": "train",
+    "vocabulary_support_scope": "train_stage2_and_stage3_union",
+    "warmup_ratio": 0.06,
+    "weight_decay": 0.01
+  },
+  "durable_output_dir": "/content/drive/.shortcut-targets-by-id/1nXN8ITSscxRJo5eED57ZdIk758yDBVRD/FILLY_GEC/runs/stage3_train_v2/stage3_train_v2_20261123T054508Z_6c3a645b/training/stage3_train_v2_20261123T054508Z_6c3a645b",
+  "durable_sync": {
+    "checkpoint_cadence": "after_each_evaluated_epoch",
+    "destination": "/content/drive/.shortcut-targets-by-id/1nXN8ITSscxRJo5eED57ZdIk758yDBVRD/FILLY_GEC/runs/stage3_train_v2/stage3_train_v2_20261123T054508Z_6c3a645b/training/stage3_train_v2_20261123T054508Z_6c3a645b",
+    "enabled": true
+  },
+  "ended_at_unix": 1795418246.2707133,
+  "ended_at_utc": "2026-11-23T07:17:26Z",
+  "environment": {
+    "git": {
+      "commit_sha": null,
+      "inspection_available": false,
+      "working_tree_state": "unavailable"
+    },
+    "hardware": {
+      "cuda_available": true,
+      "device": "cuda",
+      "gpu": {
+        "name": "NVIDIA A100-SXM4-80GB",
+        "utilization_percent": 0,
+        "vram_bytes": 85094825984
+      },
+      "logical_cpu_count": 12,
+      "system_ram_bytes": 179370455040
+    },
+    "model": {
+      "config_sha256": "d866c5a28db13a092093cfc1244ff2a1bcb11d99f867fe93b608ea2a7a25e79c",
+      "id": "jcblaise/roberta-tagalog-large",
+      "revision": "acb6b204dfb1afdd7476eae5da234cbcf8899846"
+    },
+    "reproducibility": {
+      "effective_batch_size": 32,
+      "gradient_checkpointing": true,
+      "manifest_kind": "stage3_train_v2_handoff",
+      "phase10_manifest_hash_slot_meaning": "compact Stage 3 handoff manifest SHA-256",
+      "resolved_config_sha256": "eaaaab6dd29ee2954775a8caad4f2566af1d78e48a8ea40da521bad4b3b5a1b3",
+      "selection_split": "dev",
+      "stage2_parent_checkpoint_sha256": "231d66eea531228bc7888689cd883ae692597c6c00aac70579e87368ea3e35fc",
+      "stage2_parent_source_manifest_sha256": "cece9c03cb0b0067cbba1c7e9e0c6c4b723a4e8c4bf7bfb7a77f8c83d42be75e",
+      "stage2_selection_result_sha256": "64cc845cc219baa476f42597fbf976d6eb22a9bd54ba4d7fd0470f237e8e6e25",
+      "stage3_dev_sha256": "f35e1a8bbcd5f6c83975ce522a641925f7b56b17b0461806a76043752326449a",
+      "stage3_train_sha256": "6c1a46c48a0006404ced9d2e1ec07e5b5189aa83a1ef6e5d6bcecfa28d714b2c",
+      "test_used": false
+    },
+    "software": {
+      "accelerate": "1.15.0",
+      "cuda": "13.0",
+      "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+      "python": "3.13.16",
+      "python_implementation": "CPython",
+      "pytorch": "2.14.1+cu130",
+      "transformers": "5.22.1"
+    },
+    "tokenizer": {
+      "config_sha256": null,
+      "id": "jcblaise/roberta-tagalog-large",
+      "revision": "acb6b204dfb1afdd7476eae5da234cbcf8899846"
+    },
+    "unavailable_optional_values": [
+      "tokenizer_config_hash"
+    ]
+  },
+  "epoch_checkpoint_sha256": {
+    "1": "a8e33857c654b22d9e25779c0a5a7d602d8a5f07c91bd0295e3780a088b1a4b5",
+    "2": "90342b41f6971794baabfda31ffb5aea9f091f5c702b4f3de6c383eb257a4449",
+    "3": "6c4946b5889f07cf92ea0d2fb45673fea9e536ad31365b21fbd96fabe2a3da25"
+  },
+  "hashes": {
+    "label_vocab": "bdd25157621dbefc05b1f312c297222f0a5291bf913f5139927b74e466f7e747",
+    "phase10_manifest": "e3d753c91416043fa2e0283c23a9fc4f6b1d82abedcf52a5a8cc4d4b8e8c9843",
+    "resolved_config": "eaaaab6dd29ee2954775a8caad4f2566af1d78e48a8ea40da521bad4b3b5a1b3",
+    "stage3_dev": "f35e1a8bbcd5f6c83975ce522a641925f7b56b17b0461806a76043752326449a",
+    "stage3_train": "6c1a46c48a0006404ced9d2e1ec07e5b5189aa83a1ef6e5d6bcecfa28d714b2c"
+  },
+  "last_completed_epoch": 3,
+  "model_id": "jcblaise/roberta-tagalog-large",
+  "model_revision": "acb6b204dfb1afdd7476eae5da234cbcf8899846",
+  "no_improvement_epochs": 1,
+  "precision": "bf16",
+  "reproducibility": {
+    "effective_batch_size": 32,
+    "gradient_checkpointing": true,
+    "manifest_kind": "stage3_train_v2_handoff",
+    "phase10_manifest_hash_slot_meaning": "compact Stage 3 handoff manifest SHA-256",
+    "resolved_config_sha256": "eaaaab6dd29ee2954775a8caad4f2566af1d78e48a8ea40da521bad4b3b5a1b3",
+    "selection_split": "dev",
+    "stage2_parent_checkpoint_sha256": "231d66eea531228bc7888689cd883ae692597c6c00aac70579e87368ea3e35fc",
+    "stage2_parent_source_manifest_sha256": "cece9c03cb0b0067cbba1c7e9e0c6c4b723a4e8c4bf7bfb7a77f8c83d42be75e",
+    "stage2_selection_result_sha256": "64cc845cc219baa476f42597fbf976d6eb22a9bd54ba4d7fd0470f237e8e6e25",
+    "stage3_dev_sha256": "f35e1a8bbcd5f6c83975ce522a641925f7b56b17b0461806a76043752326449a",
+    "stage3_train_sha256": "6c1a46c48a0006404ced9d2e1ec07e5b5189aa83a1ef6e5d6bcecfa28d714b2c",
+    "test_used": false
+  },
+  "run_id": "stage3_train_v2_20261123T054508Z_6c3a645b",
+  "schedule": {
+    "steps_per_epoch": 7350,
+    "total_steps": 22050,
+    "warmup_steps": 1323
+  },
+  "shared_sampling_provenance": null,
+  "stage": "stage3",
+  "stage3_parent": {
+    "checkpoint_sha256": "231d66eea531228bc7888689cd883ae692597c6c00aac70579e87368ea3e35fc",
+    "label_vocab_sha256": "bdd25157621dbefc05b1f312c297222f0a5291bf913f5139927b74e466f7e747",
+    "model_id": "jcblaise/roberta-tagalog-large",
+    "model_revision": "acb6b204dfb1afdd7476eae5da234cbcf8899846",
+    "model_state_loaded_strictly": true,
+    "run_id": "stage2_train_v2_20261119T034227Z_8562c670",
+    "selected_epoch": 1,
+    "selection_dev_v2_sha256": "882f4749c4245a85392e6e63700692325e6a1e7496d58229217f31687b681746",
+    "selection_result_path": "/content/drive/.shortcut-targets-by-id/1nXN8ITSscxRJo5eED57ZdIk758yDBVRD/FILLY_GEC/runs/stage2_train_v2_olddev_provisional/stage2_train_v2_20261119T034227Z_8562c670/training/stage2_train_v2_20261119T034227Z_8562c670/stage2_dev_v2_selection_results.json",
+    "selection_result_sha256": "64cc845cc219baa476f42597fbf976d6eb22a9bd54ba4d7fd0470f237e8e6e25",
+    "source_manifest_sha256": "cece9c03cb0b0067cbba1c7e9e0c6c4b723a4e8c4bf7bfb7a77f8c83d42be75e",
+    "stage3_dev_sha256": "f35e1a8bbcd5f6c83975ce522a641925f7b56b17b0461806a76043752326449a",
+    "stage3_train_sha256": "6c1a46c48a0006404ced9d2e1ec07e5b5189aa83a1ef6e5d6bcecfa28d714b2c"
+  },
+  "started_at_unix": 1795412712.2334435,
+  "started_at_utc": "2026-11-23T05:45:12Z",
+  "status": "completed",
+  "sweep": null,
+  "systems_telemetry": {
+    "batching": {
+      "attempt": 0,
+      "configured_effective_batch_size": 32,
+      "effective_batch_size": 32,
+      "gradient_accumulation_steps": 1,
+      "max_oom_retries": 3,
+      "micro_batch_size": 32,
+      "oom_retry_count": 0,
+      "world_size": 1
+    },
+    "checkpointing": {
+      "durable_sync_seconds": [
+        0.0756154850000712,
+        98.84849961300006,
+        234.02809392399922,
+        126.9246636429998
+      ],
+      "writes": [
+        {
+          "path": "epoch_001.pt",
+          "size_bytes": 4031115873,
+          "write_seconds": 19.478045942000335
+        },
+        {
+          "path": "best.pt",
+          "size_bytes": 4031107707,
+          "write_seconds": 16.50020908999977
+        },
+        {
+          "path": "epoch_002.pt",
+          "size_bytes": 4031115873,
+          "write_seconds": 16.16130103100022
+        },
+        {
+          "path": "best.pt",
+          "size_bytes": 4031107707,
+          "write_seconds": 17.064690359999986
+        },
+        {
+          "path": "epoch_003.pt",
+          "size_bytes": 4031115873,
+          "write_seconds": 18.86905263400058
+        }
+      ]
+    },
+    "completed_invocations": [],
+    "epochs": [
+      {
+        "checkpoint_write_seconds": 35.98238785700005,
+        "dev_evaluation_seconds": 290.272213448,
+        "durable_sync_seconds": 98.84849961300006,
+        "durable_sync_status": "passed",
+        "epoch": 1,
+        "training_seconds": 1364.9323455869999,
+        "wall_seconds": 1790.045799534
+      },
+      {
+        "checkpoint_write_seconds": 33.23021712100035,
+        "dev_evaluation_seconds": 292.89792962000047,
+        "durable_sync_seconds": 234.02809392399922,
+        "durable_sync_status": "passed",
+        "epoch": 2,
+        "training_seconds": 1370.9126944969998,
+        "wall_seconds": 1931.0794876379996
+      },
+      {
+        "checkpoint_write_seconds": 18.872855610000443,
+        "dev_evaluation_seconds": 293.41305967599965,
+        "durable_sync_seconds": 126.9246636429998,
+        "durable_sync_status": "passed",
+        "epoch": 3,
+        "training_seconds": 1373.6036231119997,
+        "wall_seconds": 1812.8248689040001
+      }
+    ],
+    "gpu_peak_allocated_bytes": 6785954816,
+    "gpu_peak_reserved_bytes": 7665090560,
+    "hardware": {
+      "cuda_available": true,
+      "device": "cuda",
+      "gpu": {
+        "name": "NVIDIA A100-SXM4-80GB",
+        "utilization_percent": 0,
+        "vram_bytes": 85094825984
+      },
+      "logical_cpu_count": 12,
+      "system_ram_bytes": 179370455040
+    },
+    "observations": {
+      "end": {
+        "cpu_percent": 0.0,
+        "gpu_utilization_percent": 0,
+        "process_rss_bytes": 3692957696
+      },
+      "start": {
+        "cpu_percent": 7.2,
+        "gpu_utilization_percent": 0,
+        "process_rss_bytes": 3163197440
+      }
+    },
+    "runtime": {
+      "elapsed_seconds": 5534.124385799,
+      "end_utc": "2026-11-23T07:17:26Z",
+      "run_start_utc": "2026-11-23T05:45:12Z",
+      "start_utc": "2026-11-23T05:45:12Z"
+    },
+    "schema_version": 1,
+    "scope": "current_invocation",
+    "software": {
+      "accelerate": "1.15.0",
+      "cuda": "13.0",
+      "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+      "python": "3.13.16",
+      "python_implementation": "CPython",
+      "pytorch": "2.14.1+cu130",
+      "transformers": "5.22.1"
+    },
+    "throughput": {
+      "data_loader_wait_seconds": 665.3455662390093,
+      "examples_per_second": 127.49984474700736,
+      "examples_processed": 705600,
+      "tokens_per_second": 3942.138535227417,
+      "tokens_processed": 21816285
+    }
+  },
+  "systems_telemetry_sha256": "1b597b37af07b041b977d49e7bfc1eccc3a3fef657843aa007508fa042af0afb",
+  "vocabulary_support": {
+    "dev_unrepresentable_gold_diagnostics": [
+      {
+        "count": 1,
+        "label": "$APPEND_Ni",
+        "pair_id_count": 1,
+        "pair_ids": [
+          "d90b1cdbe126149c77bab6a3366e3569"
+        ],
+        "pair_ids_omitted_count": 0,
+        "token_position_count": 1,
+        "token_position_examples": [
+          {
+            "pair_id": "d90b1cdbe126149c77bab6a3366e3569",
+            "token_position": 5
+          }
+        ],
+        "token_position_examples_omitted_count": 0,
+        "token_positions_by_pair_id": {
+          "d90b1cdbe126149c77bab6a3366e3569": [
+            5
+          ]
+        }
+      },
+      {
+        "count": 1,
+        "label": "$REPLACE_Ang%20NSCR",
+        "pair_id_count": 1,
+        "pair_ids": [
+          "f7f1ba5058c7abfcc7bc6c71cc50aa49"
+        ],
+        "pair_ids_omitted_count": 0,
+        "token_position_count": 1,
+        "token_position_examples": [
+          {
+            "pair_id": "f7f1ba5058c7abfcc7bc6c71cc50aa49",
+            "token_position": 0
+          }
+        ],
+        "token_position_examples_omitted_count": 0,
+        "token_positions_by_pair_id": {
+          "f7f1ba5058c7abfcc7bc6c71cc50aa49": [
+            0
+          ]
+        }
+      },
+      {
+        "count": 1,
+        "label": "$REPLACE_Ang%20OG",
+        "pair_id_count": 1,
+        "pair_ids": [
+          "e8a0280a83d13bf37b6701a60ebd59b4"
+        ],
+        "pair_ids_omitted_count": 0,
+        "token_position_count": 1,
+        "token_position_examples": [
+          {
+            "pair_id": "e8a0280a83d13bf37b6701a60ebd59b4",
+            "token_position": 0
+          }
+        ],
+        "token_position_examples_omitted_count": 0,
+        "token_positions_by_pair_id": {
+          "e8a0280a83d13bf37b6701a60ebd59b4": [
+            0
+          ]
+        }
+      },
+      {
+        "count": 1,
+        "label": "$REPLACE_Ang%20application",
+        "pair_id_count": 1,
+        "pair_ids": [
+          "d826c662f7551e8237ce3e4860a14dec"
+        ],
+        "pair_ids_omitted_count": 0,
+        "token_position_count": 1,
+        "token_position_examples": [
+          {
+            "pair_id": "d826c662f7551e8237ce3e4860a14dec",
+            "token_position": 0
+          }
+        ],
+        "token_position_examples_omitted_count": 0,
+        "token_positions_by_pair_id": {
+          "d826c662f7551e8237ce3e4860a14dec": [
+            0
+          ]
+        }
+      },
+      {
+        "count": 1,
+        "label": "$REPLACE_Ang%20claiming",
+        "pair_id_count": 1,
+        "pair_ids": [
+          "ebbe540a120104505e09b6c35839e2e7"
+        ],
+        "pair_ids_omitted_count": 0,
+        "token_position_count": 1,
+        "token_position_examples": [
+          {
+            "pair_id": "ebbe540a120104505e09b6c35839e2e7",
+            "token_position": 0
+          }
+        ],
+        "token_position_examples_omitted_count": 0,
+        "token_positions_by_pair_id": {
+          "ebbe540a120104505e09b6c35839e2e7": [
+            0
+          ]
+        }
+      },
+      {
+        "count": 1,
+        "label": "$REPLACE_Ang%20istorya",
+        "pair_id_count": 1,
+        "pair_ids": [
+          "def0df685df2a44c19d8f5d31f25ba43"
+        ],
+        "pair_ids_omitted_count": 0,
+        "token_position_count": 1,
+        "token_position_examples": [
+          {
+            "pair_id": "def0df685df2a44c19d8f5d31f25ba43",
+            "token_position": 0
+          }
+        ],
+        "token_position_examples_omitted_count": 0,
+        "token_positions_by_pair_id": {
+          "def0df685df2a44c19d8f5d31f25ba43": [
+            0
+          ]
+        }
+      },
+      {
+        "count": 1,
+        "label": "$REPLACE_Ang%20laki",
+        "pair_id_count": 1,
+        "pair_ids": [
+          "e0f5ed236914bf9e5f431dc06a992d31"
+        ],
+        "pair_ids_omitted_count": 0,
+        "token_position_count": 1,
+        "token_position_examples": [
+          {
+            "pair_id": "e0f5ed236914bf9e5f431dc06a992d31",
+            "token_position": 0
+          }
+        ],
+        "token_position_examples_omitted_count": 0,
+        "token_positions_by_pair_id": {
+          "e0f5ed236914bf9e5f431dc06a992d31": [
+            0
+          ]
+        }
+      },
+      {
+        "count": 1,
+        "label": "$REPLACE_Ang%20pagtulong",
+        "pair_id_count": 1,
+        "pair_ids": [
+          "e1fdf0f52c288bc6f14db050010d7cf7"
+        ],
+        "pair_ids_omitted_count": 0,
+        "token_position_count": 1,
+        "token_position_examples": [
+          {
+            "pair_id": "e1fdf0f52c288bc6f14db050010d7cf7",
+            "token_position": 0
+          }
+        ],
+        "token_position_examples_omitted_count": 0,
+        "token_positions_by_pair_id": {
+          "e1fdf0f52c288bc6f14db050010d7cf7": [
+            0
+          ]
+        }
+      },
+      {
+        "count": 1,
+        "label": "$REPLACE_Ang%20punto",
+        "pair_id_count": 1,
+        "pair_ids": [
+          "e2df0693c8bb6f64a28c3cd7c89ab87d"
+        ],
+        "pair_ids_omitted_count": 0,
+        "token_position_count": 1,
+        "token_position_examples": [
+          {
+            "pair_id": "e2df0693c8bb6f64a28c3cd7c89ab87d",
+            "token_position": 0
+          }
+        ],
+        "token_position_examples_omitted_count": 0,
+        "token_positions_by_pair_id": {
+          "e2df0693c8bb6f64a28c3cd7c89ab87d": [
+            0
+          ]
+        }
+      },
+      {
+        "count": 1,
+        "label": "$REPLACE_At%20%E2%80%98@gaps:,%20,",
+        "pair_id_count": 1,
+        "pair_ids": [
+          "e025890c173e1df13c11c3b932abaa81"
+        ],
+        "pair_ids_omitted_count": 0,
+        "token_position_count": 1,
+        "token_position_examples": [
+          {
+            "pair_id": "e025890c173e1df13c11c3b932abaa81",
+            "token_position": 0
+          }
+        ],
+        "token_position_examples_omitted_count": 0,
+        "token_positions_by_pair_id": {
+          "e025890c173e1df13c11c3b932abaa81": [
+            0
+          ]
+        }
+      },
+      {
+        "count": 1,
+        "label": "$REPLACE_At%20sana",
+        "pair_id_count": 1,
+        "pair_ids": [
+          "f529b4b05d4f82f473c612bbd3fd2b47"
+        ],
+        "pair_ids_omitted_count": 0,
+        "token_position_count": 1,
+        "token_position_examples": [
+          {
+            "pair_id": "f529b4b05d4f82f473c612bbd3fd2b47",
+            "token_position": 0
+          }
+        ],
+        "token_position_examples_omitted_count": 0,
+        "token_positions_by_pair_id": {
+          "f529b4b05d4f82f473c612bbd3fd2b47": [
+            0
+          ]
+        }
+      },
+      {
+        "count": 1,
+        "label": "$REPLACE_Dahil%20ginusto",
+        "pair_id_count": 1,
+        "pair_ids": [
+          "dbf00b8ade16bd0b0f87037e8c17b5af"
+        ],
+        "pair_ids_omitted_count": 0,
+        "token_position_count": 1,
+        "token_position_examples": [
+          {
+            "pair_id": "dbf00b8ade16bd0b0f87037e8c17b5af",
+            "token_position": 0
+          }
+        ],
+        "token_position_examples_omitted_count": 0,
+        "token_positions_by_pair_id": {
+          "dbf00b8ade16bd0b0f87037e8c17b5af": [
+            0
+          ]
+        }
+      },
+      {
+        "count": 1,
+        "label": "$REPLACE_Kung%20mapapansin",
+        "pair_id_count": 1,
+        "pair_ids": [
+          "e6b84eab7b6e8d8c711aa7d97e405b6c"
+        ],
+        "pair_ids_omitted_count": 0,
+        "token_position_count": 1,
+        "token_position_examples": [
+          {
+            "pair_id": "e6b84eab7b6e8d8c711aa7d97e405b6c",
+            "token_position": 0
+          }
+        ],
+        "token_position_examples_omitted_count": 0,
+        "token_positions_by_pair_id": {
+          "e6b84eab7b6e8d8c711aa7d97e405b6c": [
+            0
+          ]
+        }
+      },
+      {
+        "count": 1,
+        "label": "$REPLACE_Sa%20eksklusibong",
+        "pair_id_count": 1,
+        "pair_ids": [
+          "ce457e062bf6c0d466e4d1ae842fe097"
+        ],
+        "pair_ids_omitted_count": 0,
+        "token_position_count": 1,
+        "token_position_examples": [
+          {
+            "pair_id": "ce457e062bf6c0d466e4d1ae842fe097",
+            "token_position": 0
+          }
+        ],
+        "token_position_examples_omitted_count": 0,
+        "token_positions_by_pair_id": {
+          "ce457e062bf6c0d466e4d1ae842fe097": [
+            0
+          ]
+        }
+      },
+      {
+        "count": 1,
+        "label": "$REPLACE_Sa%20report",
+        "pair_id_count": 1,
+        "pair_ids": [
+          "d6d52ea129876ceb8390108f3b500c62"
+        ],
+        "pair_ids_omitted_count": 0,
+        "token_position_count": 1,
+        "token_position_examples": [
+          {
+            "pair_id": "d6d52ea129876ceb8390108f3b500c62",
+            "token_position": 0
+          }
+        ],
+        "token_position_examples_omitted_count": 0,
+        "token_positions_by_pair_id": {
+          "d6d52ea129876ceb8390108f3b500c62": [
+            0
+          ]
+        }
+      },
+      {
+        "count": 1,
+        "label": "$REPLACE_Si%20Alice",
+        "pair_id_count": 1,
+        "pair_ids": [
+          "e983bff27a0f734aab1b67c5d087fba0"
+        ],
+        "pair_ids_omitted_count": 0,
+        "token_position_count": 1,
+        "token_position_examples": [
+          {
+            "pair_id": "e983bff27a0f734aab1b67c5d087fba0",
+            "token_position": 0
+          }
+        ],
+        "token_position_examples_omitted_count": 0,
+        "token_positions_by_pair_id": {
+          "e983bff27a0f734aab1b67c5d087fba0": [
+            0
+          ]
+        }
+      },
+      {
+        "count": 1,
+        "label": "$REPLACE_Si%20Miss",
+        "pair_id_count": 1,
+        "pair_ids": [
+          "e357fb8c82390540271d482c5f976a74"
+        ],
+        "pair_ids_omitted_count": 0,
+        "token_position_count": 1,
+        "token_position_examples": [
+          {
+            "pair_id": "e357fb8c82390540271d482c5f976a74",
+            "token_position": 0
+          }
+        ],
+        "token_position_examples_omitted_count": 0,
+        "token_positions_by_pair_id": {
+          "e357fb8c82390540271d482c5f976a74": [
+            0
+          ]
+        }
+      },
+      {
+        "count": 1,
+        "label": "$REPLACE_Si%20Sheila",
+        "pair_id_count": 1,
+        "pair_ids": [
+          "e41cad972c821e4a6e1452f71a31e802"
+        ],
+        "pair_ids_omitted_count": 0,
+        "token_position_count": 1,
+        "token_position_examples": [
+          {
+            "pair_id": "e41cad972c821e4a6e1452f71a31e802",
+            "token_position": 0
+          }
+        ],
+        "token_position_examples_omitted_count": 0,
+        "token_positions_by_pair_id": {
+          "e41cad972c821e4a6e1452f71a31e802": [
+            0
+          ]
+        }
+      },
+      {
+        "count": 1,
+        "label": "$TRANSFORM_VERB_COMPACT@lumimot",
+        "pair_id_count": 1,
+        "pair_ids": [
+          "fe92422293109825a87d81a821581577"
+        ],
+        "pair_ids_omitted_count": 0,
+        "token_position_count": 1,
+        "token_position_examples": [
+          {
+            "pair_id": "fe92422293109825a87d81a821581577",
+            "token_position": 7
+          }
+        ],
+        "token_position_examples_omitted_count": 0,
+        "token_positions_by_pair_id": {
+          "fe92422293109825a87d81a821581577": [
+            7
+          ]
+        }
+      },
+      {
+        "count": 1,
+        "label": "$TRANSFORM_VERB_COMPACT@nagpigil",
+        "pair_id_count": 1,
+        "pair_ids": [
+          "ed06d29393c4312f077c6766272138fb"
+        ],
+        "pair_ids_omitted_count": 0,
+        "token_position_count": 1,
+        "token_position_examples": [
+          {
+            "pair_id": "ed06d29393c4312f077c6766272138fb",
+            "token_position": 1
+          }
+        ],
+        "token_position_examples_omitted_count": 0,
+        "token_positions_by_pair_id": {
+          "ed06d29393c4312f077c6766272138fb": [
+            1
+          ]
+        }
+      },
+      {
+        "count": 2,
+        "label": "$TRANSFORM_VERB_COMPOBJ@binagsak",
+        "pair_id_count": 2,
+        "pair_ids": [
+          "e013cfc2247cdd684deb1290d76f7853",
+          "f1768e8275569493cf22660a79626aca"
+        ],
+        "pair_ids_omitted_count": 0,
+        "token_position_count": 2,
+        "token_position_examples": [
+          {
+            "pair_id": "e013cfc2247cdd684deb1290d76f7853",
+            "token_position": 0
+          },
+          {
+            "pair_id": "f1768e8275569493cf22660a79626aca",
+            "token_position": 0
+          }
+        ],
+        "token_position_examples_omitted_count": 0,
+        "token_positions_by_pair_id": {
+          "e013cfc2247cdd684deb1290d76f7853": [
+            0
+          ],
+          "f1768e8275569493cf22660a79626aca": [
+            0
+          ]
+        }
+      },
+      {
+        "count": 1,
+        "label": "$TRANSFORM_VERB_CONTACT@magtatanan",
+        "pair_id_count": 1,
+        "pair_ids": [
+          "d27d29728b984c352fc655eebe60e6d6"
+        ],
+        "pair_ids_omitted_count": 0,
+        "token_position_count": 1,
+        "token_position_examples": [
+          {
+            "pair_id": "d27d29728b984c352fc655eebe60e6d6",
+            "token_position": 11
+          }
+        ],
+        "token_position_examples_omitted_count": 0,
+        "token_positions_by_pair_id": {
+          "d27d29728b984c352fc655eebe60e6d6": [
+            11
+          ]
+        }
+      },
+      {
+        "count": 3,
+        "label": "$TRANSFORM_VERB_CONTACT@susulong",
+        "pair_id_count": 3,
+        "pair_ids": [
+          "ef92f7208b0ad8c52d7464983f9f77f4",
+          "f117cc5c368d85643763bf22175d8874",
+          "f3cd2488a0f91c9b83d2a72ab5f348f2"
+        ],
+        "pair_ids_omitted_count": 0,
+        "token_position_count": 3,
+        "token_position_examples": [
+          {
+            "pair_id": "ef92f7208b0ad8c52d7464983f9f77f4",
+            "token_position": 2
+          },
+          {
+            "pair_id": "f117cc5c368d85643763bf22175d8874",
+            "token_position": 13
+          },
+          {
+            "pair_id": "f3cd2488a0f91c9b83d2a72ab5f348f2",
+            "token_position": 13
+          }
+        ],
+        "token_position_examples_omitted_count": 0,
+        "token_positions_by_pair_id": {
+          "ef92f7208b0ad8c52d7464983f9f77f4": [
+            2
+          ],
+          "f117cc5c368d85643763bf22175d8874": [
+            13
+          ],
+          "f3cd2488a0f91c9b83d2a72ab5f348f2": [
+            13
+          ]
+        }
+      },
+      {
+        "count": 4,
+        "label": "$TRANSFORM_VERB_CONTOBJ@aakyatin",
+        "pair_id_count": 4,
+        "pair_ids": [
+          "cc33ea1f29f1f4661c128bdcd13af255",
+          "dc3ed856d856d5d388ef0b7740ab8e8f",
+          "f94606376b3ed18ffb0c24860dcbdbd7",
+          "fee12be25b31db82570c7a9d6597d790"
+        ],
+        "pair_ids_omitted_count": 0,
+        "token_position_count": 4,
+        "token_position_examples": [
+          {
+            "pair_id": "cc33ea1f29f1f4661c128bdcd13af255",
+            "token_position": 8
+          },
+          {
+            "pair_id": "dc3ed856d856d5d388ef0b7740ab8e8f",
+            "token_position": 8
+          },
+          {
+            "pair_id": "f94606376b3ed18ffb0c24860dcbdbd7",
+            "token_position": 8
+          },
+          {
+            "pair_id": "fee12be25b31db82570c7a9d6597d790",
+            "token_position": 8
+          }
+        ],
+        "token_position_examples_omitted_count": 0,
+        "token_positions_by_pair_id": {
+          "cc33ea1f29f1f4661c128bdcd13af255": [
+            8
+          ],
+          "dc3ed856d856d5d388ef0b7740ab8e8f": [
+            8
+          ],
+          "f94606376b3ed18ffb0c24860dcbdbd7": [
+            8
+          ],
+          "fee12be25b31db82570c7a9d6597d790": [
+            8
+          ]
+        }
+      },
+      {
+        "count": 1,
+        "label": "$TRANSFORM_VERB_CONTOBJ@kukuhanin",
+        "pair_id_count": 1,
+        "pair_ids": [
+          "ff1df54dd0bfec860a7620d5240aef1c"
+        ],
+        "pair_ids_omitted_count": 0,
+        "token_position_count": 1,
+        "token_position_examples": [
+          {
+            "pair_id": "ff1df54dd0bfec860a7620d5240aef1c",
+            "token_position": 7
+          }
+        ],
+        "token_position_examples_omitted_count": 0,
+        "token_positions_by_pair_id": {
+          "ff1df54dd0bfec860a7620d5240aef1c": [
+            7
+          ]
+        }
+      },
+      {
+        "count": 1,
+        "label": "$TRANSFORM_VERB_INCACT@sumesenyas",
+        "pair_id_count": 1,
+        "pair_ids": [
+          "fcaaaed4571365c187e32386b37dc060"
+        ],
+        "pair_ids_omitted_count": 0,
+        "token_position_count": 1,
+        "token_position_examples": [
+          {
+            "pair_id": "fcaaaed4571365c187e32386b37dc060",
+            "token_position": 3
+          }
+        ],
+        "token_position_examples_omitted_count": 0,
+        "token_positions_by_pair_id": {
+          "fcaaaed4571365c187e32386b37dc060": [
+            3
+          ]
+        }
+      },
+      {
+        "count": 3,
+        "label": "$TRANSFORM_VERB_INCOBJ@ginagalit",
+        "pair_id_count": 3,
+        "pair_ids": [
+          "d12e91517c215d4164be311f96dcff53",
+          "d672e68de8203c815e878eae908bb88f",
+          "e1d71c215544f42ae6e3bb148a02d008"
+        ],
+        "pair_ids_omitted_count": 0,
+        "token_position_count": 3,
+        "token_position_examples": [
+          {
+            "pair_id": "d12e91517c215d4164be311f96dcff53",
+            "token_position": 3
+          },
+          {
+            "pair_id": "d672e68de8203c815e878eae908bb88f",
+            "token_position": 3
+          },
+          {
+            "pair_id": "e1d71c215544f42ae6e3bb148a02d008",
+            "token_position": 3
+          }
+        ],
+        "token_position_examples_omitted_count": 0,
+        "token_positions_by_pair_id": {
+          "d12e91517c215d4164be311f96dcff53": [
+            3
+          ],
+          "d672e68de8203c815e878eae908bb88f": [
+            3
+          ],
+          "e1d71c215544f42ae6e3bb148a02d008": [
+            3
+          ]
+        }
+      },
+      {
+        "count": 1,
+        "label": "$TRANSFORM_VERB_INCOBJ@nilulubog",
+        "pair_id_count": 1,
+        "pair_ids": [
+          "ee5b511fc21c4b53b1a80167dfe7bb56"
+        ],
+        "pair_ids_omitted_count": 0,
+        "token_position_count": 1,
+        "token_position_examples": [
+          {
+            "pair_id": "ee5b511fc21c4b53b1a80167dfe7bb56",
+            "token_position": 4
+          }
+        ],
+        "token_position_examples_omitted_count": 0,
+        "token_positions_by_pair_id": {
+          "ee5b511fc21c4b53b1a80167dfe7bb56": [
+            4
+          ]
+        }
+      },
+      {
+        "count": 1,
+        "label": "$TRANSFORM_VERB_INCOBJ@sinasamba",
+        "pair_id_count": 1,
+        "pair_ids": [
+          "da1987135e04079ca3d749d2ef922b13"
+        ],
+        "pair_ids_omitted_count": 0,
+        "token_position_count": 1,
+        "token_position_examples": [
+          {
+            "pair_id": "da1987135e04079ca3d749d2ef922b13",
+            "token_position": 2
+          }
+        ],
+        "token_position_examples_omitted_count": 0,
+        "token_positions_by_pair_id": {
+          "da1987135e04079ca3d749d2ef922b13": [
+            2
+          ]
+        }
+      },
+      {
+        "count": 2,
+        "label": "$TRANSFORM_VERB_RECCOMP@kalilinis",
+        "pair_id_count": 2,
+        "pair_ids": [
+          "c9c90da4f00904d69f7eeb0b2c725a05",
+          "e3d6f5a8032097893ad8d674a0e1c361"
+        ],
+        "pair_ids_omitted_count": 0,
+        "token_position_count": 2,
+        "token_position_examples": [
+          {
+            "pair_id": "c9c90da4f00904d69f7eeb0b2c725a05",
+            "token_position": 42
+          },
+          {
+            "pair_id": "e3d6f5a8032097893ad8d674a0e1c361",
+            "token_position": 42
+          }
+        ],
+        "token_position_examples_omitted_count": 0,
+        "token_positions_by_pair_id": {
+          "c9c90da4f00904d69f7eeb0b2c725a05": [
+            42
+          ],
+          "e3d6f5a8032097893ad8d674a0e1c361": [
+            42
+          ]
+        }
+      }
+    ],
+    "dev_unrepresentable_gold_edit_count": 39,
+    "dev_unrepresentable_gold_scored_as_false_negatives": true
+  }
+}

@@ -108,7 +108,7 @@ def analyze_pipeline(
     request: TextRequest,
     pipeline: FillyPipeline = Depends(get_filly_pipeline),
 ):
-    """Run normalization followed by five dependent GEC passes."""
+    """Run normalization followed by the configured GEC passes."""
     logger.info("Running FILLY pipeline (%d chars)", len(request.text))
     try:
         return pipeline.analyze(request.text)
@@ -183,7 +183,7 @@ def _populate_document_suggestions(
 
 @router.post("/document", response_model=DocumentResponse)
 # Plain synchronous endpoints run in FastAPI's worker threadpool. Document
-# creation and updates may invoke the five-pass model pipeline.
+# creation and updates may invoke the configured model pipeline.
 def create_document(
     doc: DocumentCreate,
     db: Session = Depends(get_db),

@@ -1,0 +1,60 @@
+{
+  "status": "PROPOSED_PRE_STAGE3_MAPPING_SET_PENDING_INDEPENDENT_REVIEW",
+  "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+  "accepted": {
+    "abbreviation": [
+      {
+        "noisy_form": "lht",
+        "canonical_form": "lahat"
+      },
+      {
+        "noisy_form": "ksma",
+        "canonical_form": "kasama"
+      }
+    ],
+    "spelling_variation": [
+      {
+        "noisy_form": "nmen",
+        "canonical_form": "namin"
+      }
+    ]
+  },
+  "accepted_mapping_count": 3,
+  "mapping_set_sha256": "2c38c349bec31b28c02fb5f544ac54dbb57c44cbe2b4bb61da42c984f5b26bcc",
+  "mapping_set_hash_definition": "SHA-256 of UTF-8 compact JSON for the accepted object with keys sorted; excludes this manifest metadata.",
+  "rejected_count_in_inventory": 272,
+  "source_artifacts": {
+    "prepared_challenge_parquet": {
+      "path": "reports\\normalizer_tuning\\challenge_8199_tuning\\bundle_contents\\prepared_challenge.parquet",
+      "sha256": "29cfa780f3ae451ebc30181f2e1e116cea3d25780a857419094bc5a52f0aba3f",
+      "rows": 8199
+    },
+    "confidence_candidate_inputs_parquet": {
+      "path": "reports\\normalizer_tuning\\confidence_sweep\\candidate_run_03\\candidate_normalizer_inputs.parquet",
+      "sha256": "b4e272fc43553f8d2e8588f5979ad9919a66cf3bbf72c30b653ea626dea44ccb",
+      "rows": 32796
+    },
+    "confidence_gec_outputs_parquet": {
+      "path": "reports\\normalizer_tuning\\confidence_sweep\\post_colab_analysis\\source_results\\b4e272fc4355\\candidate_gec_outputs.parquet",
+      "sha256": "9884d7ba9fd21f293cd8dcb5eb1dcd82351a472ddd92937c8ca61de5c4dc27cd",
+      "rows": 32796
+    },
+    "blocked_transformation_csv": {
+      "path": "reports\\normalizer_tuning\\challenge_8199_tuning\\post_colab_analysis\\blocked_transformation_comparison.csv",
+      "sha256": "592d6a88f75764af82ddf1733f6c62cfdf65889cfbd48f49f90ef2b0d8a287ff"
+    },
+    "vocabulary": {
+      "path": "backend\\artifacts\\normalizer\\vocabulary.txt",
+      "sha256": "31a2d2af1e0bff834778bffbdd297ad416ee6770056c1a992dc942b57f31b58c"
+    },
+    "runtime_curated_mappings": {
+      "path": "backend\\artifacts\\normalizer\\curated_mappings.json",
+      "sha256": "e93b86277d628765b4a3afd55220cf9535bdbb5cca9a87b145b2593d54bd608f"
+    }
+  },
+  "inventory_rows": 275,
+  "direct_edit_pairs": 275,
+  "method": "Direct source/target pairs come from frozen gold_normalization_edits_json. Reference and normalizer output token alignments use deterministic SequenceMatcher with autojunk=False. Prior blocked-transformation metrics are retained as sentence-level associations and explicitly not causal. No new Stage 3 candidate scores were read or used.",
+  "research_integrity": "PRELIMINARY_SYNTHETIC_TUNING; mapping set must be reviewed/frozen before new Stage 3 inference.",
+  "test_v2_accessed": false
+}

@@ -1,0 +1,8 @@
+﻿{
+  "enabled": true,
+  "name": "smoke-dld1-candidate",
+  "code_path": "baseline/normalizer.py",
+  "artifact_dir": "baseline/artifacts/normalizer",
+  "class_name": "FilipinoNormalizer",
+  "init_kwargs": {"max_edit_distance": 1, "use_curated_mappings": true}
+}

@@ -1,0 +1,254 @@
+{
+  "schema_version": "filly-antigravity-supplemental-hashes-v2",
+  "status": "INVALID_PENDING_INDEPENDENT_RE_REVIEW",
+  "packet_sha256": "df98824d0d190ae846c61589931c56a4ce2d75febea83cdc2bb8255c7c53ca11",
+  "files": {
+    "corrected_reference_alignment_sidecar_v2": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\adapter_v3\\manual_extension_tag_alignment_reassessment_v2.csv",
+      "sha256": "9a9b4d699a9a19305699c75473aad2d557ff24cfe5fe6fdfcabe3a35964852f7",
+      "bytes": 726995
+    },
+    "reference_alignment_reassessment_v2": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\adapter_v3\\tag_coverage_reassessment_v2.json",
+      "sha256": "9262313f2891e4c8daba037fe65ce5335be0584910a15facbb93a432f3b7ac3b",
+      "bytes": 6293
+    },
+    "adapted_manual_parquet_v3": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\adapter_v3\\filly_manual_gec_positive_adapted.parquet",
+      "sha256": "88997b7a8aff7ad58f9d207164f2cf55738478cbc862d6f79259741484aaa48b",
+      "bytes": 371390
+    },
+    "scorer_revision": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\scoring_work\\score_combined_evaluation.py",
+      "sha256": "31b3bb7924b87bbe60535eb036be4005ce13d54fe023b5ca0ae11af08c59f31d",
+      "bytes": 43175
+    },
+    "scorer_tests": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\scoring_work\\test_scoring_contract.py",
+      "sha256": "fa0177c5edf6b65200a7ddf12084d2465fda700ae38bfff11c0d490e09892fd6",
+      "bytes": 10042
+    },
+    "experiment_table_builder": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\scoring_work\\build_experiment_tables.py",
+      "sha256": "916e8da2cd8dd6f41f17fcac3948e24bd597bd182fd44218151d117990319977",
+      "bytes": 9196
+    },
+    "statistical_analysis_builder": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\scoring_work\\run_statistical_analysis.py",
+      "sha256": "db16f5c099ec988de41626c1313aa37ca91ed358f6a5fbc18fc6d79da481eb63",
+      "bytes": 4548
+    },
+    "normalizer_training_form_audit": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\reports\\evaluation\\combined_manual_extension\\leakage_work\\normalizer_form_overlap.csv",
+      "sha256": "f86e54441339d888ac42482d5e88f03eb6184373ed6a9611624a7f51b9dafe47",
+      "bytes": 138671
+    },
+    "normalizer_form_manifest": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\reports\\evaluation\\combined_manual_extension\\leakage_work\\normalizer_form_overlap_manifest.json",
+      "sha256": "2223bd4b48963d46b67b9b4231a01db5ef1dfe37ebbea4ab23a81f6a8122377d",
+      "bytes": 867
+    },
+    "base_vocabulary_form_audit": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\reports\\evaluation\\combined_manual_extension\\leakage_work\\base_vocabulary_form_overlap.csv",
+      "sha256": "2cb6126c40603e6570f69ea99a05bf332faa603f8768019ddeb63114b573a0d5",
+      "bytes": 562886
+    },
+    "base_vocabulary_manifest": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\reports\\evaluation\\combined_manual_extension\\leakage_work\\base_vocabulary_form_overlap_manifest.json",
+      "sha256": "5b48c263451d21eff78607874b3f353346ed62a9e11283f22e76ca38bbf04cfd",
+      "bytes": 569
+    },
+    "base_vocabulary_audit_script": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\reports\\evaluation\\combined_manual_extension\\leakage_work\\audit_base_vocabulary.py",
+      "sha256": "9613b9685e3c28ce930b7105cc354aa2f04496c53c006879ff678fb6967f25dc",
+      "bytes": 1848
+    },
+    "selected_diagnostic_audit": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\reports\\evaluation\\combined_manual_extension\\leakage_work\\reviewed_diagnostics_overlap.csv",
+      "sha256": "dd47ab4febf34d61846bc3f75f26d1fede4afb84841b46287c79ec3af93cddd8",
+      "bytes": 61
+    },
+    "selected_diagnostic_manifest": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\reports\\evaluation\\combined_manual_extension\\leakage_work\\reviewed_diagnostics_overlap_manifest.json",
+      "sha256": "f5fdbfa3c6439f24be5574eaa905edae22a37cadd7cc812bf348a1c3c5e95f93",
+      "bytes": 2989
+    },
+    "selected_diagnostic_audit_script": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\reports\\evaluation\\combined_manual_extension\\leakage_work\\audit_reviewed_diagnostics.py",
+      "sha256": "d87e282f5523702c6b109f5f85803636506d3e7f2ac18123e047a35bdb04feb6",
+      "bytes": 3921
+    },
+    "sentence_train_dev_overlap_audit": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\reports\\evaluation\\combined_manual_extension\\leakage_work\\manual_extension_leakage_audit.csv",
+      "sha256": "edb2e7bdfa3fb3e042491ab5fdc05d70def85ecb8736293c8f72f7587243d644",
+      "bytes": 97
+    },
+    "sentence_train_dev_overlap_manifest": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\reports\\evaluation\\combined_manual_extension\\leakage_work\\leakage_manifest.json",
+      "sha256": "b2397d4a3d69ee701868d935e55d506d078cca1334858cea1dcd305542e5b60d",
+      "bytes": 1915
+    },
+    "v3_unapproved_bundle": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\adapter_v3\\filly_gec_inference_only_bundle_v3.zip",
+      "sha256": "a2dc154dbd08d2f442aefe05561a549f36f2a2201c8db1f2823d7f8a251dc989",
+      "bytes": 679921
+    },
+    "v3_original_packet": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\adapter_v3\\ANTIGRAVITY_REVIEW_PACKET.md",
+      "sha256": "08dbc21a3de700a78a005c76e61c3146deeb2e9aded16ad7c7f80aa566d74b8b",
+      "bytes": 13253
+    },
+    "v3_original_hashes": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\adapter_v3\\ANTIGRAVITY_EXPECTED_HASHES.json",
+      "sha256": "ea1280b7ca8246641fccf0fe50c7060227140556a6d7ad6fb4dd31ac32afc553",
+      "bytes": 27714
+    },
+    "supplement_v1_packet": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\adapter_v3\\ANTIGRAVITY_SUPPLEMENTAL_REVIEW_PACKET.md",
+      "sha256": "c2ed6edc2f6370f8603a6ab3c0c85c3fb3bdb50ecd14ed84b9364c552dd15ea2",
+      "bytes": 8382
+    },
+    "supplement_v1_hashes": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\adapter_v3\\ANTIGRAVITY_SUPPLEMENTAL_EXPECTED_HASHES.json",
+      "sha256": "aebd37b4cd713a418f0a4b19fd1d1759dd5cc41cf831f943e70f83d74339e5dc",
+      "bytes": 11730
+    },
+    "v4_bundle": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\adapter_v4\\filly_gec_inference_only_bundle.zip",
+      "sha256": "b3471f0a1f7f1b0bb97c5ab9558c165c5fe60efc2da15bcee239c34bf9ea3ca3",
+      "bytes": 679995
+    },
+    "v4_detached_notebook": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\adapter_v4\\FILLY_GEC_INFERENCE_ONLY_v4.ipynb",
+      "sha256": "92d7bd94f24a1aac614ceba0ec9ccb840fea436deb6636079d8307aac41467db",
+      "bytes": 4943
+    },
+    "v4_notebook_hash_file": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\adapter_v4\\FILLY_GEC_INFERENCE_ONLY_v4.sha256",
+      "sha256": "c9c3a5f926d0c888fe8270f919a88cda38cec8f9db64edc03e6e48cd4eec3f95",
+      "bytes": 103
+    },
+    "v4_runner": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\adapter_v4\\inference_work\\runner.py",
+      "sha256": "0ae47e0c0ad1e108edd67efabd7fda2391669e167114a1e6ddd19f7896d0b3ab",
+      "bytes": 24807
+    },
+    "v4_inference_tests": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\adapter_v4\\inference_work\\tests\\test_runner_contract.py",
+      "sha256": "00fbe64db608ccd99b3168b2ce221c5ce2d02faccde7ac1ba80e0eee4e5891b8",
+      "bytes": 2598
+    },
+    "v4_inference_input": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\adapter_v4\\gec_inference_inputs.parquet",
+      "sha256": "0bfeb9b9d827c9c865fc405b69b701b580386a93575a296338fa33a6bb2bdb35",
+      "bytes": 639100
+    },
+    "v4_local_gold": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\adapter_v3\\local_evaluation_gold.parquet",
+      "sha256": "fd3f72cb8bec6c4b05aa190ff9d548165bface1714051af6493150aaf8166176",
+      "bytes": 3267956
+    },
+    "v4_normalized_rows": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\adapter_v3\\candidate_d_normalized_inputs.parquet",
+      "sha256": "fd3f72cb8bec6c4b05aa190ff9d548165bface1714051af6493150aaf8166176",
+      "bytes": 3267956
+    },
+    "v4_input_manifest": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\adapter_v3\\local_dataset_and_inference_inputs_manifest.json",
+      "sha256": "7030ba3c933bbb585e46d8c1ad3871779411d2d9875f70750a04531859fcf4ec",
+      "bytes": 2224
+    },
+    "v4_bundle_builder": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\adapter_v4\\inference_work\\build_bundle.py",
+      "sha256": "6e8ed934e2d492f0f0d5dce354027b1c7ea01acae07b6a2734606ceeecb7017a",
+      "bytes": 9221
+    },
+    "stage3_checkpoint": {
+      "path": "C:\\Users\\admin\\Downloads\\epoch_002.pt",
+      "sha256": "90342b41f6971794baabfda31ffb5aea9f091f5c702b4f3de6c383eb257a4449",
+      "bytes": 4031115873
+    },
+    "canonical_evaluation": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\informal_challenge_v1_20261119\\synthetic_challenge_8199.parquet",
+      "sha256": "c9b984f0e986907a6dc0c993a75bc28a2f63238a18d2fcae68416ffc8330ce91",
+      "bytes": 4432102
+    },
+    "candidate_d_manifest": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\normalizer_tuning\\one_shot_maximal_curated_sweep\\candidate_normalizer_manifest.json",
+      "sha256": "8afdf2f26b34cb67d48cabab6736c72e60661a1bef05be42359baeb5b7aa1153",
+      "bytes": 4025
+    },
+    "base_vocabulary_artifact": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\normalization\\data\\base_vocabulary.txt",
+      "sha256": "7c80a1fba3fc7f48adc2ab8a4db14623c2283cf9590c545b720a81b532fc09d0",
+      "bytes": 2312255
+    },
+    "canonical_aligner": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\training_bundles\\stage3_train_v2_20261119\\src\\filly_gec\\tagging\\align.py",
+      "sha256": "b9fb083ac25a5fc02aab280fdcf8f1366dfdce2220c6a5baa18afdb3dd21bf25",
+      "bytes": 22844
+    },
+    "canonical_registry": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\training_bundles\\stage3_train_v2_20261119\\src\\filly_gec\\tagging\\balarila_registry.py",
+      "sha256": "ed74685cfaa1f9dc52a111ca125e547c37edbb164c9812034138a80d1c414bcf",
+      "bytes": 3211
+    },
+    "supplement_v2_builder": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\adapter_v4\\build_antigravity_supplemental_packet_v2.py",
+      "sha256": "47a163cf377f726850f35c92fc193bcbcb5eb1599c6fc7d78533cdf7cec99f0e",
+      "bytes": 18820
+    },
+    "supplemental_packet_v2": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\adapter_v4\\ANTIGRAVITY_SUPPLEMENTAL_REVIEW_PACKET_v2.md",
+      "sha256": "df98824d0d190ae846c61589931c56a4ce2d75febea83cdc2bb8255c7c53ca11",
+      "bytes": 8340
+    }
+  },
+  "inventory": {
+    "schema_version": "filly-antigravity-supplemental-hashes-v2",
+    "review_status": "INVALID_PENDING_INDEPENDENT_RE_REVIEW",
+    "supersedes": [
+      "ANTIGRAVITY_REVIEW_PACKET.md tag interpretation",
+      "ANTIGRAVITY_SUPPLEMENTAL_REVIEW_PACKET.md bundle/scorer approval status"
+    ],
+    "preserved_prior_packet_hashes": {
+      "v3_packet": "08dbc21a3de700a78a005c76e61c3146deeb2e9aded16ad7c7f80aa566d74b8b",
+      "v3_hashes": "ea1280b7ca8246641fccf0fe50c7060227140556a6d7ad6fb4dd31ac32afc553",
+      "supplement_v1": "c2ed6edc2f6370f8603a6ab3c0c85c3fb3bdb50ecd14ed84b9364c552dd15ea2",
+      "supplement_v1_hashes": "aebd37b4cd713a418f0a4b19fd1d1759dd5cc41cf831f943e70f83d74339e5dc"
+    },
+    "reference_alignment_classifications": {
+      "EXACT_SINGLE_REGISTERED_TAG": 599,
+      "EXACT_SINGLE_UNREGISTERED_FALLBACK": 182,
+      "IDENTITY_ALIGNMENT_NO_GOLD_EDIT": 1,
+      "EXACT_MULTI_EDIT_MIXED_REGISTERED_AND_FALLBACK": 11,
+      "EXACT_MULTIPLE_REGISTERED_TAGS_DETERMINISTIC": 101,
+      "EXACT_MULTI_EDIT_UNREGISTERED_FALLBACK_ONLY": 6
+    },
+    "v2_registered_full_sequence_rows": 700,
+    "v2_registered_full_sequence_percent": 77.77777777777777,
+    "v4_inference_bundle": {
+      "sha256": "b3471f0a1f7f1b0bb97c5ab9558c165c5fe60efc2da15bcee239c34bf9ea3ca3",
+      "checkpoint_sha256": "90342b41f6971794baabfda31ffb5aea9f091f5c702b4f3de6c383eb257a4449",
+      "input_sha256": "0bfeb9b9d827c9c865fc405b69b701b580386a93575a296338fa33a6bb2bdb35",
+      "precision_contract": "float32 only, no autocast; GPU inference still not run",
+      "internal_member_count": 19,
+      "internal_hash_errors": []
+    },
+    "v3_inference_bundle_status": "UNAPPROVED_SUPERSEDED: auto precision may use BF16 autocast unlike production FP32 service path; do not upload/run it.",
+    "leakage_coverage": {
+      "selected_diagnostic_files": 13,
+      "selected_diagnostic_matches": 0,
+      "selected_diagnostic_scope": "13 reviewer-named diagnostic files/fields; zero matches; not exhaustive repository-wide.",
+      "base_vocabulary_words": 18029,
+      "base_vocabulary_raw_token_match_records": 9256,
+      "base_vocabulary_rows_with_form_match": 900,
+      "base_vocabulary_whole_raw_fingerprint_matches": 0,
+      "base_vocabulary_scope": "word-level overlap is not sentence leakage; vocabulary source uses cp1252."
+    },
+    "gpu_inference_run": false,
+    "post_colab_scores_exist": false,
+    "independent_review_complete": false,
+    "verdict": "FILLY_COMBINED_EVAL_PREP_INVALID_PENDING_INDEPENDENT_RE_REVIEW"
+  }
+}

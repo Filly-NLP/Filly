@@ -77,7 +77,7 @@ def build_parser() -> argparse.ArgumentParser:
     )
     evaluation.add_argument(
         "--gec-passes", type=_positive_int,
-        help="sequential GEC decoder passes (research default is one; production default is five)",
+        help="sequential GEC decoder passes (default: one)",
     )
     return parser
 
@@ -307,8 +307,9 @@ def _evaluate(args: argparse.Namespace) -> int:
     from app.services.gec import GECService
 
     gec_service = GECService(
-        checkpoint_path=settings.GECTOR_MODEL_PATH,
+        checkpoint_path=settings.resolved_gec_model_path,
         device=requested_device,
+        checkpoint_profile=settings.GECTOR_CHECKPOINT_PROFILE,
     )
     normalizer_service = None
     if args.normalization in {"on", "both"}:

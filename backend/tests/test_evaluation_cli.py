@@ -161,11 +161,15 @@ def test_actual_cli_both_mode_smoke_writes_paired_outputs_and_provenance(
     checkpoint = tmp_path / "small-checkpoint-fixture.pt"
     checkpoint.write_bytes(b"test fixture only")
     monkeypatch.setenv("GECTOR_MODEL_PATH", str(checkpoint))
+    monkeypatch.setenv("GECTOR_CHECKPOINT_PROFILE", "stage3_epoch2")
+    profiles_seen = []
 
     class FakeGEC:
-        def __init__(self, checkpoint_path, *, device):
+        def __init__(self, checkpoint_path, *, device, checkpoint_profile):
             self.checkpoint_path = Path(checkpoint_path)
             self.device = "cpu" if device is None else device
+            self.checkpoint_profile = checkpoint_profile
+            profiles_seen.append(checkpoint_profile)
             self.metadata = {"readiness_status": "TEST_FIXTURE"}
             self.tokenizer = SimpleNamespace(init_kwargs={})
 
@@ -215,6 +219,7 @@ def test_actual_cli_both_mode_smoke_writes_paired_outputs_and_provenance(
     )
 
     assert result == 0
+    assert profiles_seen == ["stage3_epoch2"]
     stdout = capsys.readouterr().out
     assert "Rows evaluated: 1 / 2" in stdout
     with (out / "evaluation_predictions.csv").open(encoding="utf-8-sig", newline="") as stream:
@@ -268,9 +273,10 @@ def test_single_mode_loads_only_requested_path_and_exports_relevant_columns(
     pass_counts = []
 
     class FakeGEC:
-        def __init__(self, checkpoint_path, *, device):
+        def __init__(self, checkpoint_path, *, device, checkpoint_profile):
             self.checkpoint_path = Path(checkpoint_path)
             self.device = "cpu" if device is None else device
+            self.checkpoint_profile = checkpoint_profile
             self.metadata = {"readiness_status": "TEST_FIXTURE"}
             self.tokenizer = SimpleNamespace(init_kwargs={})
             service_instances.append(self)

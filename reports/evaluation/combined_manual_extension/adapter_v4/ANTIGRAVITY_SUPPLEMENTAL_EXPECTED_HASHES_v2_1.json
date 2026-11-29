@@ -1,0 +1,56 @@
+{
+  "schema_version": "filly-antigravity-supplemental-hashes-v2.1",
+  "review_status": "INVALID_PENDING_INDEPENDENT_RE_REVIEW",
+  "verdict": "FILLY_COMBINED_EVAL_PREP_INVALID_PENDING_INDEPENDENT_RE_REVIEW",
+  "files": {
+    "prior_packet_v2": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\adapter_v4\\ANTIGRAVITY_SUPPLEMENTAL_REVIEW_PACKET_v2.md",
+      "sha256": "df98824d0d190ae846c61589931c56a4ce2d75febea83cdc2bb8255c7c53ca11",
+      "bytes": 8340
+    },
+    "prior_hash_inventory_v2": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\adapter_v4\\ANTIGRAVITY_SUPPLEMENTAL_EXPECTED_HASHES_v2.json",
+      "sha256": "1c989f19f257a14791ff50eb6886bbedcfcd15830ac4e49fd841659e0051e16e",
+      "bytes": 16043
+    },
+    "float32_bundle_v4": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\adapter_v4\\filly_gec_inference_only_bundle.zip",
+      "sha256": "b3471f0a1f7f1b0bb97c5ab9558c165c5fe60efc2da15bcee239c34bf9ea3ca3",
+      "bytes": 679995
+    },
+    "notebook_v4": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\adapter_v4\\FILLY_GEC_INFERENCE_ONLY_v4.ipynb",
+      "sha256": "92d7bd94f24a1aac614ceba0ec9ccb840fea436deb6636079d8307aac41467db",
+      "bytes": 4943
+    },
+    "inference_input_v4": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\adapter_v4\\gec_inference_inputs.parquet",
+      "sha256": "0bfeb9b9d827c9c865fc405b69b701b580386a93575a296338fa33a6bb2bdb35",
+      "bytes": 639100
+    },
+    "runner_v4": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\adapter_v4\\inference_work\\runner.py",
+      "sha256": "0ae47e0c0ad1e108edd67efabd7fda2391669e167114a1e6ddd19f7896d0b3ab",
+      "bytes": 24807
+    },
+    "sidecar_v2": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\adapter_v3\\manual_extension_tag_alignment_reassessment_v2.csv",
+      "sha256": "9a9b4d699a9a19305699c75473aad2d557ff24cfe5fe6fdfcabe3a35964852f7",
+      "bytes": 726995
+    },
+    "scorer_final": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\scoring_work\\score_combined_evaluation.py",
+      "sha256": "31b3bb7924b87bbe60535eb036be4005ce13d54fe023b5ca0ae11af08c59f31d",
+      "bytes": 43175
+    },
+    "addendum_v2_1": {
+      "path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\adapter_v4\\ANTIGRAVITY_SUPPLEMENTAL_REVIEW_PACKET_v2_1.md",
+      "sha256": "a839e16ceed8f8a8d31ac5305a989284657dadb071b82ec138a04bad3e847710",
+      "bytes": 2324
+    }
+  },
+  "v4_internal_member_count": 19,
+  "v4_internal_hash_errors": [],
+  "pinned_checkpoint_sha256": "90342b41f6971794baabfda31ffb5aea9f091f5c702b4f3de6c383eb257a4449",
+  "pinned_inference_input_sha256": "0bfeb9b9d827c9c865fc405b69b701b580386a93575a296338fa33a6bb2bdb35"
+}

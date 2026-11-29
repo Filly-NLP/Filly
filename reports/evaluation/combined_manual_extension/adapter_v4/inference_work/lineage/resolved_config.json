@@ -1,0 +1,33 @@
+{
+  "early_stopping_patience": null,
+  "effective_batch_size": 32,
+  "freeze_encoder_epochs": 0,
+  "grad_clip_norm": 1.0,
+  "gradient_accumulation_steps": 1,
+  "gradient_checkpointing": true,
+  "handoff_manifest_sha256": "e3d753c91416043fa2e0283c23a9fc4f6b1d82abedcf52a5a8cc4d4b8e8c9843",
+  "head_learning_rate": 0.0001,
+  "learning_rate": 5e-06,
+  "max_epochs": 3,
+  "micro_batch_size": 32,
+  "model_id": "jcblaise/roberta-tagalog-large",
+  "model_revision": "acb6b204dfb1afdd7476eae5da234cbcf8899846",
+  "optimizer": "AdamW",
+  "precision": "bf16",
+  "seed": 42,
+  "selection_metric": "dev_correction_f0_5",
+  "sha256": "eaaaab6dd29ee2954775a8caad4f2566af1d78e48a8ea40da521bad4b3b5a1b3",
+  "stage": "stage3",
+  "stage2_parent": {
+    "checkpoint_sha256": "231d66eea531228bc7888689cd883ae692597c6c00aac70579e87368ea3e35fc",
+    "label_vocab_sha256": "bdd25157621dbefc05b1f312c297222f0a5291bf913f5139927b74e466f7e747",
+    "run_id": "stage2_train_v2_20261119T034227Z_8562c670",
+    "selected_epoch": 1,
+    "selection_result_sha256": "64cc845cc219baa476f42597fbf976d6eb22a9bd54ba4d7fd0470f237e8e6e25",
+    "source_manifest_sha256": "cece9c03cb0b0067cbba1c7e9e0c6c4b723a4e8c4bf7bfb7a77f8c83d42be75e"
+  },
+  "stage3_dev_sha256": "f35e1a8bbcd5f6c83975ce522a641925f7b56b17b0461806a76043752326449a",
+  "stage3_train_sha256": "6c1a46c48a0006404ced9d2e1ec07e5b5189aa83a1ef6e5d6bcecfa28d714b2c",
+  "warmup_ratio": 0.06,
+  "weight_decay": 0.01
+}

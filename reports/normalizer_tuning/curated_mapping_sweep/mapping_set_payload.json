@@ -1,0 +1,20 @@
+{
+  "accepted": {
+    "abbreviation": [
+      {
+        "noisy_form": "lht",
+        "canonical_form": "lahat"
+      },
+      {
+        "noisy_form": "ksma",
+        "canonical_form": "kasama"
+      }
+    ],
+    "spelling_variation": [
+      {
+        "noisy_form": "nmen",
+        "canonical_form": "namin"
+      }
+    ]
+  }
+}

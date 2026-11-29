@@ -1,0 +1,63 @@
+{
+  "status": "LOCAL_GEC_STOPPED_FOR_COLAB_HANDOFF",
+  "dataset_path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\informal_challenge_v1_20261119\\synthetic_challenge_8199.parquet",
+  "dataset_sha256": "c9b984f0e986907a6dc0c993a75bc28a2f63238a18d2fcae68416ffc8330ce91",
+  "rows_in_dataset": 8199,
+  "rows_prepared": 8199,
+  "sample_limit": null,
+  "category_counts": {
+    "SLANG": 2733,
+    "ABBREVIATION": 2733,
+    "SPELLING_VARIATION": 2733
+  },
+  "normalizer_artifacts": {
+    "rules": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\artifacts\\normalizer\\rules.json",
+    "vocabulary": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\backend\\artifacts\\normalizer\\vocabulary.txt"
+  },
+  "prepared_sha256": "29cfa780f3ae451ebc30181f2e1e116cea3d25780a857419094bc5a52f0aba3f",
+  "prepared_at_utc": "2026-11-19T07:22:50.659840+00:00",
+  "preparation_seconds": 16.968407299980754,
+  "inference_identity": {
+    "checkpoint_path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\best.pt",
+    "checkpoint_sha256": "4928c916cc27e9a04d53263e50ced5473c4cbd17317fc23a2cde10aff87e4a09",
+    "device": "cpu",
+    "precision": "torch.float32",
+    "passes": 1,
+    "batch_size": 8,
+    "decoder_additional_keep_confidence": 0.2,
+    "decoder_min_error_probability": 0.5
+  },
+  "checkpoint_metadata": {
+    "checkpoint_path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\best.pt",
+    "checkpoint_format_version": 1,
+    "stage": "stage3",
+    "selected_best": true,
+    "run_id": "run",
+    "model_id": "jcblaise/roberta-tagalog-large",
+    "model_revision": "acb6b204dfb1afdd7476eae5da234cbcf8899846",
+    "label_vocab_size": 1913,
+    "label_vocab_sha256": "f9f585732da3bf7a9a8206ebf0a7edfde48068cef3364967795692ca99cf7664",
+    "vocabulary_support_scope": "train_stage2_and_stage3_union",
+    "source_manifest_hash": "5a07eb31e98ce5c8b0630640d78c3a3480e18c8ab100e7bd32d9fdc416b6d772",
+    "provisional_preparation_manifest_sha256": null,
+    "dataset_status": "UNKNOWN",
+    "research_performance_status": "UNKNOWN",
+    "readiness_status": "UNASSESSED",
+    "transformers_version": "5.16.1",
+    "device": "cpu"
+  },
+  "torch_version": "2.14.0+cpu",
+  "torch_threads": 6,
+  "cuda_available": false,
+  "progress_unique_sentences": 179,
+  "new_unique_sentences": 128,
+  "progress_seconds": 32.77118489998975,
+  "partial_progress_not_evaluation_results": true,
+  "local_partial_result_only": true,
+  "preflight_sample_rows": 32,
+  "full_local_unique_sentence_forms_completed": 179,
+  "full_local_unique_sentence_forms_total": 15320,
+  "preflight_path": "preflight_32_rows_NOT_FINAL.parquet",
+  "partial_progress_path": "local_progress_179_NOT_FINAL.jsonl",
+  "usable_as_completed_results": false
+}

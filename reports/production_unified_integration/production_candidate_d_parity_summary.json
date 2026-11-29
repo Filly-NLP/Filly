@@ -1,0 +1,131 @@
+{
+  "status": "PRODUCTION_NORMALIZER_PARITY_VALID",
+  "baseline": "original frozen Candidate D output and selected-operation artifacts; no baseline regenerated",
+  "normalization_only": true,
+  "gec_invoked": false,
+  "sealed_TEST_v2_accessed": false,
+  "frozen_hashes": {
+    "candidate_d_source": "26e84969817e16cb4bd71b95a9b21a8823ce2c0f66ad0f80b8f8e2ffbfb53bda",
+    "synthetic_input": "29cfa780f3ae451ebc30181f2e1e116cea3d25780a857419094bc5a52f0aba3f",
+    "pooled_candidate_d": "f8ae8ee27f72c51ebf304bb436e039426b53afbe798296e04c74c4dc0aebb3f7",
+    "manual_adapted_input": "48b4151500abba377dccd628675608f4d43cf4a351ed45c70aa18e8611448401",
+    "mapping_set_file": "5db2bfce7e1afc1836b7a27be26bdc89b5da921522e5484ddbf3ccec3df9f014",
+    "normalizer_rules": "90a255b552f86a5a12d5f1651213d85e903573d3b32147a9a987adabd3f26138",
+    "normalizer_vocabulary": "31a2d2af1e0bff834778bffbdd297ad416ee6770056c1a992dc942b57f31b58c",
+    "normalizer_curated_mappings": "e93b86277d628765b4a3afd55220cf9535bdbb5cca9a87b145b2593d54bd608f"
+  },
+  "production_source_sha256": {
+    "normalizer": "2c73a835e151eb7d62d8fc9ce562f57e0ed17ce24ec44eb6f91500d3c2e3a402",
+    "unified_normalizer": "47e742055a3c278d4477d2bddc2bc5a40b6f93f1aaa29c7eccfd75b22b05c8af"
+  },
+  "input_audit": {
+    "source_rows": 9099,
+    "cohort_counts": {
+      "synthetic": 8199,
+      "manual_excel": 900
+    },
+    "synthetic_source_rows_verified": 8199,
+    "manual_source_rows_verified": 900,
+    "synthetic_candidate_artifact_rows_verified": 8199,
+    "columns_read_from_pooled_artifact": [
+      "sample_id",
+      "source_type",
+      "non_normalized_input",
+      "system_normalized_input",
+      "candidate_d_operation_trace_json",
+      "candidate_d_eligible_operation_count"
+    ],
+    "gec_or_test_columns_loaded": false
+  },
+  "counts": {
+    "rows": 9099,
+    "output_matches": 9099,
+    "selected_operation_matches": 7492,
+    "zero_operation_matches": 1607,
+    "zero_one_operation_decisions_match": 9099,
+    "eligible_operation_count_matches": 9099,
+    "selected_provenance_valid": 9099,
+    "rows_with_selected_provenance": 7492,
+    "rows_with_frozen_operation": 7492,
+    "rows_without_frozen_operation": 1607,
+    "differing_rows": 0,
+    "selected_operation_differences": 0,
+    "output_differences": 0,
+    "eligible_count_differences": 0,
+    "trace_determinism_mismatches": 0
+  },
+  "by_cohort": {
+    "synthetic": {
+      "rows": 8199,
+      "output_matches": 8199,
+      "selected_operation_matches": 7032,
+      "zero_operation_matches": 1167,
+      "zero_one_operation_decisions_match": 8199,
+      "eligible_operation_count_matches": 8199,
+      "selected_provenance_valid": 8199,
+      "rows_with_selected_provenance": 7032,
+      "rows_with_frozen_operation": 7032,
+      "rows_without_frozen_operation": 1167,
+      "differing_rows": 0,
+      "selected_operation_differences": 0,
+      "output_differences": 0,
+      "eligible_count_differences": 0,
+      "trace_determinism_mismatches": 0
+    },
+    "manual_excel": {
+      "rows": 900,
+      "output_matches": 900,
+      "selected_operation_matches": 460,
+      "zero_operation_matches": 440,
+      "zero_one_operation_decisions_match": 900,
+      "eligible_operation_count_matches": 900,
+      "selected_provenance_valid": 900,
+      "rows_with_selected_provenance": 460,
+      "rows_with_frozen_operation": 460,
+      "rows_without_frozen_operation": 440,
+      "differing_rows": 0,
+      "selected_operation_differences": 0,
+      "output_differences": 0,
+      "eligible_count_differences": 0,
+      "trace_determinism_mismatches": 0
+    },
+    "pooled": {
+      "rows": 9099,
+      "output_matches": 9099,
+      "selected_operation_matches": 7492,
+      "zero_operation_matches": 1607,
+      "zero_one_operation_decisions_match": 9099,
+      "eligible_operation_count_matches": 9099,
+      "selected_provenance_valid": 9099,
+      "rows_with_selected_provenance": 7492,
+      "rows_with_frozen_operation": 7492,
+      "rows_without_frozen_operation": 1607,
+      "differing_rows": 0,
+      "selected_operation_differences": 0,
+      "output_differences": 0,
+      "eligible_count_differences": 0,
+      "trace_determinism_mismatches": 0
+    }
+  },
+  "trace_determinism": {
+    "rows_replayed_twice": 9099,
+    "mismatch_rows": 0,
+    "first_replay_combined_trace_sha256": "899124ed6a1dc006184da87985a655b1209711ab928455e8e9d0c0ef901ea350",
+    "second_replay_combined_trace_sha256": "899124ed6a1dc006184da87985a655b1209711ab928455e8e9d0c0ef901ea350"
+  },
+  "performance": {
+    "primary_replay_elapsed_seconds": 39.771539799985476,
+    "primary_rows_per_second": 228.78168775359617,
+    "normalization_latency_ms_p50": 1.5744000556878746,
+    "normalization_latency_ms_p95": 4.49809996644035,
+    "normalization_latency_ms_max": 43.1574999820441,
+    "note": "Each row is normalized twice for trace determinism; primary throughput measures only the first call."
+  },
+  "maximum_operations_observed_per_input": 1,
+  "total_elapsed_seconds_including_validation_and_determinism_replay": 40.226394600002095,
+  "comparison_limits": [
+    "The frozen pooled trace stores the selected operation and an eligible-operation count, not every historical candidate and suppression record.",
+    "This run independently compares normalized output, selected operation/evidence, zero-versus-one decision, eligible-operation count, and deterministic production traces.",
+    "The Candidate D artifacts define parity; parity does not establish normalization quality improvement."
+  ]
+}

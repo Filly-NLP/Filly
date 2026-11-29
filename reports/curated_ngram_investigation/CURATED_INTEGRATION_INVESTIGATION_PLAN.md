@@ -1,0 +1,75 @@
+﻿# Curated-to-N-gram Integration Investigation Plan
+
+Status: **PLAN READY**. This is a read-only plan and source map for the requested architecture investigation. It does not select a design or authorize implementation; those gates remain with the independent reviewers and the user’s Phase 1 parity criterion.
+
+## Scope and baseline distinction
+
+The repository contains two related but distinct paths that must not be conflated:
+
+1. The application normalizer is `FilipinoNormalizer.normalize_text()` in `backend/app/services/normalizer.py`. It currently applies every matched curated edit and every eligible automatic edit; it has no sentence-level one-operation budget.
+2. Candidate D is an offline experiment selector in `reports/normalizer_tuning/one_shot_maximal_curated_sweep/generate_candidates.py`, called by `reports/evaluation/combined_manual_extension/normalization_work/prepare_candidate_d_inputs.py`. It enumerates the changes from the application normalizer and selects at most one for each input text passed to the selector. The frozen 8,199-row challenge and 900 manual extension are prepared through this Candidate D path.
+
+The phrase “one operation per sentence” must be tested against the actual unit: `select_runtime_operations(text, ..., "total")` receives one full input text and retains one operation total. The code does not split a multi-sentence string into sentence spans. Existing rows may each be single sentences, but a new implementation must preserve the actual selector’s per-input-text behavior unless the data audit proves a stronger sentence segmentation contract.
+
+## Source findings to guide the investigation
+
+### Raw input call path
+
+Application startup in `backend/app/main.py` creates the normalizer with `get_normalizer()` and injects it into `FillyPipeline`. The `/api/v1/normalize` endpoint in `backend/app/api/endpoints.py` calls `pipeline.normalize()`, which calls `self.normalizer.normalize_text(text)` in `backend/app/services/filly_pipeline.py`. `/api/v1/analyze` calls the same normalization stage, then passes its returned `normalized_text` to GEC. This is separate from the offline Candidate D artifact-generation/replay path described above.
+
+### Rule sources and representations
+
+`FilipinoNormalizer.__init__()` loads three resources: `rules.json`, `vocabulary.txt`, and `curated_mappings.json`. Automatic rules are represented as a nested mapping from character n-gram to candidate replacement and numeric rule weight (`self.rules: dict[str, dict[str, float]]`); `max_ngram` and `candidate_cutoff` are resource settings. Curated rules are a different schema: a dictionary from normalized full-form key to a record containing `normalized`, `source_id` and potentially category/source metadata; ambiguous entries are stored separately. The automatic rule structure is not currently a canonical record shared with curated rules and has no built-in per-rule provenance field.
+
+The checked-in `curated_mappings.json` currently contains **97** mappings, all tagged `slang`, and one ambiguous key. The frozen Candidate D maximal mapping set contributes **207** additional full-form entries: **120 abbreviation** and **87 spelling-variation** mappings. Direct key comparison of those artifacts found no overlap with the 97 checked-in keys, so Candidate D’s constructed normalizer has 304 curated full-form keys after injection. These counts are source-artifact counts, not claims that all 304 entries fire on the challenge.
+
+### Current curated-vs-automatic flow
+
+There is a literal early-return branch in `_normalize_lowercase()`: when enabled, a full-form mapping is returned before `_normalize_automatic()` is called. In the text API, `normalize_text()` does a separate first pass with a compiled case-insensitive regex over complete curated forms, longest alternatives first, with word/apostrophe/hyphen boundaries and flexible spaces/tabs for multiword forms. It records matching spans and prevents overlapping automatic tokens from entering the later token scan. Curated matches are unconditional and bypass the automatic vocabulary, edit-distance, short-token, and DLD-margin checks. They retain `strategy="curated_rule"` and a `source_id`, but the schema currently emits confidence `0.0` and generic category `spelling_variation` for all normalizer changes.
+
+The later automatic scan protects URL/email spans, tokens attached to digits or underscores, and tokens that overlap curated spans. For remaining tokens it calls `_normalize_automatic()`. That function rejects short/long tokens and known vocabulary items, recursively generates candidates from the character n-gram weights, keeps candidates whose output tokens are in vocabulary, then ranks by unrestricted Damerau-Levenshtein distance; existing candidate insertion order breaks distance ties. Rule weights prune/generate candidates and are exposed diagnostically but do not break the internal DLD ranking tie. The optional confidence gate uses `runner_up_distance - best_distance`; Candidate D sets its minimum to 3. The short-token gate is set to minimum length 5 for allowing DLD-2 changes. The D normalizer config is sourced from `BASE_CONFIG` in `reports/normalizer_tuning/confidence_sweep/generate_confidence.py`, with `confidence_min_dld_margin=3` in `generate_candidates.py`.
+
+### Candidate D selection and operation budget
+
+`enumerate_operations()` in `generate_candidates.py` calls `normalizer.normalize_text()` first, maps `strategy` into `kind` (`curated` or `automatic`), and adds automatic confidence metadata by re-running `_normalize_automatic()` with a diagnostic callback. `select_runtime_operations()` then sorts all enumerated operations with `total_confidence_key()` and keeps the first for budget kind `total`. That key places curated operations before automatic operations; curated ties are ordered by span/source/suggestion, while automatic operations use the Candidate B confidence order (best DLD ascending, no runner-up first / larger margin next, candidate count, best rule weight, then stable span/text ties). `apply_operations()` rejects overlaps, validates raw-source offsets and applies edits right-to-left.
+
+This selector enforces **zero or one total selected operation per text argument**. It runs after `normalize_text()` has already resolved curated/automatic same-span conflicts: an accepted curated span masks the automatic token candidate at that location. Consequently same-span curated and automatic alternatives do not reach the selector together; the curated priority in `total_confidence_key()` is chiefly relevant when curated and automatic candidates are at different spans. Multiple curated candidates are ranked by earliest stable span. Automatic candidates on different tokens are ranked by the confidence tuple, not merely by earliest span.
+
+The historical Candidate D output generation and replay are under `reports/evaluation/combined_manual_extension/normalization_work/`; its manifest records the effective config, 8,199 exact-replayed existing rows, and 900 normalized manual rows. Do not describe the current application API as enforcing the Candidate D budget.
+
+## Investigation sequence and ownership
+
+1. **Freeze scope and inputs (Planner/Coordinator).** Record the baseline Git state already observed by the coordinator and make no modifications to pre-existing staged, unstaged, or untracked work. Hash-check the normalizer source and resources against the Candidate D manifest before replay. Confirm the 8,199 candidate artifact, 900 manual rows, and 9,099 combined rows are available and correctly identified. Do not read sealed TEST_v2 or use gold references as normalizer inputs.
+2. **Trace the native pipeline (Architecture tracer).** Read the functions, not just filenames, from app/API entry through normalization output. Document resource loading, token/span generation, n-gram candidate generation, candidate pruning/ranking, candidate filtering, confidence gates, span collision behavior, diagnostics, and edit application. Distinguish ordinary application behavior from the offline Candidate D wrapper. Deliver `CURRENT_NORMALIZATION_ARCHITECTURE.md`.
+3. **Trace curated data and special cases (Mapping tracer).** Trace the 97 checked-in mappings, ambiguous-key behavior, the maximal set injection in `inject_mappings()`, full-form matcher boundaries, casing, collisions, direct replacement, and whether each check bypasses vocabulary, confidence, and candidate generation. Explicitly contrast live resource counts with the injected Candidate D set. Deliver `CURATED_MAPPING_PATH_AUDIT.md`.
+4. **Audit native rule schema (Schema auditor).** Read artifact writers and runtime consumers for `rules.json`, and map the automatic rule facts available (n-gram, replacement, weight, artifact-level max n-gram/cutoff) against curated fields. Do not call curated rules learned evidence and do not infer unrecorded confidence/support. Deliver `NGRAM_RULE_SCHEMA_AUDIT.md`.
+5. **Compare candidate architectures (Design worker).** Assess designs A–E with explicit attention to whether every source enters one canonical candidate list and selector, whether token/phrase span behavior can be represented, source-specific eligibility and priority, provenance, confidence semantics, and D parity. Identify any design that only relocates the current curated `if` branch. Do not pick a winner until independent review. Deliver `CURATED_INTEGRATION_DESIGN_OPTIONS.md`.
+6. **Build isolated deterministic parity harness (Harness worker).** Keep production defaults and all frozen resources unchanged. Compare the current frozen Candidate D selector with a feature-flagged experimental path using only the same raw strings/configuration. Capture per row: output, selected operation/span/source/replacement, source provenance, confidence evidence, suppressed alternatives and the operation-budget result. Compare the 8,199 synthetic rows, the 900 manual rows, and pooled 9,099 rows separately. The primary outcomes are exact normalization parity and operation parity, not GEC metrics. Save machine-readable row differences and a summary. Benchmark both paths on identical inputs and record resource loading, throughput, and memory when readily measurable.
+7. **Review before implementation (Architecture reviewer, then Behavior reviewer).** The architecture reviewer independently checks the source map and labels disguised branches `FAKE INTEGRATION`. The behavior reviewer verifies frozen inputs, unchanged Candidate D, deterministic isolation, normalization-only scoring, and no tuning. If either reviewer rejects the proposal or the experiment cannot establish exact parity, stop before adopting it. An isolated proof-of-concept may proceed only after architecture review approves a concrete design and its code changes cannot alter production defaults.
+8. **Adversarial review and documentation (Final reviewer/Documentation worker).** Try to falsify parity, provenance, confidence interpretation, operation budget, and reproducibility. Write thesis wording only after the actual prototype and reviews support it. Deliver the decision matrix, academic wording, final recommendation, and exact change/test/migration boundary.
+
+## Parity and implementation gates
+
+- Use exact same Candidate D config: `max_edit_distance=2`, `minimum_token_length_for_dld2=5`, `use_curated_mappings=True`, `confidence_min_dld_margin=3`, maximal curated set, and `budget_kind="total"`.
+- Establish source/resource hashes and match the frozen 8,199 Candidate D outputs and traces before using them as baseline. Keep the 900 manual extension raw inputs separate by provenance and combine only for the pooled summary.
+- Test curated-only, automatic-only, curated plus automatic at separate spans, same-span source collision, multiple curated/automatic changes, curated-category collision, short-token behavior, no candidate, confidence rejection, budget suppression, punctuation/boundaries, case, repeated surfaces, and multiword rules. Include a multi-sentence string to document the actual per-text budget behavior.
+- Report exact output agreement, selected-operation agreement (including zero-operation cases), span/replacement/source agreement, suppression and ranking/confidence differences, plus difference counts and classifications. Any difference blocks claiming behavioral equivalence; explain each difference rather than tuning thresholds to erase it.
+- Only after gates pass may a minimal alternate constructor/entry point compile or register rules for the experimental path. The production application path, mappings, thresholds, D output, GEC artifacts, and sealed test data remain unchanged during this phase.
+
+## Current facts requiring explicit confirmation by specialist workers
+
+- The base application path is a separate curated full-form match pass followed by automatic n-gram token normalization. This is not already a source-agnostic candidate generator.
+- Candidate D adds a separate global selector around the existing outputs; it does not replace the internal curated branch. It keeps one operation per selector input, which is currently the relevant row/text unit.
+- A same-span automatic alternative is suppressed before D-level ranking if curated matching succeeds. Therefore parity requires preserving span generation and upstream masking as well as reproducing the selector tuple.
+- `confidence_min_dld_margin=3` is an integer DLD separation gate, not a probability or calibrated statistical confidence. Curated records carry no empirical n-gram support and should not be assigned fabricated support or probability.
+- The live normalizer’s `NormalizationItem.confidence` value is currently set to `0.0` for both sources; Candidate D’s internal automatic confidence tuple is richer than the returned item, while curated Candidate D confidence is `None` in its operation trace.
+
+## Output ownership and location
+
+All investigation deliverables should be placed beneath `reports/curated_ngram_investigation/` to keep this task’s files easy to inspect and avoid overwriting pre-existing project artifacts. Workers should create only their assigned outputs. The planner has created this plan file only; it has not changed code, mappings, runtime artifacts, thresholds, candidate outputs, GEC files, or Git staging.
+
+## Planner verdict
+
+The code supports a meaningful integration investigation, but source-level evidence already shows that the current Candidate D path is **not yet a unified candidate-generation architecture**: curated full-form regex matches are resolved inside `normalize_text()` before automatic candidates are built, and the D selector only ranks the resulting operation records under a one-operation cap. Preserve this behavior as the frozen baseline. The investigation must determine whether a source-aware canonical candidate record can faithfully carry phrase spans, provenance, eligibility policy, automatic DLD evidence, and curated priority into one selector without shifting those upstream semantics.
+
+`CURATED_INTEGRATION_PLAN_READY`

@@ -1,0 +1,616 @@
+{
+  "accepted_rows": 900,
+  "ambiguous_tag_rows": 118,
+  "derived_exact_canonical_tag_rows": 599,
+  "derived_exact_tag_coverage_percentage": 66.55555555555556,
+  "derived_exact_tag_coverage_proportion": 0.6655555555555556,
+  "derived_registered_family_counts": {
+    "casing": 61,
+    "duplicate_word": 88,
+    "enclitic": 88,
+    "hyphen": 58,
+    "ng_nang": 85,
+    "pronoun": 90,
+    "punctuation": 87,
+    "space": 42
+  },
+  "derived_tag_counts": {
+    "$ADD_PUNC_EMARK": 14,
+    "$ADD_PUNC_PERIOD": 14,
+    "$ADD_PUNC_QMARK": 14,
+    "$CHANGE_PUNC_EMARK": 14,
+    "$CHANGE_PUNC_PERIOD": 15,
+    "$CHANGE_PUNC_QMARK": 16,
+    "$DELETE": 88,
+    "$MERGE_HYPHEN": 29,
+    "$REPLACE_daw": 9,
+    "$REPLACE_din": 9,
+    "$REPLACE_dito": 8,
+    "$REPLACE_diyan": 8,
+    "$REPLACE_doon": 9,
+    "$REPLACE_nang": 40,
+    "$REPLACE_ng": 45,
+    "$REPLACE_nila": 22,
+    "$REPLACE_niya": 22,
+    "$REPLACE_raw": 9,
+    "$REPLACE_rin": 9,
+    "$REPLACE_rito": 9,
+    "$REPLACE_riyan": 9,
+    "$REPLACE_roon": 9,
+    "$REPLACE_sila": 23,
+    "$REPLACE_siya": 23,
+    "$TRANSFORM_CASE_CAPITAL": 30,
+    "$TRANSFORM_CASE_LOWER": 31,
+    "$TRANSFORM_INSERT_HYPHEN": 19,
+    "$TRANSFORM_SPLIT_HYPHEN": 10,
+    "$TRANSFORM_SPLIT_SPACE": 42
+  },
+  "known_slang_morphology_none_count": 30,
+  "noise_type_counts": {
+    "ABBREVIATION": 300,
+    "SLANG": 300,
+    "SPELLING_VARIATION": 300
+  },
+  "positive_rows_selected": 900,
+  "raw_aligner_label_counts_including_unregistered_fallbacks": [
+    {
+      "count": 15,
+      "label": "$ADD_PUNC_EMARK"
+    },
+    {
+      "count": 15,
+      "label": "$ADD_PUNC_PERIOD"
+    },
+    {
+      "count": 15,
+      "label": "$ADD_PUNC_QMARK"
+    },
+    {
+      "count": 1,
+      "label": "$APPEND_ako"
+    },
+    {
+      "count": 6,
+      "label": "$APPEND_ang"
+    },
+    {
+      "count": 1,
+      "label": "$APPEND_dahil"
+    },
+    {
+      "count": 31,
+      "label": "$APPEND_na"
+    },
+    {
+      "count": 37,
+      "label": "$APPEND_ng"
+    },
+    {
+      "count": 11,
+      "label": "$APPEND_sa"
+    },
+    {
+      "count": 1,
+      "label": "$APPEND_siya"
+    },
+    {
+      "count": 1,
+      "label": "$APPEND_talaga"
+    },
+    {
+      "count": 14,
+      "label": "$CHANGE_PUNC_EMARK"
+    },
+    {
+      "count": 15,
+      "label": "$CHANGE_PUNC_PERIOD"
+    },
+    {
+      "count": 16,
+      "label": "$CHANGE_PUNC_QMARK"
+    },
+    {
+      "count": 178,
+      "label": "$DELETE"
+    },
+    {
+      "count": 61,
+      "label": "$MERGE_HYPHEN"
+    },
+    {
+      "count": 45,
+      "label": "$MERGE_SPACE"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_Ayos"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_Binasa"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_Bumaba"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_Bumili"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_Diyan"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_Dubai%20nang"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_Humawak"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_Humingi"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_Kaaalis"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_Kakarating"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_Kakauwi"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_Katatapos"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_Kinakain"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_Kumain"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_Linis"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_Lumabas"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_Mayor%20Isko"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_Nagbigay"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_Naglakad"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_Nagluto"
+    },
+    {
+      "count": 4,
+      "label": "$REPLACE_Nang"
+    },
+    {
+      "count": 2,
+      "label": "$REPLACE_Natulog"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_Pili"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_Pumasok"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_Sagot"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_Sino"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_Sumakay"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_Sumayaw"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_Sumigaw"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_Tara"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_Tumakbo"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_Tumawa"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_Tumayo"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_Tumingin"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_Tumulong"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_Umakyat"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_Umiyak"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_Walang"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_anak"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_bagong%20chismis"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_bagong%20kotse"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_binubuksan"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_binubuo"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_binuksan"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_binura"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_bubuksan"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_bumili"
+    },
+    {
+      "count": 9,
+      "label": "$REPLACE_daw"
+    },
+    {
+      "count": 9,
+      "label": "$REPLACE_din"
+    },
+    {
+      "count": 9,
+      "label": "$REPLACE_dito"
+    },
+    {
+      "count": 8,
+      "label": "$REPLACE_diyan"
+    },
+    {
+      "count": 9,
+      "label": "$REPLACE_doon"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_kakabasa"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_kakagising"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_kaluluto"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_kasasagot"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_kumanta"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_kumuha"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_lilinisin"
+    },
+    {
+      "count": 2,
+      "label": "$REPLACE_lulutuin"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_luto"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_maglalakad"
+    },
+    {
+      "count": 2,
+      "label": "$REPLACE_magluluto"
+    },
+    {
+      "count": 2,
+      "label": "$REPLACE_magsusulat"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_magtatanim"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_malaking%20opisina"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_na"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_na%20ako%20sa%20iyoTama"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_na%20rin"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_naglilinis"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_naglinis"
+    },
+    {
+      "count": 2,
+      "label": "$REPLACE_nagluluto"
+    },
+    {
+      "count": 2,
+      "label": "$REPLACE_nagluto"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_nagpraktis%20nang"
+    },
+    {
+      "count": 2,
+      "label": "$REPLACE_nagsulat"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_nagsusulat"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_nagwawalis"
+    },
+    {
+      "count": 40,
+      "label": "$REPLACE_nang"
+    },
+    {
+      "count": 45,
+      "label": "$REPLACE_ng"
+    },
+    {
+      "count": 4,
+      "label": "$REPLACE_ni"
+    },
+    {
+      "count": 22,
+      "label": "$REPLACE_nila"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_nililinis"
+    },
+    {
+      "count": 2,
+      "label": "$REPLACE_niluluto"
+    },
+    {
+      "count": 3,
+      "label": "$REPLACE_niluto"
+    },
+    {
+      "count": 22,
+      "label": "$REPLACE_niya"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_para%20sa%20iyo"
+    },
+    {
+      "count": 9,
+      "label": "$REPLACE_raw"
+    },
+    {
+      "count": 9,
+      "label": "$REPLACE_rin"
+    },
+    {
+      "count": 9,
+      "label": "$REPLACE_rito"
+    },
+    {
+      "count": 9,
+      "label": "$REPLACE_riyan"
+    },
+    {
+      "count": 9,
+      "label": "$REPLACE_roon"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_sa"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_sasagot"
+    },
+    {
+      "count": 2,
+      "label": "$REPLACE_sasagutin"
+    },
+    {
+      "count": 23,
+      "label": "$REPLACE_sila"
+    },
+    {
+      "count": 2,
+      "label": "$REPLACE_sinagot"
+    },
+    {
+      "count": 2,
+      "label": "$REPLACE_sinasagot"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_sinukat"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_sinusulat"
+    },
+    {
+      "count": 23,
+      "label": "$REPLACE_siya"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_sukat"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_sulat"
+    },
+    {
+      "count": 2,
+      "label": "$REPLACE_sumagot"
+    },
+    {
+      "count": 2,
+      "label": "$REPLACE_sumasagot"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_sumira"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_susukatin"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_tahi"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_umalis"
+    },
+    {
+      "count": 2,
+      "label": "$REPLACE_umupo"
+    },
+    {
+      "count": 1,
+      "label": "$REPLACE_umuwi"
+    },
+    {
+      "count": 60,
+      "label": "$TRANSFORM_CASE_CAPITAL"
+    },
+    {
+      "count": 55,
+      "label": "$TRANSFORM_CASE_LOWER"
+    },
+    {
+      "count": 19,
+      "label": "$TRANSFORM_INSERT_HYPHEN"
+    },
+    {
+      "count": 10,
+      "label": "$TRANSFORM_SPLIT_HYPHEN"
+    },
+    {
+      "count": 42,
+      "label": "$TRANSFORM_SPLIT_SPACE"
+    }
+  ],
+  "source_family_counts": {
+    "casing": 90,
+    "duplicate_word": 90,
+    "enclitic": 89,
+    "hyphen": 91,
+    "missing_word": 90,
+    "morphology": 90,
+    "ng_nang": 90,
+    "pronoun": 90,
+    "punctuation": 90,
+    "space": 90
+  },
+  "source_rows": 1800,
+  "source_tag_valid_percentage": 96.66666666666667,
+  "source_tag_valid_rows": 870,
+  "source_vs_derived_classification_counts": {
+    "AMBIGUOUS": 118,
+    "FAMILY_AND_TAG_MISMATCH": 3,
+    "FAMILY_MATCH_TAG_MISMATCH": 199,
+    "MATCH": 397,
+    "UNRESOLVED": 183
+  },
+  "source_vs_derived_mismatch_rows": 202,
+  "tag_status_counts": {
+    "AMBIGUOUS": 118,
+    "RESOLVED": 599,
+    "UNRESOLVED": 183
+  },
+  "unresolved_or_ambiguous_rows_not_counted_as_mismatches": 301,
+  "unresolved_tag_rows": 183,
+  "warning": "Rows with unresolved text alignment remain in the adaptation but are excluded from exact-tag denominators."
+}

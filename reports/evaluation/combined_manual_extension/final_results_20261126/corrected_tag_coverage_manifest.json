@@ -1,0 +1,38 @@
+{
+  "source": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\final_results_20261126\\score_outputs\\per_tag_coverage.csv",
+  "source_sha256": "f08793c3aa65b2b76920dbc21e594b0dc40018e0b941f22162c03b7349bbc02c",
+  "output": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\evaluation\\combined_manual_extension\\final_results_20261126\\corrected_tag_coverage.csv",
+  "output_sha256": "ab42b64af922c6f045f4413de5dad1033c073767125402e7a17b1d178234c9a8",
+  "rows": 14,
+  "correction": "Original unregistered_*_fallback fields included non-fallback labels; corrected fields now equal concrete fallback count, unregistered totals retained in new fields. No TP/FP/FN or input data changed.",
+  "nonfallback_observations": [
+    {
+      "group_dimension": "primary_noise_type",
+      "group": "ABBREVIATION",
+      "condition": "NORM",
+      "side": "gold",
+      "unregistered_nonfallback_count": 1
+    },
+    {
+      "group_dimension": "primary_noise_type",
+      "group": "POOLED_COMBINED",
+      "condition": "NORM",
+      "side": "gold",
+      "unregistered_nonfallback_count": 1
+    },
+    {
+      "group_dimension": "source_dataset_label",
+      "group": "FILLY_MANUAL_GEC_POSITIVE_EXTENSION",
+      "condition": "NORM",
+      "side": "gold",
+      "unregistered_nonfallback_count": 1
+    },
+    {
+      "group_dimension": "source_dataset_label",
+      "group": "POOLED_COMBINED",
+      "condition": "NORM",
+      "side": "gold",
+      "unregistered_nonfallback_count": 1
+    }
+  ]
+}

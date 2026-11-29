@@ -1,0 +1,19 @@
+{
+  "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+  "candidate_artifact_sha256": "99a92c4a1199ed496cda7559c0e5f9adaaf2ac460cd576a9cf17d1bc26b147db",
+  "candidate_manifest_sha256": "e7772ba61032f5f29f4796b33672284afef00ac2e184f615c7e2861e9d090ca5",
+  "prepared_challenge_sha256": "29cfa780f3ae451ebc30181f2e1e116cea3d25780a857419094bc5a52f0aba3f",
+  "historical_inference_sha256": "1db04d7a21a4b745dcb19a94944d2a4efd91b64562347088cf08326f98be0c54",
+  "historical_inference_manifest_sha256": "f37812a04c513d08d28b91d828018ad400a304a7051c03e8e5d41a708dc6cfe4",
+  "checkpoint_sha256_expected": "90342b41f6971794baabfda31ffb5aea9f091f5c702b4f3de6c383eb257a4449",
+  "checkpoint_run_id": "stage3_train_v2_20261123T054508Z_6c3a645b",
+  "checkpoint_epoch": 2,
+  "canonical_scorer_sha256": "0359adb921904a355795702d9a2c74d8d7a1ca00582e644cd3bdb3982e46e8e4",
+  "canonical_tokenizer_sha256": "97780941048728aa165a0b2f28f6bb50405000503238ff044d6ff170f88e146e",
+  "encoder_asset_manifest_sha256": "880430de8db2a00b899ddb569370b5792834684f64d41987428a0b09c82f3bde",
+  "colab_normalizer_invocation": false,
+  "colab_uses_candidate_normalizer_output_directly": true,
+  "common_source_field": "non_normalized_input",
+  "common_target_field": "grammar_target",
+  "test_v2_accessed": false
+}

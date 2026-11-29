@@ -1,0 +1,21 @@
+{
+  "evaluation_scope": "PRELIMINARY SYNTHETIC-ONLY",
+  "status": "SCORING_COMPLETE",
+  "frozen_input_rows": 8199,
+  "inference_rows": 8199,
+  "distinct_sample_ids": 8199,
+  "same_sample_id_set": true,
+  "category_counts": {
+    "SLANG": 2733,
+    "ABBREVIATION": 2733,
+    "SPELLING_VARIATION": 2733
+  },
+  "canonical_parent_count": 8199,
+  "all_rows_have_string_outputs": true,
+  "rows_scored": 8199,
+  "both_conditions_same_target": true,
+  "filtering_applied": false,
+  "failure_status_counts": {
+    "OK": 8199
+  }
+}

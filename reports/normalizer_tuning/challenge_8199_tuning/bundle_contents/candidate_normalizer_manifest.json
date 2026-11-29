@@ -1,0 +1,109 @@
+{
+  "status": "LOCAL_CANDIDATE_INPUTS_FROZEN",
+  "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+  "challenge_name": "mock_defense_synthetic_challenge_8199",
+  "source_dataset_sha256": "c9b984f0e986907a6dc0c993a75bc28a2f63238a18d2fcae68416ffc8330ce91",
+  "input_prepared_challenge_path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\mock_defense_colab_eval_20261119\\input\\normalizer_outputs.parquet",
+  "input_prepared_challenge_sha256": "29cfa780f3ae451ebc30181f2e1e116cea3d25780a857419094bc5a52f0aba3f",
+  "expected_input_prepared_challenge_sha256": "29cfa780f3ae451ebc30181f2e1e116cea3d25780a857419094bc5a52f0aba3f",
+  "candidate_artifact_path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\normalizer_tuning\\challenge_8199_tuning\\candidate_normalizer_inputs.parquet",
+  "candidate_output_sha256": "99a92c4a1199ed496cda7559c0e5f9adaaf2ac460cd576a9cf17d1bc26b147db",
+  "candidate_artifact_rows": 32796,
+  "rows_per_candidate": 8199,
+  "candidate_count": 4,
+  "candidate_order": [
+    "candidate_current",
+    "candidate_short_lt3_ed1",
+    "candidate_short_gate",
+    "candidate_short_lt5_ed1"
+  ],
+  "candidates": [
+    {
+      "name": "candidate_current",
+      "configuration": {
+        "max_edit_distance": 2,
+        "minimum_token_length_for_dld2": null,
+        "use_curated_mappings": true
+      },
+      "candidate_input_rows": 8199,
+      "candidate_current_replay_matches": 8199
+    },
+    {
+      "name": "candidate_short_lt3_ed1",
+      "configuration": {
+        "max_edit_distance": 2,
+        "minimum_token_length_for_dld2": 3,
+        "use_curated_mappings": true
+      },
+      "candidate_input_rows": 8199,
+      "candidate_current_replay_matches": 7950
+    },
+    {
+      "name": "candidate_short_gate",
+      "configuration": {
+        "max_edit_distance": 2,
+        "minimum_token_length_for_dld2": 4,
+        "use_curated_mappings": true
+      },
+      "candidate_input_rows": 8199,
+      "candidate_current_replay_matches": 6973
+    },
+    {
+      "name": "candidate_short_lt5_ed1",
+      "configuration": {
+        "max_edit_distance": 2,
+        "minimum_token_length_for_dld2": 5,
+        "use_curated_mappings": true
+      },
+      "candidate_input_rows": 8199,
+      "candidate_current_replay_matches": 5749
+    }
+  ],
+  "normalizer_source_sha256": {
+    "normalizer.py": "0e1cf88f7bff998e7108ce363e4c305ec9120116d908d36a95f35a684788add9"
+  },
+  "candidate_generation_script_sha256": "451f2a762a2318dcfaa17b51c28f5fddf1612024fb4b0379bdb615fc5cddc4d2",
+  "normalizer_artifact_sha256": {
+    "rules.json": "90a255b552f86a5a12d5f1651213d85e903573d3b32147a9a987adabd3f26138",
+    "vocabulary.txt": "31a2d2af1e0bff834778bffbdd297ad416ee6770056c1a992dc942b57f31b58c",
+    "metadata.json": "b4deb23d50755ca5fd11bb9972414e4d9812b5ee36cff4a16668502c30aa4b71",
+    "curated_mappings.json": "e93b86277d628765b4a3afd55220cf9535bdbb5cca9a87b145b2593d54bd608f"
+  },
+  "checkpoint_path": "C:\\Users\\admin\\Downloads\\epoch_002.pt",
+  "checkpoint_sha256": "90342b41f6971794baabfda31ffb5aea9f091f5c702b4f3de6c383eb257a4449",
+  "sample_id_order_sha256": "7195292eede4be96a0463961bb904ceb47d0affe0afeb734fa873509443f7581",
+  "sample_id_order_hash_algorithm": "SHA256(UTF-8(sample_id + LF) for each row in order)",
+  "long_form_layout": "candidate-major blocks; each block preserves the frozen challenge sample_id order",
+  "scoring_source_field": "non_normalized_input",
+  "candidate_model_input_field": "candidate_normalizer_output",
+  "candidate_targets_are_model_input": false,
+  "normalized_reference_is_scoring_only": true,
+  "gec_inference_performed_locally": false,
+  "generated_at_utc": "2026-11-23T14:40:56.438183+00:00",
+  "output_files": {
+    "candidate_normalizer_inputs.parquet": {
+      "sha256": "99a92c4a1199ed496cda7559c0e5f9adaaf2ac460cd576a9cf17d1bc26b147db",
+      "rows": 32796
+    },
+    "candidate_normalizer_change_counts.csv": {
+      "sha256": "27bf3e8071751832bd61e52c765fb0b05d65b20ba534b05379e1441630309fa9",
+      "rows": 44
+    },
+    "candidate_token_length_summary.csv": {
+      "sha256": "e69f9abc512f2968290978f45d9540c4651a9c47e00950b9d414fd87142b894d",
+      "rows": 20
+    },
+    "candidate_normalizer_change_examples.csv": {
+      "sha256": "443487e7b4dc32934f138bea789d55dd9fec26e90a044e192cbec9bbb338f910",
+      "rows": 600
+    },
+    "candidate_normalizer_only_metrics.csv": {
+      "sha256": "4f10c7b2281f345ecb39f335255b344f4713de4fd8234f593699e24036cb218e",
+      "rows": 16
+    },
+    "candidate_normalizer_generation_summary.md": {
+      "sha256": "62df5ab092dc7e5965c80228066020680c4ceed75ad7733192647cbbf49d888b",
+      "rows": null
+    }
+  }
+}

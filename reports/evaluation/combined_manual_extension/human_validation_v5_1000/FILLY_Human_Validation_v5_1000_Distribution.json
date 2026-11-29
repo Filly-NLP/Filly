@@ -1,0 +1,1153 @@
+{
+  "population_n": 9099,
+  "eligible_n": 9099,
+  "sample_n": 1000,
+  "by_noise": {
+    "Slang": {
+      "population": 3033,
+      "sample": 334,
+      "quota": 334
+    },
+    "Abbreviation": {
+      "population": 3033,
+      "sample": 333,
+      "quota": 333
+    },
+    "Spelling Variation": {
+      "population": 3033,
+      "sample": 333,
+      "quota": 333
+    }
+  },
+  "by_source": {
+    "synthetic": {
+      "population": 8199,
+      "sample": 901
+    },
+    "manual extension": {
+      "population": 900,
+      "sample": 99
+    }
+  },
+  "by_error_family": {
+    "ng_nang": {
+      "population_sentence_incidence": 742,
+      "sample_sentence_incidence": 80
+    },
+    "enclitic": {
+      "population_sentence_incidence": 1003,
+      "sample_sentence_incidence": 109
+    },
+    "hyphen": {
+      "population_sentence_incidence": 100,
+      "sample_sentence_incidence": 16
+    },
+    "space": {
+      "population_sentence_incidence": 173,
+      "sample_sentence_incidence": 19
+    },
+    "duplicate_word": {
+      "population_sentence_incidence": 611,
+      "sample_sentence_incidence": 68
+    },
+    "morphology": {
+      "population_sentence_incidence": 3105,
+      "sample_sentence_incidence": 340
+    },
+    "punctuation": {
+      "population_sentence_incidence": 624,
+      "sample_sentence_incidence": 68
+    },
+    "casing": {
+      "population_sentence_incidence": 929,
+      "sample_sentence_incidence": 103
+    },
+    "missing_word": {
+      "population_sentence_incidence": 476,
+      "sample_sentence_incidence": 52
+    },
+    "pronoun": {
+      "population_sentence_incidence": 1418,
+      "sample_sentence_incidence": 155
+    },
+    "Unresolved / requires review": {
+      "population_sentence_incidence": 1,
+      "sample_sentence_incidence": 0
+    }
+  },
+  "by_registered_tag": {
+    "$REPLACE_nang": {
+      "population_sentence_incidence": 297,
+      "sample_sentence_incidence": 29,
+      "floor": 12,
+      "floor_satisfied": true,
+      "tier": "A_HIGH"
+    },
+    "$REPLACE_ng": {
+      "population_sentence_incidence": 440,
+      "sample_sentence_incidence": 51,
+      "floor": 12,
+      "floor_satisfied": true,
+      "tier": "A_HIGH"
+    },
+    "$REPLACE_daw": {
+      "population_sentence_incidence": 145,
+      "sample_sentence_incidence": 12,
+      "floor": 12,
+      "floor_satisfied": true,
+      "tier": "A_HIGH"
+    },
+    "$REPLACE_din": {
+      "population_sentence_incidence": 145,
+      "sample_sentence_incidence": 13,
+      "floor": 12,
+      "floor_satisfied": true,
+      "tier": "A_HIGH"
+    },
+    "$REPLACE_dito": {
+      "population_sentence_incidence": 54,
+      "sample_sentence_incidence": 6,
+      "floor": 6,
+      "floor_satisfied": true,
+      "tier": "B_MEDIUM"
+    },
+    "$REPLACE_diyan": {
+      "population_sentence_incidence": 20,
+      "sample_sentence_incidence": 6,
+      "floor": 6,
+      "floor_satisfied": true,
+      "tier": "B_MEDIUM"
+    },
+    "$REPLACE_doon": {
+      "population_sentence_incidence": 21,
+      "sample_sentence_incidence": 6,
+      "floor": 6,
+      "floor_satisfied": true,
+      "tier": "B_MEDIUM"
+    },
+    "$REPLACE_raw": {
+      "population_sentence_incidence": 162,
+      "sample_sentence_incidence": 12,
+      "floor": 12,
+      "floor_satisfied": true,
+      "tier": "A_HIGH"
+    },
+    "$REPLACE_rin": {
+      "population_sentence_incidence": 385,
+      "sample_sentence_incidence": 38,
+      "floor": 12,
+      "floor_satisfied": true,
+      "tier": "A_HIGH"
+    },
+    "$REPLACE_roon": {
+      "population_sentence_incidence": 14,
+      "sample_sentence_incidence": 3,
+      "floor": 3,
+      "floor_satisfied": true,
+      "tier": "C_LOW"
+    },
+    "$REPLACE_rito": {
+      "population_sentence_incidence": 36,
+      "sample_sentence_incidence": 7,
+      "floor": 6,
+      "floor_satisfied": true,
+      "tier": "B_MEDIUM"
+    },
+    "$REPLACE_riyan": {
+      "population_sentence_incidence": 20,
+      "sample_sentence_incidence": 6,
+      "floor": 6,
+      "floor_satisfied": true,
+      "tier": "B_MEDIUM"
+    },
+    "$MERGE_HYPHEN": {
+      "population_sentence_incidence": 62,
+      "sample_sentence_incidence": 7,
+      "floor": 6,
+      "floor_satisfied": true,
+      "tier": "B_MEDIUM"
+    },
+    "$TRANSFORM_INSERT_HYPHEN": {
+      "population_sentence_incidence": 27,
+      "sample_sentence_incidence": 6,
+      "floor": 6,
+      "floor_satisfied": true,
+      "tier": "B_MEDIUM"
+    },
+    "$TRANSFORM_SPLIT_HYPHEN": {
+      "population_sentence_incidence": 11,
+      "sample_sentence_incidence": 3,
+      "floor": 3,
+      "floor_satisfied": true,
+      "tier": "C_LOW"
+    },
+    "$MERGE_SPACE": {
+      "population_sentence_incidence": 45,
+      "sample_sentence_incidence": 6,
+      "floor": 6,
+      "floor_satisfied": true,
+      "tier": "B_MEDIUM"
+    },
+    "$TRANSFORM_SPLIT_SPACE": {
+      "population_sentence_incidence": 125,
+      "sample_sentence_incidence": 13,
+      "floor": 12,
+      "floor_satisfied": true,
+      "tier": "A_HIGH"
+    },
+    "$DELETE": {
+      "population_sentence_incidence": 654,
+      "sample_sentence_incidence": 70,
+      "floor": 12,
+      "floor_satisfied": true,
+      "tier": "A_HIGH"
+    },
+    "$TRANSFORM_VERB_BASE": {
+      "population_sentence_incidence": 0,
+      "sample_sentence_incidence": 0,
+      "floor": 0,
+      "floor_satisfied": true,
+      "tier": "NO_POPULATION_SUPPORT"
+    },
+    "$TRANSFORM_VERB_COMPACT": {
+      "population_sentence_incidence": 0,
+      "sample_sentence_incidence": 0,
+      "floor": 0,
+      "floor_satisfied": true,
+      "tier": "NO_POPULATION_SUPPORT"
+    },
+    "$TRANSFORM_VERB_COMPOBJ": {
+      "population_sentence_incidence": 0,
+      "sample_sentence_incidence": 0,
+      "floor": 0,
+      "floor_satisfied": true,
+      "tier": "NO_POPULATION_SUPPORT"
+    },
+    "$TRANSFORM_VERB_CONTACT": {
+      "population_sentence_incidence": 0,
+      "sample_sentence_incidence": 0,
+      "floor": 0,
+      "floor_satisfied": true,
+      "tier": "NO_POPULATION_SUPPORT"
+    },
+    "$TRANSFORM_VERB_CONTOBJ": {
+      "population_sentence_incidence": 0,
+      "sample_sentence_incidence": 0,
+      "floor": 0,
+      "floor_satisfied": true,
+      "tier": "NO_POPULATION_SUPPORT"
+    },
+    "$TRANSFORM_VERB_INCACT": {
+      "population_sentence_incidence": 0,
+      "sample_sentence_incidence": 0,
+      "floor": 0,
+      "floor_satisfied": true,
+      "tier": "NO_POPULATION_SUPPORT"
+    },
+    "$TRANSFORM_VERB_INCOBJ": {
+      "population_sentence_incidence": 0,
+      "sample_sentence_incidence": 0,
+      "floor": 0,
+      "floor_satisfied": true,
+      "tier": "NO_POPULATION_SUPPORT"
+    },
+    "$TRANSFORM_VERB_RECCOMP": {
+      "population_sentence_incidence": 0,
+      "sample_sentence_incidence": 0,
+      "floor": 0,
+      "floor_satisfied": true,
+      "tier": "NO_POPULATION_SUPPORT"
+    },
+    "$ADD_PUNC_EMARK": {
+      "population_sentence_incidence": 86,
+      "sample_sentence_incidence": 7,
+      "floor": 6,
+      "floor_satisfied": true,
+      "tier": "B_MEDIUM"
+    },
+    "$ADD_PUNC_PERIOD": {
+      "population_sentence_incidence": 341,
+      "sample_sentence_incidence": 38,
+      "floor": 12,
+      "floor_satisfied": true,
+      "tier": "A_HIGH"
+    },
+    "$ADD_PUNC_QMARK": {
+      "population_sentence_incidence": 99,
+      "sample_sentence_incidence": 10,
+      "floor": 6,
+      "floor_satisfied": true,
+      "tier": "B_MEDIUM"
+    },
+    "$CHANGE_PUNC_EMARK": {
+      "population_sentence_incidence": 14,
+      "sample_sentence_incidence": 3,
+      "floor": 3,
+      "floor_satisfied": true,
+      "tier": "C_LOW"
+    },
+    "$CHANGE_PUNC_PERIOD": {
+      "population_sentence_incidence": 15,
+      "sample_sentence_incidence": 3,
+      "floor": 3,
+      "floor_satisfied": true,
+      "tier": "C_LOW"
+    },
+    "$CHANGE_PUNC_QMARK": {
+      "population_sentence_incidence": 69,
+      "sample_sentence_incidence": 7,
+      "floor": 6,
+      "floor_satisfied": true,
+      "tier": "B_MEDIUM"
+    },
+    "$TRANSFORM_CASE_CAPITAL": {
+      "population_sentence_incidence": 482,
+      "sample_sentence_incidence": 61,
+      "floor": 12,
+      "floor_satisfied": true,
+      "tier": "A_HIGH"
+    },
+    "$TRANSFORM_CASE_LOWER": {
+      "population_sentence_incidence": 447,
+      "sample_sentence_incidence": 42,
+      "floor": 12,
+      "floor_satisfied": true,
+      "tier": "A_HIGH"
+    },
+    "$APPEND_t1": {
+      "population_sentence_incidence": 0,
+      "sample_sentence_incidence": 0,
+      "floor": 0,
+      "floor_satisfied": true,
+      "tier": "NO_POPULATION_SUPPORT"
+    },
+    "$REPLACE_nila": {
+      "population_sentence_incidence": 222,
+      "sample_sentence_incidence": 22,
+      "floor": 12,
+      "floor_satisfied": true,
+      "tier": "A_HIGH"
+    },
+    "$REPLACE_niya": {
+      "population_sentence_incidence": 571,
+      "sample_sentence_incidence": 72,
+      "floor": 12,
+      "floor_satisfied": true,
+      "tier": "A_HIGH"
+    },
+    "$REPLACE_sila": {
+      "population_sentence_incidence": 191,
+      "sample_sentence_incidence": 22,
+      "floor": 12,
+      "floor_satisfied": true,
+      "tier": "A_HIGH"
+    },
+    "$REPLACE_siya": {
+      "population_sentence_incidence": 434,
+      "sample_sentence_incidence": 39,
+      "floor": 12,
+      "floor_satisfied": true,
+      "tier": "A_HIGH"
+    }
+  },
+  "by_tag_noise": {
+    "$REPLACE_nang": {
+      "Slang": {
+        "population": 103,
+        "sample": 7
+      },
+      "Abbreviation": {
+        "population": 99,
+        "sample": 12
+      },
+      "Spelling Variation": {
+        "population": 95,
+        "sample": 10
+      }
+    },
+    "$REPLACE_ng": {
+      "Slang": {
+        "population": 159,
+        "sample": 22
+      },
+      "Abbreviation": {
+        "population": 142,
+        "sample": 14
+      },
+      "Spelling Variation": {
+        "population": 139,
+        "sample": 15
+      }
+    },
+    "$REPLACE_daw": {
+      "Slang": {
+        "population": 43,
+        "sample": 2
+      },
+      "Abbreviation": {
+        "population": 55,
+        "sample": 7
+      },
+      "Spelling Variation": {
+        "population": 47,
+        "sample": 3
+      }
+    },
+    "$REPLACE_din": {
+      "Slang": {
+        "population": 48,
+        "sample": 8
+      },
+      "Abbreviation": {
+        "population": 51,
+        "sample": 2
+      },
+      "Spelling Variation": {
+        "population": 46,
+        "sample": 3
+      }
+    },
+    "$REPLACE_dito": {
+      "Slang": {
+        "population": 22,
+        "sample": 2
+      },
+      "Abbreviation": {
+        "population": 12,
+        "sample": 2
+      },
+      "Spelling Variation": {
+        "population": 20,
+        "sample": 2
+      }
+    },
+    "$REPLACE_diyan": {
+      "Slang": {
+        "population": 7,
+        "sample": 2
+      },
+      "Abbreviation": {
+        "population": 6,
+        "sample": 2
+      },
+      "Spelling Variation": {
+        "population": 7,
+        "sample": 2
+      }
+    },
+    "$REPLACE_doon": {
+      "Slang": {
+        "population": 6,
+        "sample": 1
+      },
+      "Abbreviation": {
+        "population": 6,
+        "sample": 2
+      },
+      "Spelling Variation": {
+        "population": 9,
+        "sample": 3
+      }
+    },
+    "$REPLACE_raw": {
+      "Slang": {
+        "population": 51,
+        "sample": 3
+      },
+      "Abbreviation": {
+        "population": 58,
+        "sample": 5
+      },
+      "Spelling Variation": {
+        "population": 53,
+        "sample": 4
+      }
+    },
+    "$REPLACE_rin": {
+      "Slang": {
+        "population": 112,
+        "sample": 12
+      },
+      "Abbreviation": {
+        "population": 148,
+        "sample": 13
+      },
+      "Spelling Variation": {
+        "population": 125,
+        "sample": 13
+      }
+    },
+    "$REPLACE_roon": {
+      "Slang": {
+        "population": 3,
+        "sample": 1
+      },
+      "Abbreviation": {
+        "population": 6,
+        "sample": 1
+      },
+      "Spelling Variation": {
+        "population": 5,
+        "sample": 1
+      }
+    },
+    "$REPLACE_rito": {
+      "Slang": {
+        "population": 13,
+        "sample": 2
+      },
+      "Abbreviation": {
+        "population": 13,
+        "sample": 3
+      },
+      "Spelling Variation": {
+        "population": 10,
+        "sample": 2
+      }
+    },
+    "$REPLACE_riyan": {
+      "Slang": {
+        "population": 5,
+        "sample": 1
+      },
+      "Abbreviation": {
+        "population": 7,
+        "sample": 2
+      },
+      "Spelling Variation": {
+        "population": 8,
+        "sample": 3
+      }
+    },
+    "$MERGE_HYPHEN": {
+      "Slang": {
+        "population": 21,
+        "sample": 2
+      },
+      "Abbreviation": {
+        "population": 30,
+        "sample": 3
+      },
+      "Spelling Variation": {
+        "population": 11,
+        "sample": 2
+      }
+    },
+    "$TRANSFORM_INSERT_HYPHEN": {
+      "Slang": {
+        "population": 11,
+        "sample": 3
+      },
+      "Abbreviation": {
+        "population": 3,
+        "sample": 0
+      },
+      "Spelling Variation": {
+        "population": 13,
+        "sample": 3
+      }
+    },
+    "$TRANSFORM_SPLIT_HYPHEN": {
+      "Slang": {
+        "population": 0,
+        "sample": 0
+      },
+      "Abbreviation": {
+        "population": 1,
+        "sample": 0
+      },
+      "Spelling Variation": {
+        "population": 10,
+        "sample": 3
+      }
+    },
+    "$MERGE_SPACE": {
+      "Slang": {
+        "population": 15,
+        "sample": 2
+      },
+      "Abbreviation": {
+        "population": 15,
+        "sample": 2
+      },
+      "Spelling Variation": {
+        "population": 15,
+        "sample": 2
+      }
+    },
+    "$TRANSFORM_SPLIT_SPACE": {
+      "Slang": {
+        "population": 33,
+        "sample": 4
+      },
+      "Abbreviation": {
+        "population": 41,
+        "sample": 5
+      },
+      "Spelling Variation": {
+        "population": 51,
+        "sample": 4
+      }
+    },
+    "$DELETE": {
+      "Slang": {
+        "population": 229,
+        "sample": 25
+      },
+      "Abbreviation": {
+        "population": 208,
+        "sample": 22
+      },
+      "Spelling Variation": {
+        "population": 217,
+        "sample": 23
+      }
+    },
+    "$TRANSFORM_VERB_BASE": {
+      "Slang": {
+        "population": 0,
+        "sample": 0
+      },
+      "Abbreviation": {
+        "population": 0,
+        "sample": 0
+      },
+      "Spelling Variation": {
+        "population": 0,
+        "sample": 0
+      }
+    },
+    "$TRANSFORM_VERB_COMPACT": {
+      "Slang": {
+        "population": 0,
+        "sample": 0
+      },
+      "Abbreviation": {
+        "population": 0,
+        "sample": 0
+      },
+      "Spelling Variation": {
+        "population": 0,
+        "sample": 0
+      }
+    },
+    "$TRANSFORM_VERB_COMPOBJ": {
+      "Slang": {
+        "population": 0,
+        "sample": 0
+      },
+      "Abbreviation": {
+        "population": 0,
+        "sample": 0
+      },
+      "Spelling Variation": {
+        "population": 0,
+        "sample": 0
+      }
+    },
+    "$TRANSFORM_VERB_CONTACT": {
+      "Slang": {
+        "population": 0,
+        "sample": 0
+      },
+      "Abbreviation": {
+        "population": 0,
+        "sample": 0
+      },
+      "Spelling Variation": {
+        "population": 0,
+        "sample": 0
+      }
+    },
+    "$TRANSFORM_VERB_CONTOBJ": {
+      "Slang": {
+        "population": 0,
+        "sample": 0
+      },
+      "Abbreviation": {
+        "population": 0,
+        "sample": 0
+      },
+      "Spelling Variation": {
+        "population": 0,
+        "sample": 0
+      }
+    },
+    "$TRANSFORM_VERB_INCACT": {
+      "Slang": {
+        "population": 0,
+        "sample": 0
+      },
+      "Abbreviation": {
+        "population": 0,
+        "sample": 0
+      },
+      "Spelling Variation": {
+        "population": 0,
+        "sample": 0
+      }
+    },
+    "$TRANSFORM_VERB_INCOBJ": {
+      "Slang": {
+        "population": 0,
+        "sample": 0
+      },
+      "Abbreviation": {
+        "population": 0,
+        "sample": 0
+      },
+      "Spelling Variation": {
+        "population": 0,
+        "sample": 0
+      }
+    },
+    "$TRANSFORM_VERB_RECCOMP": {
+      "Slang": {
+        "population": 0,
+        "sample": 0
+      },
+      "Abbreviation": {
+        "population": 0,
+        "sample": 0
+      },
+      "Spelling Variation": {
+        "population": 0,
+        "sample": 0
+      }
+    },
+    "$ADD_PUNC_EMARK": {
+      "Slang": {
+        "population": 33,
+        "sample": 3
+      },
+      "Abbreviation": {
+        "population": 26,
+        "sample": 2
+      },
+      "Spelling Variation": {
+        "population": 27,
+        "sample": 2
+      }
+    },
+    "$ADD_PUNC_PERIOD": {
+      "Slang": {
+        "population": 102,
+        "sample": 11
+      },
+      "Abbreviation": {
+        "population": 110,
+        "sample": 12
+      },
+      "Spelling Variation": {
+        "population": 129,
+        "sample": 15
+      }
+    },
+    "$ADD_PUNC_QMARK": {
+      "Slang": {
+        "population": 38,
+        "sample": 3
+      },
+      "Abbreviation": {
+        "population": 33,
+        "sample": 4
+      },
+      "Spelling Variation": {
+        "population": 28,
+        "sample": 3
+      }
+    },
+    "$CHANGE_PUNC_EMARK": {
+      "Slang": {
+        "population": 4,
+        "sample": 3
+      },
+      "Abbreviation": {
+        "population": 5,
+        "sample": 0
+      },
+      "Spelling Variation": {
+        "population": 5,
+        "sample": 0
+      }
+    },
+    "$CHANGE_PUNC_PERIOD": {
+      "Slang": {
+        "population": 5,
+        "sample": 0
+      },
+      "Abbreviation": {
+        "population": 5,
+        "sample": 2
+      },
+      "Spelling Variation": {
+        "population": 5,
+        "sample": 1
+      }
+    },
+    "$CHANGE_PUNC_QMARK": {
+      "Slang": {
+        "population": 25,
+        "sample": 2
+      },
+      "Abbreviation": {
+        "population": 20,
+        "sample": 2
+      },
+      "Spelling Variation": {
+        "population": 24,
+        "sample": 3
+      }
+    },
+    "$TRANSFORM_CASE_CAPITAL": {
+      "Slang": {
+        "population": 165,
+        "sample": 18
+      },
+      "Abbreviation": {
+        "population": 151,
+        "sample": 22
+      },
+      "Spelling Variation": {
+        "population": 166,
+        "sample": 21
+      }
+    },
+    "$TRANSFORM_CASE_LOWER": {
+      "Slang": {
+        "population": 155,
+        "sample": 16
+      },
+      "Abbreviation": {
+        "population": 140,
+        "sample": 11
+      },
+      "Spelling Variation": {
+        "population": 152,
+        "sample": 15
+      }
+    },
+    "$APPEND_t1": {
+      "Slang": {
+        "population": 0,
+        "sample": 0
+      },
+      "Abbreviation": {
+        "population": 0,
+        "sample": 0
+      },
+      "Spelling Variation": {
+        "population": 0,
+        "sample": 0
+      }
+    },
+    "$REPLACE_nila": {
+      "Slang": {
+        "population": 68,
+        "sample": 6
+      },
+      "Abbreviation": {
+        "population": 72,
+        "sample": 8
+      },
+      "Spelling Variation": {
+        "population": 82,
+        "sample": 8
+      }
+    },
+    "$REPLACE_niya": {
+      "Slang": {
+        "population": 176,
+        "sample": 21
+      },
+      "Abbreviation": {
+        "population": 213,
+        "sample": 26
+      },
+      "Spelling Variation": {
+        "population": 182,
+        "sample": 25
+      }
+    },
+    "$REPLACE_sila": {
+      "Slang": {
+        "population": 66,
+        "sample": 4
+      },
+      "Abbreviation": {
+        "population": 70,
+        "sample": 10
+      },
+      "Spelling Variation": {
+        "population": 55,
+        "sample": 8
+      }
+    },
+    "$REPLACE_siya": {
+      "Slang": {
+        "population": 131,
+        "sample": 17
+      },
+      "Abbreviation": {
+        "population": 164,
+        "sample": 13
+      },
+      "Spelling Variation": {
+        "population": 139,
+        "sample": 9
+      }
+    }
+  },
+  "by_noise_source": {
+    "Slang": {
+      "synthetic": {
+        "population": 2733,
+        "sample": 301,
+        "target": 301
+      },
+      "manual extension": {
+        "population": 300,
+        "sample": 33,
+        "target": 33
+      }
+    },
+    "Abbreviation": {
+      "synthetic": {
+        "population": 2733,
+        "sample": 300,
+        "target": 300
+      },
+      "manual extension": {
+        "population": 300,
+        "sample": 33,
+        "target": 33
+      }
+    },
+    "Spelling Variation": {
+      "synthetic": {
+        "population": 2733,
+        "sample": 300,
+        "target": 300
+      },
+      "manual extension": {
+        "population": 300,
+        "sample": 33,
+        "target": 33
+      }
+    }
+  },
+  "by_noise_family": {
+    "Slang": {
+      "ng_nang": {
+        "population": 267,
+        "sample": 29
+      },
+      "enclitic": {
+        "population": 311,
+        "sample": 34
+      },
+      "hyphen": {
+        "population": 32,
+        "sample": 5
+      },
+      "space": {
+        "population": 50,
+        "sample": 6
+      },
+      "duplicate_word": {
+        "population": 212,
+        "sample": 24
+      },
+      "morphology": {
+        "population": 1061,
+        "sample": 117
+      },
+      "punctuation": {
+        "population": 207,
+        "sample": 22
+      },
+      "casing": {
+        "population": 320,
+        "sample": 34
+      },
+      "missing_word": {
+        "population": 162,
+        "sample": 18
+      },
+      "pronoun": {
+        "population": 441,
+        "sample": 48
+      },
+      "Unresolved / requires review": {
+        "population": 1,
+        "sample": 0
+      }
+    },
+    "Abbreviation": {
+      "ng_nang": {
+        "population": 241,
+        "sample": 26
+      },
+      "enclitic": {
+        "population": 362,
+        "sample": 39
+      },
+      "hyphen": {
+        "population": 34,
+        "sample": 3
+      },
+      "space": {
+        "population": 56,
+        "sample": 7
+      },
+      "duplicate_word": {
+        "population": 193,
+        "sample": 22
+      },
+      "morphology": {
+        "population": 1008,
+        "sample": 110
+      },
+      "punctuation": {
+        "population": 199,
+        "sample": 22
+      },
+      "casing": {
+        "population": 291,
+        "sample": 33
+      },
+      "missing_word": {
+        "population": 156,
+        "sample": 17
+      },
+      "pronoun": {
+        "population": 519,
+        "sample": 57
+      },
+      "Unresolved / requires review": {
+        "population": 0,
+        "sample": 0
+      }
+    },
+    "Spelling Variation": {
+      "ng_nang": {
+        "population": 234,
+        "sample": 25
+      },
+      "enclitic": {
+        "population": 330,
+        "sample": 36
+      },
+      "hyphen": {
+        "population": 34,
+        "sample": 8
+      },
+      "space": {
+        "population": 67,
+        "sample": 6
+      },
+      "duplicate_word": {
+        "population": 206,
+        "sample": 22
+      },
+      "morphology": {
+        "population": 1036,
+        "sample": 113
+      },
+      "punctuation": {
+        "population": 218,
+        "sample": 24
+      },
+      "casing": {
+        "population": 318,
+        "sample": 36
+      },
+      "missing_word": {
+        "population": 158,
+        "sample": 17
+      },
+      "pronoun": {
+        "population": 458,
+        "sample": 50
+      },
+      "Unresolved / requires review": {
+        "population": 0,
+        "sample": 0
+      }
+    }
+  },
+  "tag_coverage": {
+    "registered_tag_types_in_ontology": 39,
+    "registered_tags_with_population_support": 30,
+    "registered_tag_types_represented": 30,
+    "registered_tag_type_coverage_percent_of_supported_types": 100.0,
+    "registered_tag_type_coverage_percent_of_ontology": 76.923077,
+    "weighted_tag_incidence_coverage": 0.110046,
+    "tiers": {
+      "A_HIGH": {
+        "population_tags": 15,
+        "meeting_floor": 15
+      },
+      "B_MEDIUM": {
+        "population_tags": 11,
+        "meeting_floor": 11
+      },
+      "C_LOW": {
+        "population_tags": 4,
+        "meeting_floor": 4
+      },
+      "D_RARE": {
+        "population_tags": 0,
+        "meeting_floor": 0
+      }
+    },
+    "supported_tags_undercovered": [],
+    "rare_tags_represented": [],
+    "rare_tags_absent": [],
+    "population_tag_coverage_class": {
+      "FALLBACK": 3412,
+      "REGISTERED": 5498,
+      "UNRESOLVED": 188,
+      "IDENTITY_CONFLICT": 1
+    },
+    "sample_tag_coverage_class": {
+      "FALLBACK": 374,
+      "REGISTERED": 608,
+      "UNRESOLVED": 18
+    },
+    "fallback_containing_rows_population": 3600,
+    "fallback_containing_rows_selected": 392,
+    "unregistered_non_fallback_rows_selected": 0,
+    "unresolved_rows_selected": 18,
+    "identity_conflict_rows_selected": 0
+  },
+  "sampling_quality": {
+    "noise_deviation_from_fixed_targets": {
+      "Slang": 0,
+      "Abbreviation": 0,
+      "Spelling Variation": 0
+    },
+    "source_proportion_deviation_sample_minus_population": {
+      "synthetic": -8.8e-05,
+      "manual extension": 8.8e-05
+    },
+    "error_family_distribution_deviation_sample_minus_population": {
+      "ng_nang": -0.001547,
+      "enclitic": -0.001232,
+      "hyphen": 0.00501,
+      "space": -1.3e-05,
+      "duplicate_word": 0.00085,
+      "morphology": -0.001246,
+      "punctuation": -0.000579,
+      "casing": 0.000901,
+      "missing_word": -0.000313,
+      "pronoun": -0.000841,
+      "Unresolved / requires review": -0.00011
+    },
+    "registered_tag_type_coverage": "30/30 supported tags",
+    "weighted_tag_incidence_coverage": 0.110046,
+    "number_of_tags_meeting_required_floor": 30,
+    "number_of_supported_tags_undercovered": 0,
+    "fallback_unresolved_rows_selected": 392
+  }
+}

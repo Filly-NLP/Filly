@@ -44,14 +44,19 @@ def client(monkeypatch):
 
 
 def test_startup_fails_closed_when_normalizer_resources_cannot_load(monkeypatch):
-    from app.services import normalizer as normalizer_module
+    from app.services import unified_normalizer
 
     monkeypatch.setattr(main_module, "init_db", lambda: None)
 
     def fail_to_load_normalizer(**_kwargs):
         raise FileNotFoundError("normalizer resources missing")
 
-    monkeypatch.setattr(normalizer_module, "get_normalizer", fail_to_load_normalizer)
+    monkeypatch.delenv("FILLY_NORMALIZER_MODE", raising=False)
+    monkeypatch.setattr(
+        unified_normalizer,
+        "build_candidate_d_normalizer",
+        fail_to_load_normalizer,
+    )
 
     async def start_application():
         async with main_module.lifespan(app):
@@ -66,7 +71,7 @@ def test_startup_fails_closed_when_gec_checkpoint_cannot_load(monkeypatch):
 
     monkeypatch.setattr(main_module, "init_db", lambda: None)
 
-    def fail_to_load_checkpoint(*, device=None):
+    def fail_to_load_checkpoint(*, device=None, checkpoint_profile=None, checkpoint_path=None):
         raise FileNotFoundError("GEC checkpoint missing")
 
     monkeypatch.setattr(gec_module, "get_gec_service", fail_to_load_checkpoint)
@@ -85,7 +90,7 @@ def test_health_routes_report_ready_services(client):
     assert response.status_code == 200
     assert response.json()["status"] == "ok"
     assert response.json()["ready"] is True
-    assert response.json()["gec_iterations"] == 5
+    assert response.json()["gec_iterations"] == 1
     assert response.json()["device"] == "cpu" or response.json()["device"].startswith("cuda")
     assert client.get("/api/health").json() == {"status": "ok", "service": "FILLY"}
 
@@ -101,19 +106,17 @@ def test_normalize_route_runs_normalizer_independently(client):
     assert data["changes"][0]["word"] == "aq"
 
 
-def test_gec_route_runs_five_dependent_passes_without_normalizing(client):
+def test_gec_route_runs_one_pass_without_normalizing(client):
     source = "kumain ako"
     response = client.post("/api/v1/gec", json={"text": source})
 
     assert response.status_code == 200
     data = response.json()
     assert data["original_text"] == source
-    assert data["gec"]["iterations"] == 5
-    assert len(data["gec"]["passes"]) == 5
+    assert data["gec"]["iterations"] == 1
+    assert len(data["gec"]["passes"]) == 1
     assert data["gec"]["passes"][0]["input_text"] == source
     assert all(item["model_invoked"] for item in data["gec"]["passes"])
-    for previous, current in zip(data["gec"]["passes"], data["gec"]["passes"][1:]):
-        assert current["input_text"] == previous["output_text"]
     assert data["corrected_text"] == data["gec"]["passes"][-1]["output_text"]
 
 
@@ -126,9 +129,7 @@ def test_analyze_runs_normalization_before_gec_and_preserves_safe_suggestions(cl
     assert data["original_text"] == source
     assert data["normalized_text"] == "ako ay"
     assert data["gec"]["passes"][0]["input_text"] == data["normalized_text"]
-    assert data["gec"]["iterations"] == 5
-    for previous, current in zip(data["gec"]["passes"], data["gec"]["passes"][1:]):
-        assert current["input_text"] == previous["output_text"]
+    assert data["gec"]["iterations"] == 1
     assert data["corrected_text"] == data["gec"]["passes"][-1]["output_text"]
     suggestions = data["suggestions"]
     assert any(
@@ -201,7 +202,7 @@ def test_legacy_analysis_route_remains_available(client):
 
     assert response.status_code == 200
     data = response.json()
-    assert {item["word"] for item in data["normalizations"]} == {"aq", "nman", "kc"}
+    assert {item["word"] for item in data["normalizations"]} == {"aq"}
     assert "grammar_corrections" in data
 
 

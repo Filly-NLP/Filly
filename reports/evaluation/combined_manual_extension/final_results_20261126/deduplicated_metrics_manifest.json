@@ -1,0 +1,41 @@
+{
+  "reason": "The scorer emits pooled rows once for each grouping dimension, without a dimension indicator. All repeated pooled records were asserted identical; original files remain unchanged. Do not sum pooled and component strata.",
+  "files": [
+    {
+      "source": "registered_tag_metrics_with_incidence.csv",
+      "source_sha256": "fc91916f470a50b6e38a1e87e2fe8af0919cb378af19bf2d93066fb3d7ab95c6",
+      "source_rows": 624,
+      "identical_pooled_duplicate_rows_removed": 156,
+      "output": "registered_tag_metrics_final.csv",
+      "output_sha256": "dbe4e0d7fb2069448d8fc6423f9ecafc017dfdc3e3a6413300de798832a1c104",
+      "output_rows": 468
+    },
+    {
+      "source": "score_outputs/per_family_metrics.csv",
+      "source_sha256": "5e47bbcc09fbc9ca75f73c82fc106cd6d643e8bf53bfef061be19f4f07394cb9",
+      "source_rows": 160,
+      "identical_pooled_duplicate_rows_removed": 40,
+      "output": "gec_family_metrics_final.csv",
+      "output_sha256": "018b214d817126fa0fbba6389056f3d34511fc86d7bd6cd7097513e10182a21e",
+      "output_rows": 120
+    },
+    {
+      "source": "score_outputs/per_full_label_metrics.csv",
+      "source_sha256": "105219c185675e07154e137a35813de645a741b16b48fbbe4f187d099389a1b9",
+      "source_rows": 32336,
+      "identical_pooled_duplicate_rows_removed": 8084,
+      "output": "full_label_metrics_final.csv",
+      "output_sha256": "cfeb158d429eeabf736574a11e5bb83c87f4012eddf451130c8affafb92847d1",
+      "output_rows": 24252
+    },
+    {
+      "source": "score_outputs/outside_ontology_label_metrics.csv",
+      "source_sha256": "30757b4b0bee3ed3da3f262d53b1223a69b0ad956a2f75c938e09dcc18956e5c",
+      "source_rows": 31296,
+      "identical_pooled_duplicate_rows_removed": 7824,
+      "output": "fallback_label_metrics_final.csv",
+      "output_sha256": "6d81d02605b08a073964a58c5685d1d11e0f09e9f599a072d1b669a46756ab6a",
+      "output_rows": 23472
+    }
+  ]
+}

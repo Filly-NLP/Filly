@@ -1,0 +1,49 @@
+{
+  "status": "DEV_INPUTS_PREPARED",
+  "dataset": "Stage3 DEV_v2; full set unless smoke_limit is non-null",
+  "dataset_sha256": "f35e1a8bbcd5f6c83975ce522a641925f7b56b17b0461806a76043752326449a",
+  "dataset_rows": 50400,
+  "prepared_rows": 4,
+  "smoke_limit": 4,
+  "full_dev_evaluation": false,
+  "target_text_passed_to_normalizer": false,
+  "normalizer_input_field": "source_text",
+  "normalizer_output_fields": [
+    "baseline_normalized",
+    "candidate_normalized"
+  ],
+  "baseline_code_sha256": "a8b0b2f861232accee297adc88e729173e47efe6bf6b6fab9898a414551e1b3b",
+  "baseline_artifact_sha256": {
+    "curated_mappings.json": "e93b86277d628765b4a3afd55220cf9535bdbb5cca9a87b145b2593d54bd608f",
+    "metadata.json": "b4deb23d50755ca5fd11bb9972414e4d9812b5ee36cff4a16668502c30aa4b71",
+    "rules.json": "90a255b552f86a5a12d5f1651213d85e903573d3b32147a9a987adabd3f26138",
+    "vocabulary.txt": "31a2d2af1e0bff834778bffbdd297ad416ee6770056c1a992dc942b57f31b58c"
+  },
+  "baseline_init_kwargs": {
+    "max_edit_distance": 2,
+    "use_curated_mappings": true
+  },
+  "candidate_enabled": false,
+  "candidate_name": "candidate-unselected",
+  "candidate_config": {
+    "enabled": false,
+    "name": "candidate-unselected",
+    "code_path": "baseline/normalizer.py",
+    "artifact_dir": "baseline/artifacts/normalizer",
+    "class_name": "FilipinoNormalizer",
+    "init_kwargs": {
+      "max_edit_distance": 2,
+      "use_curated_mappings": true
+    },
+    "notes": "The short-token gate remains opt-in. After DEV selection, set enabled=true and bind the selected code, artifact directory, and constructor options here."
+  },
+  "candidate_config_sha256": "e26b17b3e121acc3a3d52c59fc0531d5fcdff2d8393ae2d74f0dd55c16b0dbb5",
+  "candidate_code_sha256": null,
+  "candidate_artifact_sha256": null,
+  "rows_changed_by_normalizer": {
+    "baseline": 1,
+    "candidate": 1
+  },
+  "prepared_output": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\normalizer_tuning\\colab_dev_eval_bundle\\work\\smoke_prepared.parquet",
+  "prepared_output_sha256": "93b6f2b28b6ee623bc7d7b3331c7eb60985f4a4b68253d820a88cf7ed864ec55"
+}

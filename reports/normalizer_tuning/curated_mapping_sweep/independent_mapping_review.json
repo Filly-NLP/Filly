@@ -1,0 +1,117 @@
+{
+  "verdict": "CURATED_MAPPING_SET_VALID",
+  "review_scope": "Independent pre-Stage-3 review of the revised frozen mapping set; mapping admission only",
+  "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+  "reviewed_at": "2026-11-24",
+  "mapping_set_sha256": "2c38c349bec31b28c02fb5f544ac54dbb57c44cbe2b4bb61da42c984f5b26bcc",
+  "mapping_set_sha256_definition": "SHA-256 of compact, key-sorted UTF-8 JSON for the full mapping_set_payload.json object",
+  "mapping_set_payload_file_sha256": "ac43aa38b11b9f9ca9aae52b088d22eed77f59b0652e798b1f37e20873813361",
+  "evidence_artifacts": {
+    "confidence_candidate_inputs_parquet": {
+      "path": "reports/normalizer_tuning/confidence_sweep/candidate_run_03/candidate_normalizer_inputs.parquet",
+      "sha256": "b4e272fc43553f8d2e8588f5979ad9919a66cf3bbf72c30b653ea626dea44ccb",
+      "rows": 32796
+    },
+    "prepared_challenge_parquet": {
+      "path": "reports/normalizer_tuning/challenge_8199_tuning/bundle_contents/prepared_challenge.parquet",
+      "sha256": "29cfa780f3ae451ebc30181f2e1e116cea3d25780a857419094bc5a52f0aba3f",
+      "rows": 8199
+    },
+    "runtime_vocabulary": {
+      "path": "backend/artifacts/normalizer/vocabulary.txt",
+      "sha256": "31a2d2af1e0bff834778bffbdd297ad416ee6770056c1a992dc942b57f31b58c"
+    },
+    "runtime_curated_mappings": {
+      "path": "backend/artifacts/normalizer/curated_mappings.json",
+      "sha256": "e93b86277d628765b4a3afd55220cf9535bdbb5cca9a87b145b2593d54bd608f"
+    },
+    "candidate_inventory": "reports/normalizer_tuning/curated_mapping_sweep/mapping_candidate_inventory.csv",
+    "inventory_manifest": "reports/normalizer_tuning/curated_mapping_sweep/mapping_inventory_summary.json"
+  },
+  "accepted_mapping_audit": [
+    {
+      "noisy_form": "lht",
+      "canonical_form": "lahat",
+      "category": "ABBREVIATION",
+      "direct_reference_support": "29/29",
+      "unique_contexts": 29,
+      "conflicting_reference_targets": 0,
+      "case_variants": {
+        "lht": 29
+      },
+      "strong_abstained_rows": 29,
+      "runtime_vocabulary_collision": false,
+      "existing_curated_mapping_collision": false,
+      "ambiguity_assessment": "No competing expansion in frozen normalization edits; not a common lexical item, proper name, or acronym found in the audited resources."
+    },
+    {
+      "noisy_form": "ksma",
+      "canonical_form": "kasama",
+      "category": "ABBREVIATION",
+      "direct_reference_support": "21/21",
+      "unique_contexts": 21,
+      "conflicting_reference_targets": 0,
+      "case_variants": {
+        "ksma": 21
+      },
+      "strong_abstained_rows": 21,
+      "runtime_vocabulary_collision": false,
+      "existing_curated_mapping_collision": false,
+      "ambiguity_assessment": "No competing expansion in frozen normalization edits. KSMA is also an FCC radio call sign; inventory records this proper-name risk. I judge that specific collision niche and unlikely in ordinary Filipino text, while retaining explicit residual risk because runtime matching is case-insensitive."
+    },
+    {
+      "noisy_form": "nmen",
+      "canonical_form": "namin",
+      "category": "SPELLING_VARIATION",
+      "direct_reference_support": "37/37",
+      "unique_contexts": 37,
+      "conflicting_reference_targets": 0,
+      "case_variants": {
+        "nmen": 37
+      },
+      "strong_abstained_rows": 37,
+      "runtime_vocabulary_collision": false,
+      "existing_curated_mapping_collision": false,
+      "ambiguity_assessment": "No competing expansion in frozen normalization edits; no common lexical item, proper name, or acronym conflict found in the audited resources."
+    }
+  ],
+  "checks": {
+    "direct_support_recomputed_from_frozen_gold_normalization_edits": true,
+    "target_consistency_verified": true,
+    "source_categories_verified": true,
+    "source_forms_repeated_across_distinct_rows_and_contexts": true,
+    "strong_anchor_retains_source_forms": true,
+    "accepted_source_forms_absent_from_runtime_vocabulary": true,
+    "accepted_source_forms_absent_from_runtime_curated_mapping_dictionary": true,
+    "duplicate_accepted_sources_or_targets": false,
+    "mapping_source_and_target_conflicts": false,
+    "curated_precedence_conflict": false,
+    "case_insensitive_acronym_and_name_collisions_reviewed": true,
+    "mapping_set_frozen_before_new_stage3_scoring": true,
+    "new_stage3_candidate_scores_used_for_mapping_selection_or_review": false,
+    "test_v2_accessed": false,
+    "new_slang_mappings_added": false
+  },
+  "review_disposition": {
+    "nmn_to_naman": "Rejected in the revised inventory because the case-insensitive matcher would rewrite standard NMN (nicotinamide mononucleotide) as NAMAN; the frozen examples contain only lowercase nmn.",
+    "cia_to_siya": "Rejected because case-insensitive matching would rewrite the well-known CIA acronym.",
+    "nea_to_niya": "Rejected because case-insensitive matching would rewrite NEA, including the Philippine National Electrification Administration acronym.",
+    "kci_to_kasi": "Rejected conservatively due to the established KCI acronym/name and lack of uppercase safety evidence.",
+    "cla_to_sila": "Rejected because prior blocked-transformation evidence records two source-preserving references among 97 occurrences.",
+    "tlga_to_talaga": "Rejected because prior diagnostics record one source-preserving case among 17 occurrences.",
+    "xia_to_siya": "Rejected because Xia is a proper-name form and uppercase safety is unsupported.",
+    "nman_to_naman": "Excluded from the bounded pre-scoring shortlist despite clean direct support; the exclusion is recorded as scope control, with no new end-to-end score used.",
+    "all_other_inventory_candidates": "Rejected by the inventory with per-candidate evidence and reason; I did not find a conflict that invalidates the three accepted mappings."
+  },
+  "external_reference_evidence": [
+    {
+      "claim": "KSMA is a broadcast station call sign; inventory treats this as a niche residual case-insensitive collision.",
+      "url": "https://docs.fcc.gov/public/attachments/DOC-367278A1.pdf"
+    },
+    {
+      "claim": "NMN is used for nicotinamide mononucleotide in an NIH Office of Dietary Supplements label record; used to support its rejection.",
+      "url": "https://dsld.od.nih.gov/label/268378"
+    }
+  ],
+  "review_limit": "This verdict validates only the mapping set for pre-score implementation. It is not a Stage 3 package review, a production generalization claim, or confirmation on TEST_v2."
+}

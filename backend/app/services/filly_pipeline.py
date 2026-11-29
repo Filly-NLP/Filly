@@ -24,7 +24,7 @@ class FillyPipeline:
     text.
     """
 
-    def __init__(self, normalizer: Any, gec_service: Any, *, iterations: int = 5):
+    def __init__(self, normalizer: Any, gec_service: Any, *, iterations: int = 1):
         if type(iterations) is not int or iterations < 1:
             raise ValueError("iterations must be a positive integer")
         self.normalizer = normalizer

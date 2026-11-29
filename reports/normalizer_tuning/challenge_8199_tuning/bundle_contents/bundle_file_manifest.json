@@ -1,0 +1,216 @@
+{
+  "bundle_status": "PREPARED_FOR_COLAB_CANDIDATE_INFERENCE",
+  "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+  "normalizer_generation_location": "local only; no normalizer code or execution path in Colab",
+  "candidate_artifact": "candidate_normalizer_inputs.parquet",
+  "candidate_artifact_sha256": "99a92c4a1199ed496cda7559c0e5f9adaaf2ac460cd576a9cf17d1bc26b147db",
+  "candidate_manifest_sha256": "e7772ba61032f5f29f4796b33672284afef00ac2e184f615c7e2861e9d090ca5",
+  "candidate_rows_long_form": true,
+  "prepared_challenge_sha256": "29cfa780f3ae451ebc30181f2e1e116cea3d25780a857419094bc5a52f0aba3f",
+  "old_inference_sha256": "1db04d7a21a4b745dcb19a94944d2a4efd91b64562347088cf08326f98be0c54",
+  "old_inference_manifest_sha256": "f37812a04c513d08d28b91d828018ad400a304a7051c03e8e5d41a708dc6cfe4",
+  "checkpoint_sha256_expected": "90342b41f6971794baabfda31ffb5aea9f091f5c702b4f3de6c383eb257a4449",
+  "scorer_sha256": "0359adb921904a355795702d9a2c74d8d7a1ca00582e644cd3bdb3982e46e8e4",
+  "bundle_files": [
+    {
+      "path": "bundle_integrity.py",
+      "bytes": 948,
+      "sha256": "18fe49be72e1354a65ce8dfbcb8a8c74584c390e0cc87c84160d28701e5c7e2a"
+    },
+    {
+      "path": "candidate_normalizer_inputs.parquet",
+      "bytes": 10121922,
+      "sha256": "99a92c4a1199ed496cda7559c0e5f9adaaf2ac460cd576a9cf17d1bc26b147db"
+    },
+    {
+      "path": "candidate_normalizer_manifest.json",
+      "bytes": 4809,
+      "sha256": "e7772ba61032f5f29f4796b33672284afef00ac2e184f615c7e2861e9d090ca5"
+    },
+    {
+      "path": "common_source_scorer.py",
+      "bytes": 23517,
+      "sha256": "02b635e185f2e757980b25a46f4b9fe9eb6c7ee2500040ce4dc098b9cd919c13"
+    },
+    {
+      "path": "filly_gec/__init__.py",
+      "bytes": 31,
+      "sha256": "bf7581d93c8ebeff9dd69da31818c837ed3b1774dfdfb6fe1fc9ae15eb01aa75"
+    },
+    {
+      "path": "filly_gec/evaluation/__init__.py",
+      "bytes": 41,
+      "sha256": "b78186460314890d083f0b7294dd75e0c698b724a21f7bfab1fa2dec800c3f78"
+    },
+    {
+      "path": "filly_gec/evaluation/edit_metrics.py",
+      "bytes": 9066,
+      "sha256": "0359adb921904a355795702d9a2c74d8d7a1ca00582e644cd3bdb3982e46e8e4"
+    },
+    {
+      "path": "filly_gec/tagging/__init__.py",
+      "bytes": 41,
+      "sha256": "b78186460314890d083f0b7294dd75e0c698b724a21f7bfab1fa2dec800c3f78"
+    },
+    {
+      "path": "filly_gec/tagging/tokenizer.py",
+      "bytes": 4614,
+      "sha256": "97780941048728aa165a0b2f28f6bb50405000503238ff044d6ff170f88e146e"
+    },
+    {
+      "path": "FILLY_NORMALIZER_8199_TUNING.ipynb",
+      "bytes": 12156,
+      "sha256": "8eba0ea3f1f9aa3f14ebd39269b911e78f3868035e05eee8cb063277b7388f58"
+    },
+    {
+      "path": "inference_runner.py",
+      "bytes": 35963,
+      "sha256": "b9a846f3466a5cb382def449d91f509e30bc541cf27fc155c296efeb55bd8e76"
+    },
+    {
+      "path": "lineage/resolved_config.json",
+      "bytes": 1437,
+      "sha256": "6fc8a8e0719e076284d0b494485680ff607805c028176aebc4e3bcc9ab3e843c"
+    },
+    {
+      "path": "lineage/run_manifest.json",
+      "bytes": 35383,
+      "sha256": "40f8f95918196c7eed4edfac149c9e67c0de8a850935a8afeed88624bd25b439"
+    },
+    {
+      "path": "lineage/stage2_dev_v2_selection_results.json",
+      "bytes": 15173,
+      "sha256": "64cc845cc219baa476f42597fbf976d6eb22a9bd54ba4d7fd0470f237e8e6e25"
+    },
+    {
+      "path": "lineage/stage2_selection_results.json",
+      "bytes": 15173,
+      "sha256": "64cc845cc219baa476f42597fbf976d6eb22a9bd54ba4d7fd0470f237e8e6e25"
+    },
+    {
+      "path": "native/app/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "native/app/services/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "native/app/services/gec.py",
+      "bytes": 59057,
+      "sha256": "06cd25df396ea8cb6e39a9e9342c412f2f2b4b00bc28484a67e7f7533f242d83"
+    },
+    {
+      "path": "native/app/services/gec_checkpoint/__init__.py",
+      "bytes": 388,
+      "sha256": "d47a920fc39d84bc9163c1c2e1630c00802955befd018c3d8148c0ea9bf4b5bc"
+    },
+    {
+      "path": "native/app/services/gec_checkpoint/balarila_registry.py",
+      "bytes": 3286,
+      "sha256": "05d54c294376c278ec26aa036df0f2d4a6fad9f990d1ab4bf2bbd4bffb859590"
+    },
+    {
+      "path": "native/app/services/gec_checkpoint/losses.py",
+      "bytes": 2780,
+      "sha256": "416d7f6efb12b356585fd2b4e317f8bb89b0b0da70f2be6eadda4179c849951f"
+    },
+    {
+      "path": "native/app/services/gec_checkpoint/model.py",
+      "bytes": 5692,
+      "sha256": "d074fc4208142dc7aa1f4c7b7c198cc7c33d49c998b006a28f0ceae18eab0f42"
+    },
+    {
+      "path": "native/app/services/gec_checkpoint/predictor.py",
+      "bytes": 6401,
+      "sha256": "c3872636118bd9444a062df0fe1e70cdeaef9a5435135719346f32578ad61cd3"
+    },
+    {
+      "path": "native/app/services/gec_checkpoint/segmentation.py",
+      "bytes": 5926,
+      "sha256": "bfb2768b0cb139bdeafefa8a53950353303d563a405f452e5cbc9dff71d30011"
+    },
+    {
+      "path": "native/app/services/gec_checkpoint/tokenizer.py",
+      "bytes": 4751,
+      "sha256": "01d3acce69397dfe5753f9151631f73f1447caaf8a05d17ddfdc29bf6f6ec0c9"
+    },
+    {
+      "path": "native/app/services/gec_checkpoint/transforms.py",
+      "bytes": 23885,
+      "sha256": "d016880ca5f179618cfb00277647537c8d7c35cae1f4d178f48d16d23dc76fcd"
+    },
+    {
+      "path": "old_inference_manifest.json",
+      "bytes": 5821,
+      "sha256": "f37812a04c513d08d28b91d828018ad400a304a7051c03e8e5d41a708dc6cfe4"
+    },
+    {
+      "path": "old_inference_outputs.parquet",
+      "bytes": 6027632,
+      "sha256": "1db04d7a21a4b745dcb19a94944d2a4efd91b64562347088cf08326f98be0c54"
+    },
+    {
+      "path": "prepared_challenge.parquet",
+      "bytes": 4445672,
+      "sha256": "29cfa780f3ae451ebc30181f2e1e116cea3d25780a857419094bc5a52f0aba3f"
+    },
+    {
+      "path": "provenance_manifest.json",
+      "bytes": 1297,
+      "sha256": "8ad5e3c8dc0356c1da7c8f37836691036ab760c7c0f74c086620f4bca8c7ff23"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3370,
+      "sha256": "3dd305991d6aa55e7f67573e7452aa122dfcb13d9108593a4200b90c3e64ff22"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 157,
+      "sha256": "8d5dcb6ec41e716de338561cb7dc2f76ef1bd08ed1fbe08a4c0276975c00a506"
+    },
+    {
+      "path": "tests/test_tuning_workflow.py",
+      "bytes": 20186,
+      "sha256": "a857ef5ca467f989991f1bda6e8080cfc0b23f652c9a695ab0ac009bdb241e49"
+    },
+    {
+      "path": "tokenizer_reference/asset_sha256.json",
+      "bytes": 689,
+      "sha256": "880430de8db2a00b899ddb569370b5792834684f64d41987428a0b09c82f3bde"
+    },
+    {
+      "path": "tokenizer_reference/config.json",
+      "bytes": 717,
+      "sha256": "a42c8a4bb706380fbedcf43011ec251b7a58c8813a253b82519ddc1dba2ca9c8"
+    },
+    {
+      "path": "tokenizer_reference/merges.txt",
+      "bytes": 271924,
+      "sha256": "59c36608e829462775c973a147031e06fa114e7e770d13aec29b5e5bd9d24941"
+    },
+    {
+      "path": "tokenizer_reference/special_tokens_map.json",
+      "bytes": 772,
+      "sha256": "c611b1f7d416eb001ee4f293d903ea8c88e703463f1d403f1866a0352743fd00"
+    },
+    {
+      "path": "tokenizer_reference/tokenizer.json",
+      "bytes": 804178,
+      "sha256": "cabd3923e6ea36f893a795cb969cf8b5ea46a8dde52f3a18732353fb88c22b73"
+    },
+    {
+      "path": "tokenizer_reference/tokenizer_config.json",
+      "bytes": 1109,
+      "sha256": "ce9d55aa41f019c341fa67a0135192816078cea8c1559e80d6037095bf9f3cad"
+    },
+    {
+      "path": "tokenizer_reference/vocab.json",
+      "bytes": 471748,
+      "sha256": "1f0873d47572ac985178c802762781b0f602e55e66a5dfd32e852d8599a3438a"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "synthetic_stratum": "8199 synthetic challenge samples were used in Candidate D tuning; they are not untouched confirmatory data.",
+  "manual_stratum": "900 positive workbook rows were not used for Candidate D tuning but none was marked reviewed; human validation is pending.",
+  "workbook_defects": ["Slang Allocation_Group incorrectly indicates GEC CLEAN", "24 Slang metadata rows contain sentence text", "SLG-0060 source family/tag mismatch", "SLG-0016 positive count but identity reference target"],
+  "tag_coverage": "Reference and runtime coverage have distinct denominators. Exact registered tag metrics exclude unregistered fallback labels and failed canonical alignments; the runtime coverage files disclose all support.",
+  "leakage": "Audits are bounded to named available sources; word-form overlap is not full-sentence leakage and absence of observed overlap is not universal proof.",
+  "model_provenance": "Downloaded inference manifest identifies model, checkpoint, revision, encoder and input but does not record v5 ZIP hash.",
+  "candidate": "Candidate D uses maximal curated mappings, confidence gating and one operation per sentence and was selected on the synthetic challenge distribution.",
+  "statistics": "Paired t tests use pairwise complete sample metrics and report undefined denominators. Micro corpus metrics and per-sample means have different estimands. Group ANOVAs are observational and omnibus.",
+  "human_validation": "HUMAN_VALIDATION_PENDING"
+}

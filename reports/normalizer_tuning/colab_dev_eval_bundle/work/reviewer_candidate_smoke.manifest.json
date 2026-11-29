@@ -1,0 +1,63 @@
+{
+  "status": "DEV_INPUTS_PREPARED",
+  "dataset": "Stage3 DEV_v2; full set unless smoke_limit is non-null",
+  "dataset_sha256": "f35e1a8bbcd5f6c83975ce522a641925f7b56b17b0461806a76043752326449a",
+  "dataset_rows": 50400,
+  "prepared_rows": 4,
+  "smoke_limit": 4,
+  "full_dev_evaluation": false,
+  "target_text_passed_to_normalizer": false,
+  "normalizer_input_field": "source_text",
+  "normalizer_output_fields": [
+    "baseline_normalized",
+    "candidate_normalized"
+  ],
+  "baseline_code_sha256": "a8b0b2f861232accee297adc88e729173e47efe6bf6b6fab9898a414551e1b3b",
+  "baseline_artifact_sha256": {
+    "curated_mappings.json": "e93b86277d628765b4a3afd55220cf9535bdbb5cca9a87b145b2593d54bd608f",
+    "metadata.json": "b4deb23d50755ca5fd11bb9972414e4d9812b5ee36cff4a16668502c30aa4b71",
+    "rules.json": "90a255b552f86a5a12d5f1651213d85e903573d3b32147a9a987adabd3f26138",
+    "vocabulary.txt": "31a2d2af1e0bff834778bffbdd297ad416ee6770056c1a992dc942b57f31b58c"
+  },
+  "baseline_auxiliary_resource_sha256": {
+    "base_vocabulary.txt": "7c80a1fba3fc7f48adc2ab8a4db14623c2283cf9590c545b720a81b532fc09d0",
+    "LICENSE.TagalogStemmer.txt": "ccd84f08dba4a13f9a1d33f1035e32cd0abde51639fd8030b33bba07d130ec6d"
+  },
+  "baseline_init_kwargs": {
+    "max_edit_distance": 2,
+    "use_curated_mappings": true
+  },
+  "candidate_enabled": true,
+  "candidate_name": "short-token-dld1-below-length-4",
+  "candidate_config": {
+    "enabled": true,
+    "name": "short-token-dld1-below-length-4",
+    "code_path": "candidate/backend/app/services/normalizer.py",
+    "artifact_dir": "baseline/backend/artifacts/normalizer",
+    "class_name": "FilipinoNormalizer",
+    "code_paths": [],
+    "resource_paths": [],
+    "init_kwargs": {
+      "max_edit_distance": 2,
+      "minimum_token_length_for_dld2": 4,
+      "use_curated_mappings": true
+    },
+    "notes": "Selected provisional candidate for full Stage3 DEV_v2 end-to-end comparison. Tokens shorter than four characters are limited to DLD1 for automatic normalization; curated mappings remain unchanged."
+  },
+  "candidate_config_sha256": "8fabf028a542787fc5203bd1a237064a54ea572aa0dd2d6aed502a9368b445a0",
+  "candidate_code_sha256": "0e1cf88f7bff998e7108ce363e4c305ec9120116d908d36a95f35a684788add9",
+  "candidate_code_dependencies_sha256": {},
+  "candidate_artifact_sha256": {
+    "curated_mappings.json": "e93b86277d628765b4a3afd55220cf9535bdbb5cca9a87b145b2593d54bd608f",
+    "metadata.json": "b4deb23d50755ca5fd11bb9972414e4d9812b5ee36cff4a16668502c30aa4b71",
+    "rules.json": "90a255b552f86a5a12d5f1651213d85e903573d3b32147a9a987adabd3f26138",
+    "vocabulary.txt": "31a2d2af1e0bff834778bffbdd297ad416ee6770056c1a992dc942b57f31b58c"
+  },
+  "candidate_extra_resource_sha256": {},
+  "rows_changed_by_normalizer": {
+    "baseline": 1,
+    "candidate": 1
+  },
+  "prepared_output": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\normalizer_tuning\\colab_dev_eval_bundle\\work\\reviewer_candidate_smoke.parquet",
+  "prepared_output_sha256": "93b6f2b28b6ee623bc7d7b3331c7eb60985f4a4b68253d820a88cf7ed864ec55"
+}

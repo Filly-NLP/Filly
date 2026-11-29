@@ -1,0 +1,55 @@
+{
+  "version": "EnglishFixed-v1",
+  "generated_after": "workbook export and final package build",
+  "artifacts": {
+    "FILLY_Human_Validation_v5_1000_EnglishFixed.xlsx": "1257d2a48117d06e94ba1762a0b042123fde607e4b192b0b06fffc0bdefe3238",
+    "FILLY_Human_Validation_v5_1000_EnglishFixed.xlsx.inspect.ndjson": "272a2d863fb0e80db13b9220ace3c8d6310c8c31de82f22a80e4f05429e742d6",
+    "FILLY_Human_Validation_v5_1000_EnglishFixed_Audit.parquet": "62bc8de34099d4b0268eebb446a507f9f4be889f9f46a4b20140d47795ce3fe9",
+    "FILLY_Human_Validation_v5_1000_EnglishFixed_Audit.csv": "c04942203a638086b0c46e27ca9ed2ea692e757676f050a0fd3a2821dc26eb33",
+    "FILLY_Human_Validation_v5_1000_EnglishFixed_English_Audit.csv": "36bdb8387f22b92a3f2ec75c5169a58a7ca0057820a75b42d03e3437eb446361",
+    "FILLY_Human_Validation_Exclusions_EnglishFixed.csv": "03867fbed70b2348f1d8da44b4d5dcb1404a9165043e56a2801647aaefce3e50",
+    "FILLY_Human_Validation_v5_1000_English_Replacements.csv": "251fcbfef506d7c499346e73c629b06ef8c6de1c5b0e7c74c10c4509f4350246",
+    "FILLY_Human_Validation_v5_1000_EnglishFixed_Duplicate_Screen.csv": "74be31567cc550f79ad3b88f85e9dfa5c0bbf093e00deb38f1e9db7a22e9fbf9",
+    "FILLY_Human_Validation_v5_1000_EnglishFixed_Distribution.json": "15956b1030291075c53b46b8ab48b22fd00ca3a495d1122942be843685e3f1be",
+    "FILLY_Human_Validation_v5_1000_EnglishFixed_Tag_Distribution.csv": "bfe564eae4f8fca45bee962726bc9ec7515fd83ba4e831004236750e11222835",
+    "FILLY_Human_Validation_v5_1000_EnglishFixed_Tag_Noise_Crosstab.csv": "13a5595faa6ffe04f8a70c1f6414b982839981e43a61b5f28cca73d48ec9ea81",
+    "FILLY_Human_Validation_v5_1000_EnglishFixed_Family_Distribution.csv": "eb34b8319ec83dd2f564fe57d8d346f1857428f1544c5008fddb96b7110c8603",
+    "FILLY_Human_Validation_v5_1000_EnglishFixed_Sample_IDs.json": "bea1124b67fcaa4bd3e9892a2498c2b7519d8611470be9dc8e9f90f8dcd4b132",
+    "FILLY_Human_Validation_v5_1000_EnglishFixed_Workbook_Input.json": "f53089d30d436626f800baa896d40d88af3529a72cf15e47bc96a7c2d4cb55d7",
+    "FILLY_Human_Validation_v5_1000_English_Replacement_Metadata.csv": "708d088e6d10af05fc168d459db84a81243a9a61a5ff216c0f3bc7b2c15d2bd4",
+    "FILLY_Human_Validation_v5_1000_EnglishFixed_REVIEW_HISTORY.md": "2de00fa23783405290a8b770466becbd4aa9a7fe252ae0ef924b30c737479a81",
+    "build_english_fixed_package.py": "6b5edc4360482dc8656da35bf82ed4000ac9e39c3192549cdd9cf05c59cf7650",
+    "build_corrected_english_audit.py": "715db79085ceb8c1a23ceb22948f4bbb77386e371341d90fe69e482894486bca",
+    "INDEPENDENT_ENGLISH_AUDIT_ENGLISHFIXED_20261126.csv": "a52e971c18ab390859148f3cdfb2b37953ecf06e2888946188a82e90e55f3cba",
+    "INDEPENDENT_ENGLISH_AUDIT_ENGLISHFIXED_ADDENDUM_20261126.md": "2058d89fda87af03e2412085d2ad2afe2281e9f76bf2c628add36891c4400e98",
+    "FILLY_Human_Validation_v5_1000_EnglishFixed_Independent_Review_20261126.md": "e099575af5e93652fd2ab7bc6ea4aebf66e13f661ae5bfe1e6317da07303f7a9",
+    "finalize_english_fixed_manifest.py": "907457694593c2ef8a41fec1790cae3d133f4995228301b1ecd560714ee00534",
+    "build_human_validation_workbook.mjs": "13de1d3ce2feeaafe98f331ffac95559abb22d76905813055c0cc4e6711e1857",
+    "FILLY_Human_Validation_EnglishFixed_Final_Adversarial_Review.md": "14aa28c43919d24b138f054f780075615d1ec723c92a7c29d7c9cfe633eb0a38"
+  },
+  "manifest": {
+    "FILLY_Human_Validation_v5_1000_EnglishFixed_Manifest.json": "d1c48c987bc5f7b29cd4f894a191cfffec267d6f21a002a638f387eaf9e8c831"
+  },
+  "original_artifacts": {
+    "FILLY_Human_Validation_v5_1000.xlsx": "32200907035b037df6fa6e990686280301d51a95900c06120fc764cf1f4b387e",
+    "FILLY_Human_Validation_v5_1000_Audit.parquet": "4d783cc806a4354c6ff0354cc923bd93f6a47f3a87e432732be00d460666bbe7",
+    "FILLY_Human_Validation_Exclusions.csv": "aa231db40ac5f6e7134b9141864251a526c26f2e2792a3360854b9b150285479"
+  },
+  "source_artifacts": {
+    "FILLY_Human_Validation_v5_1000_Manifest.json": "8e0c52569c58ea7c46930596cf7d8405381c13f82f73e675f7f6dd47e01cd9e0",
+    "FILLY_Human_Validation_v5_1000_Audit.csv": "33f2ddd05bcaee6da1da7154efd48f66497514294cbd6b7e7d5cb79b30986c28",
+    "FILLY_Human_Validation_v5_1000_Distribution.json": "0d912631f0ff6a6f976428099da36afe91607c8f94407bba13dd2c6bb3b6cfbe",
+    "FILLY_Human_Validation_v5_1000_Tag_Distribution.csv": "f136d3b56ed172a664f9cad434f3f04f555bbf79ef63cf35d10afb255c7f4964",
+    "FILLY_Human_Validation_v5_1000_Tag_Noise_Crosstab.csv": "13a5595faa6ffe04f8a70c1f6414b982839981e43a61b5f28cca73d48ec9ea81",
+    "FILLY_Human_Validation_v5_1000_Family_Distribution.csv": "eb34b8319ec83dd2f564fe57d8d346f1857428f1544c5008fddb96b7110c8603",
+    "FILLY_Human_Validation_v5_1000_Sample_IDs.json": "032d68c94b0c7d3a1683c997be7c965516db9dbdc2480fab78003149964985f4",
+    "FILLY_Human_Validation_v5_1000_Artifact_Hashes.json": "2b01095090d15b184d78fcb7a03c0486303c20b60c27a4ee880577a0eae3f13a",
+    "ANTIGRAVITY_HUMAN_VALIDATION_ENGLISH_AUDIT.csv": "e8185db1660b144bca8e065ee562bcfa2d984e54e6e4a99597bdeb63412a9c8e",
+    "ANTIGRAVITY_HUMAN_VALIDATION_FINAL_REVIEW.md": "f3407f60e720de3a308f2d2d43bdeec25b5f660aab11829a24eff4208108e22f",
+    "build_human_validation_sample.py": "b6631502caea87aad647f3fad40332649e03e88805d5ff838e210397385cb58a"
+  },
+  "historical_english_audit_artifacts": {
+    "INDEPENDENT_ENGLISH_AUDIT_FINAL_20261126.csv": "45669dcf31558c05a0d74d0ccaba6c98b377460c1d0193bf9a08fbaf4570e118",
+    "INDEPENDENT_ENGLISH_AUDIT_REVIEW_20261126.md": "282cf0e1f33ab5ed4f4774ebe737a82a18328666e8bf65f887df622f2a815bc1"
+  }
+}

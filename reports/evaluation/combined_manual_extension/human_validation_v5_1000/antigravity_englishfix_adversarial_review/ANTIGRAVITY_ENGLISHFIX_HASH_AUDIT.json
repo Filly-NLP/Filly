@@ -1,0 +1,58 @@
+{
+  "expected_six_hashes": {
+    "FILLY_Human_Validation_v5_1000.xlsx": {
+      "expected": "32200907035b037df6fa6e990686280301d51a95900c06120fc764cf1f4b387e",
+      "actual": "32200907035b037df6fa6e990686280301d51a95900c06120fc764cf1f4b387e",
+      "match": true
+    },
+    "FILLY_Human_Validation_v5_1000_EnglishFixed.xlsx": {
+      "expected": "1257d2a48117d06e94ba1762a0b042123fde607e4b192b0b06fffc0bdefe3238",
+      "actual": "1257d2a48117d06e94ba1762a0b042123fde607e4b192b0b06fffc0bdefe3238",
+      "match": true
+    },
+    "FILLY_Human_Validation_v5_1000_EnglishFixed_Audit.parquet": {
+      "expected": "62bc8de34099d4b0268eebb446a507f9f4be889f9f46a4b20140d47795ce3fe9",
+      "actual": "62bc8de34099d4b0268eebb446a507f9f4be889f9f46a4b20140d47795ce3fe9",
+      "match": true
+    },
+    "FILLY_Human_Validation_v5_1000_EnglishFixed_Manifest.json": {
+      "expected": "d1c48c987bc5f7b29cd4f894a191cfffec267d6f21a002a638f387eaf9e8c831",
+      "actual": "d1c48c987bc5f7b29cd4f894a191cfffec267d6f21a002a638f387eaf9e8c831",
+      "match": true
+    },
+    "FILLY_Human_Validation_Exclusions_EnglishFixed.csv": {
+      "expected": "03867fbed70b2348f1d8da44b4d5dcb1404a9165043e56a2801647aaefce3e50",
+      "actual": "03867fbed70b2348f1d8da44b4d5dcb1404a9165043e56a2801647aaefce3e50",
+      "match": true
+    },
+    "FILLY_Human_Validation_v5_1000_English_Replacements.csv": {
+      "expected": "251fcbfef506d7c499346e73c629b06ef8c6de1c5b0e7c74c10c4509f4350246",
+      "actual": "251fcbfef506d7c499346e73c629b06ef8c6de1c5b0e7c74c10c4509f4350246",
+      "match": true
+    }
+  },
+  "all_six_hashes_match": true,
+  "supporting_repaired_hashes": {
+    "INDEPENDENT_ENGLISH_AUDIT_ENGLISHFIXED_20261126.csv": "a52e971c18ab390859148f3cdfb2b37953ecf06e2888946188a82e90e55f3cba",
+    "FILLY_Human_Validation_v5_1000_EnglishFixed_Distribution.json": "15956b1030291075c53b46b8ab48b22fd00ca3a495d1122942be843685e3f1be",
+    "FILLY_Human_Validation_v5_1000_EnglishFixed_Tag_Distribution.csv": "bfe564eae4f8fca45bee962726bc9ec7515fd83ba4e831004236750e11222835",
+    "FILLY_Human_Validation_v5_1000_EnglishFixed_Tag_Noise_Crosstab.csv": "13a5595faa6ffe04f8a70c1f6414b982839981e43a61b5f28cca73d48ec9ea81",
+    "FILLY_Human_Validation_v5_1000_EnglishFixed_Family_Distribution.csv": "eb34b8319ec83dd2f564fe57d8d346f1857428f1544c5008fddb96b7110c8603",
+    "FILLY_Human_Validation_v5_1000_EnglishFixed_Sample_IDs.json": "bea1124b67fcaa4bd3e9892a2498c2b7519d8611470be9dc8e9f90f8dcd4b132",
+    "FILLY_Human_Validation_v5_1000_EnglishFixed_Duplicate_Screen.csv": "74be31567cc550f79ad3b88f85e9dfa5c0bbf093e00deb38f1e9db7a22e9fbf9"
+  },
+  "frozen_source_hashes": {
+    "gold": "fd3f72cb8bec6c4b05aa190ff9d548165bface1714051af6493150aaf8166176",
+    "joined_predictions": "e1ded04c8aecb269a9013962b5531ed09621182cc64a35776811d8e9367c65bd",
+    "manual_corrected_reference_alignment": "9a9b4d699a9a19305699c75473aad2d557ff24cfe5fe6fdfcabe3a35964852f7",
+    "registered_tag_ontology": "ed74685cfaa1f9dc52a111ca125e547c37edbb164c9812034138a80d1c414bcf",
+    "prediction": "8a6b70923f63c581cc0c547eddd1f9757a334073763a51b5dfaa4404a7d07b77"
+  },
+  "frozen_source_matches_manifest": {
+    "gold": true,
+    "joined_predictions": true,
+    "manual_corrected_reference_alignment": true,
+    "registered_tag_ontology": true,
+    "prediction": true
+  }
+}

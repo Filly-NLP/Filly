@@ -1,0 +1,6 @@
+candidate_name,dld_margin_bucket,attempts,sentence_unchanged,sentence_improved,accepted_anchor_changes,sentence_deteriorated
+candidate_anchor_short_lt5_ed1,0,4600,1068,2816,1143,716
+candidate_anchor_short_lt5_ed1,1,4491,1088,2483,2115,920
+candidate_anchor_short_lt5_ed1,2,2019,462,1143,695,414
+candidate_anchor_short_lt5_ed1,3+,755,199,397,509,159
+candidate_anchor_short_lt5_ed1,no_runner_up,206480,42902,137955,1873,25623

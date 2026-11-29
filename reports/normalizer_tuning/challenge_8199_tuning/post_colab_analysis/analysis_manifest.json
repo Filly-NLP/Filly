@@ -1,0 +1,138 @@
+{
+  "status": "NORMALIZER_8199_POST_COLAB_ANALYSIS_READY",
+  "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+  "provenance_validation": "PASSED",
+  "analysis_scope": "preliminary synthetic tuning; not untouched final evaluation",
+  "test_v2_accessed": false,
+  "candidate_order": [
+    "candidate_current",
+    "candidate_short_lt3_ed1",
+    "candidate_short_gate",
+    "candidate_short_lt5_ed1"
+  ],
+  "candidate_support": 8199,
+  "total_candidate_rows": 32796,
+  "tag_method": "gold-tag incidence sentence exactness; multi-tag support overlaps; exact McNemar at support>=30; Holm within each pair family",
+  "tag_metric_limit": "no token-level per-tag P/R/F0.5; aligned predicted tag labels were not retained",
+  "scoring": "canonical common_source_scorer.py with pinned final_output_edit_counts scorer, source non_normalized_input, target grammar_target",
+  "canonical_reproduction_matches_downloaded_metrics_noise_and_selection": true,
+  "reproduction_command": "python reports/normalizer_tuning/challenge_8199_tuning/post_colab_analysis/analyze_post_colab.py",
+  "source_artifact_sha256": {
+    "download_zip": "32d6792da9b6f1deaf15f9ece1d15bb1d8f842b63776b94b0e79a881bbeae76a",
+    "candidate_inputs": "99a92c4a1199ed496cda7559c0e5f9adaaf2ac460cd576a9cf17d1bc26b147db",
+    "candidate_manifest": "e7772ba61032f5f29f4796b33672284afef00ac2e184f615c7e2861e9d090ca5",
+    "prepared_challenge": "29cfa780f3ae451ebc30181f2e1e116cea3d25780a857419094bc5a52f0aba3f",
+    "historical_inference": "1db04d7a21a4b745dcb19a94944d2a4efd91b64562347088cf08326f98be0c54",
+    "historical_manifest": "f37812a04c513d08d28b91d828018ad400a304a7051c03e8e5d41a708dc6cfe4",
+    "candidate_inference": "1ffbf51096560a36c79609bea65eac04bef8ed0719bd91b3421be438085bd42b",
+    "candidate_inference_manifest": "8228cec38c9314574f56b4a9ae4df4523a4b9fa2165caa19a0f7a67091bf4ac7",
+    "canonical_scorer": "02b635e185f2e757980b25a46f4b9fe9eb6c7ee2500040ce4dc098b9cd919c13",
+    "pinned_edit_metrics": "0359adb921904a355795702d9a2c74d8d7a1ca00582e644cd3bdb3982e46e8e4",
+    "tag_analyzer": "e5486bdbf46b1d40db74e5de7ce0eb0446c27a7bc9b281ac13a7b8f38261d415",
+    "downloaded_candidate_metrics": "4d3fefc205c788adc8a5d4e0aa3ad5c2766e0b0da5dce3818f0308b1b22d68e7",
+    "downloaded_noise_metrics": "e4be1447ef4a2b7cdb1daedbe651e2e3de7c3e1036da1b7c498da6852499688e",
+    "downloaded_candidate_selection": "0166cd376b65046235e7ef28e1f4acfb0db211159b869a27d1eb1d767c9bb571",
+    "downloaded_tuning_summary": "6f57f200731512e705803719e38ad14ad1701029655f62fc69982cf57b45bf07",
+    "local_candidate_pipeline_metrics": "4d3fefc205c788adc8a5d4e0aa3ad5c2766e0b0da5dce3818f0308b1b22d68e7",
+    "local_candidate_noise_metrics": "e4be1447ef4a2b7cdb1daedbe651e2e3de7c3e1036da1b7c498da6852499688e",
+    "local_candidate_selection": "0166cd376b65046235e7ef28e1f4acfb0db211159b869a27d1eb1d767c9bb571",
+    "local_candidate_bootstrap": "076393853c5aae5adc2160889e9967637052b1fa57797d5b9f5ed8ca2e3296ce",
+    "local_candidate_exact_stats": "41d8da80a6c1d1b1d1aea1ba95382d25e4b600f8fb0c21465b983099d101b46a"
+  },
+  "download_zip_path": "C:\\Users\\admin\\Downloads\\results-20261123T160636Z-1-001.zip",
+  "download_zip_bytes": 9785057,
+  "download_zip_members": [
+    {
+      "path": "results/tuning_run_manifest.json",
+      "bytes": 1002,
+      "sha256": "6522b0e5a9ffcdba0aa6e80219fcf0e3d90b050a45f62a0b65a15d63449fa901",
+      "extracted_path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\normalizer_tuning\\challenge_8199_tuning\\colab_results_analysis\\results\\tuning_run_manifest.json"
+    },
+    {
+      "path": "results/candidate_selection.json",
+      "bytes": 2906,
+      "sha256": "43e5e3144530012132bbcf77a8e60a490ed6ea3f21c1d03545831aab10c3a5ae",
+      "extracted_path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\normalizer_tuning\\challenge_8199_tuning\\colab_results_analysis\\results\\candidate_selection.json"
+    },
+    {
+      "path": "results/candidate_pipeline_metrics.csv",
+      "bytes": 2207,
+      "sha256": "4d3fefc205c788adc8a5d4e0aa3ad5c2766e0b0da5dce3818f0308b1b22d68e7",
+      "extracted_path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\normalizer_tuning\\challenge_8199_tuning\\colab_results_analysis\\results\\candidate_pipeline_metrics.csv"
+    },
+    {
+      "path": "results/normalizer_8199_tuning_summary.json",
+      "bytes": 19790,
+      "sha256": "6f57f200731512e705803719e38ad14ad1701029655f62fc69982cf57b45bf07",
+      "extracted_path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\normalizer_tuning\\challenge_8199_tuning\\colab_results_analysis\\results\\normalizer_8199_tuning_summary.json"
+    },
+    {
+      "path": "results/candidate_gec_inference_manifest.json",
+      "bytes": 2349,
+      "sha256": "8228cec38c9314574f56b4a9ae4df4523a4b9fa2165caa19a0f7a67091bf4ac7",
+      "extracted_path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\normalizer_tuning\\challenge_8199_tuning\\colab_results_analysis\\results\\candidate_gec_inference_manifest.json"
+    },
+    {
+      "path": "results/candidate_noise_type_metrics.csv",
+      "bytes": 3951,
+      "sha256": "e4be1447ef4a2b7cdb1daedbe651e2e3de7c3e1036da1b7c498da6852499688e",
+      "extracted_path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\normalizer_tuning\\challenge_8199_tuning\\colab_results_analysis\\results\\candidate_noise_type_metrics.csv"
+    },
+    {
+      "path": "results/normalizer_8199_tuning_summary.md",
+      "bytes": 4241,
+      "sha256": "52490703d707d2f5e15c35470d4b47a5a6846a4aa1ee27a379040f8ad4aa5a4f",
+      "extracted_path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\normalizer_tuning\\challenge_8199_tuning\\colab_results_analysis\\results\\normalizer_8199_tuning_summary.md"
+    },
+    {
+      "path": "results/candidate_selection.csv",
+      "bytes": 1451,
+      "sha256": "0166cd376b65046235e7ef28e1f4acfb0db211159b869a27d1eb1d767c9bb571",
+      "extracted_path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\normalizer_tuning\\challenge_8199_tuning\\colab_results_analysis\\results\\candidate_selection.csv"
+    },
+    {
+      "path": "results/tuning_exact_stats.json",
+      "bytes": 488,
+      "sha256": "66525c56fca96688d9e6ffd5c39c4bcbfe52c344852e575f1893c823e5d345c0",
+      "extracted_path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\normalizer_tuning\\challenge_8199_tuning\\colab_results_analysis\\results\\tuning_exact_stats.json"
+    },
+    {
+      "path": "results/tuning_bootstrap_results.json",
+      "bytes": 1207,
+      "sha256": "fcc1a2d2e30010e098ba29658e5008074caa1c9be8899b035af781b954770dcc",
+      "extracted_path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\normalizer_tuning\\challenge_8199_tuning\\colab_results_analysis\\results\\tuning_bootstrap_results.json"
+    },
+    {
+      "path": "results/candidate_gec_progress.jsonl",
+      "bytes": 2081230,
+      "sha256": "8513f037038f21645f131c9fb0f2d27dee49325979e0d08a6d2463402d73c82b",
+      "extracted_path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\normalizer_tuning\\challenge_8199_tuning\\colab_results_analysis\\results\\candidate_gec_progress.jsonl"
+    },
+    {
+      "path": "results/candidate_gec_outputs.parquet",
+      "bytes": 9527363,
+      "sha256": "1ffbf51096560a36c79609bea65eac04bef8ed0719bd91b3421be438085bd42b",
+      "extracted_path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\normalizer_tuning\\challenge_8199_tuning\\colab_results_analysis\\results\\candidate_gec_outputs.parquet"
+    }
+  ],
+  "output_artifact_sha256": {
+    "analyze_post_colab.py": "e58bef6726ea751d605b97fe1dc953b333530c52c00fa48c40f0928ec01bc21c",
+    "analyze_winner_blocked_transformations.py": "e2dd1cb0812489ad9d74de67ea07ecf0214374224c6c3d2d912054a801a64187",
+    "blocked_transformation_comparison.csv": "592d6a88f75764af82ddf1733f6c62cfdf65889cfbd48f49f90ef2b0d8a287ff",
+    "blocked_transformation_diagnostics.json": "22b15d154dd362ce1ba3f782a329242ca1167549f62402078d3e81443f62bd26",
+    "candidate_comparison.csv": "dc23d93a35b0a00210eec81ad3caac6b778e3ae5d133d9e03801e0efe2286707",
+    "candidate_comparison.md": "1049c6f19c673ecd4f905f888e9b74647bcb89669e8f063addde8519651f9470",
+    "current_winner_sentence_deltas.csv": "980e2d69df1b0b063d6c08132a7bb3f5eea1f50a297a172a436495498da2ee3a",
+    "fp_tp_tradeoff.csv": "1d5b0fcb169ed0d3a85a0cefe9dd33ceb4efe0151350c7e543ae3bf79641cdf7",
+    "next_tuning_recommendation.md": "bb50d6e27300b860adfa11d7edd030fcbd9d36e2394d9b1ab6c6907f1d0efee4",
+    "noise_type_comparison.csv": "ad0886560a4eab6537cfdeae34e6e6b68c79573ad1ec5393ac02292b0c4addae",
+    "noise_type_comparison.md": "200ad5be15d017d3be2da203f1b0a34a714596668cdc219b500bfe9f8de2d695",
+    "per_tag_exact_comparison.csv": "cb7d462251099895ee8c964a2ca5e5f3aefc12fbec3aea3e6a08c95a2a12a85c",
+    "per_tag_exact_comparison.md": "16098eaee5785a452b75aebdeca7260bcaf635aa3088ed8364e51749bf000c1a",
+    "per_tag_exact_comparison_stats.csv": "4ed1a73849ec64ff1f9ab7bd907bf3e3bf6f09b31b912b6583e418598a0ca1b9",
+    "test_analyze_post_colab.py": "947923b23ab17bde289c1c631bb31caff047ed4b81c443f16ec317b129cdc1b0",
+    "winner_error_analysis.md": "357f33c0018fb59a0d38cd87f0c92ae5649ec587a643e2941391b41199d8ba25"
+  },
+  "analysis_script_sha256": "e58bef6726ea751d605b97fe1dc953b333530c52c00fa48c40f0928ec01bc21c",
+  "completed_utc": "2026-11-23T16:45:57.966553+00:00"
+}

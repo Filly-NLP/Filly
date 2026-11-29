@@ -1,0 +1,75 @@
+{
+  "budget_candidate_label": "CHALLENGE_STRUCTURE_AWARE_TUNING",
+  "candidate_a_exact_reproduction": {
+    "mismatches": 0,
+    "reference_artifact_sha256": "16a7bdd6bd4115d9301fafb30ff824fc1dad9ee3faddde6c1c764805cda7ba24",
+    "rows": 8199
+  },
+  "candidate_artifact_path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\normalizer_tuning\\one_shot_maximal_curated_sweep\\candidate_normalizer_inputs.parquet",
+  "candidate_artifact_rows": 32796,
+  "candidate_artifact_sha256": "26e84969817e16cb4bd71b95a9b21a8823ce2c0f66ad0f80b8f8e2ffbfb53bda",
+  "candidate_complexities": {
+    "candidate_A_reviewed_curated_strong": 0,
+    "candidate_B_strong_one_auto_per_sentence": 1,
+    "candidate_C_strong_maximal_curated": 2,
+    "candidate_D_maximal_curated_one_total_per_sentence": 3
+  },
+  "candidate_count": 4,
+  "candidate_model_input_field": "candidate_normalizer_output",
+  "candidate_names": [
+    "candidate_A_reviewed_curated_strong",
+    "candidate_B_strong_one_auto_per_sentence",
+    "candidate_C_strong_maximal_curated",
+    "candidate_D_maximal_curated_one_total_per_sentence"
+  ],
+  "candidate_order": [
+    "candidate_A_reviewed_curated_strong",
+    "candidate_B_strong_one_auto_per_sentence",
+    "candidate_C_strong_maximal_curated",
+    "candidate_D_maximal_curated_one_total_per_sentence"
+  ],
+  "candidate_output_sha256": "26e84969817e16cb4bd71b95a9b21a8823ce2c0f66ad0f80b8f8e2ffbfb53bda",
+  "candidate_targets_are_model_input": false,
+  "checkpoint_sha256": "90342b41f6971794baabfda31ffb5aea9f091f5c702b4f3de6c383eb257a4449",
+  "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+  "gec_inference_performed_locally": false,
+  "generator_script_sha256": "b607f70916de4ea2e1c21c746100f6014036d1465d33160ba91c33eb2635be47",
+  "input_challenge_sha256": "29cfa780f3ae451ebc30181f2e1e116cea3d25780a857419094bc5a52f0aba3f",
+  "input_prepared_challenge_sha256": "29cfa780f3ae451ebc30181f2e1e116cea3d25780a857419094bc5a52f0aba3f",
+  "maximal_mapping_label": "MAXIMAL_CURATED_TUNING_UPPER_BOUND",
+  "maximal_mapping_set_sha256": "90ca10d6420aa7d4dc0d155d70f6f25339b3c9691f4b9629765c84f3ba357bdb",
+  "normalized_reference_is_scoring_only": true,
+  "normalizer_invoked_in_colab": false,
+  "normalizer_source_sha256": "2c73a835e151eb7d62d8fc9ce562f57e0ed17ce24ec44eb6f91500d3c2e3a402",
+  "output_files": {
+    "candidate_normalizer_inputs.parquet": {
+      "rows": 32796,
+      "sha256": "26e84969817e16cb4bd71b95a9b21a8823ce2c0f66ad0f80b8f8e2ffbfb53bda"
+    },
+    "normalizer_only_diagnostics.json": {
+      "rows": null,
+      "sha256": "9359c39b2d3c6b4992469cf3f11ce9a87a7e83660bbb871087b4d8d71eb985a2"
+    },
+    "operation_count_diagnostics.csv": {
+      "rows": 23,
+      "sha256": "e7db537a3ba80d974438f5f254b23fe20769fbdb204c052edc5d03899f4110ac"
+    }
+  },
+  "reviewed_mapping_set_sha256": "2c38c349bec31b28c02fb5f544ac54dbb57c44cbe2b4bb61da42c984f5b26bcc",
+  "rows_per_candidate": 8199,
+  "sample_id_order_sha256": "7195292eede4be96a0463961bb904ceb47d0affe0afeb734fa873509443f7581",
+  "selection_algorithm": {
+    "B": "enumerate eligible automatic Strong corrections only; rank by best DLD ascending, no runner-up first then DLD margin descending, candidate count ascending, best rule weight descending, start/end offsets ascending, case-folded source/suggestion; keep one; curated mappings continue normally",
+    "D": "enumerate eligible curated and automatic Strong corrections; exact curated mapping first, then automatic confidence order defined for B, then stable source position; keep one total operation",
+    "gold_inputs_to_selector": [],
+    "runtime_selector_parameters": [
+      "raw_sentence_text",
+      "normalizer_resources",
+      "budget_kind"
+    ]
+  },
+  "selection_algorithm_frozen_before_stage3": true,
+  "source_dataset_sha256": "c9b984f0e986907a6dc0c993a75bc28a2f63238a18d2fcae68416ffc8330ce91",
+  "status": "LOCAL_CANDIDATE_INPUTS_FROZEN",
+  "test_v2_accessed": false
+}

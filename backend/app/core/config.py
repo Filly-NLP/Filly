@@ -1,6 +1,7 @@
 from pathlib import Path
+from typing import Literal
 
-from pydantic import Field
+from pydantic import Field, model_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
@@ -21,8 +22,12 @@ class Settings(BaseSettings):
 
     # NLP inference
     MAX_INPUT_LENGTH: int = Field(default=5000, ge=1, validation_alias="MAX_INPUT_LENGTH")
-    GECTOR_ITERATIONS: int = Field(default=5, ge=1, validation_alias="GECTOR_ITERATIONS")
+    GECTOR_ITERATIONS: int = Field(default=1, ge=1, validation_alias="GECTOR_ITERATIONS")
     DEVICE: str = Field(default="auto", validation_alias="DEVICE")
+    GECTOR_CHECKPOINT_PROFILE: Literal["legacy", "stage3_epoch2"] = Field(
+        default="stage3_epoch2",
+        validation_alias="GECTOR_CHECKPOINT_PROFILE",
+    )
     ROBERTA_MODEL: str = Field(
         default="jcblaise/roberta-tagalog-large",
         validation_alias="ROBERTA_MODEL",
@@ -44,10 +49,22 @@ class Settings(BaseSettings):
         ge=2,
         validation_alias="NORMALIZER_MINIMUM_TOKEN_LENGTH_FOR_DLD2",
     )
-    GECTOR_MODEL_PATH: Path = Field(
-        default=BASE_DIR.parent / "best.pt",
+    GECTOR_MODEL_PATH: Path | None = Field(
+        default=None,
         validation_alias="GECTOR_MODEL_PATH",
     )
+
+    @property
+    def resolved_gec_model_path(self) -> Path:
+        """Return the configured checkpoint path or a portable profile default."""
+        if self.GECTOR_MODEL_PATH is not None:
+            return self.GECTOR_MODEL_PATH.expanduser().resolve()
+        filename = (
+            "epoch_002.pt"
+            if self.GECTOR_CHECKPOINT_PROFILE == "stage3_epoch2"
+            else "best.pt"
+        )
+        return (self.BASE_DIR.parent / filename).resolve()
 
     model_config = SettingsConfigDict(
         env_prefix="FILLY_",

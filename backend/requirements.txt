@@ -11,7 +11,8 @@ python-docx>=1.1.2
 aiofiles>=24.1.0
 
 # ── Checkpoint-backed GEC inference ──
-# best.pt was trained with Transformers 5.16.1. PyTorch 2.6+ provides the
-# restricted weights-only unpickler used to read its NumPy RNG metadata safely.
+# Stage 3 inference was validated with Transformers 5.22.1. The legacy
+# checkpoint was also checked against 5.16.1 on 100 DEV inputs using the
+# verified pinned encoder snapshot. PyTorch 2.6+ supplies safe weight loading.
 torch>=2.6.0
-transformers==5.16.1
+transformers==5.22.1

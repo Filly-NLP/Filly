@@ -1,0 +1,28 @@
+{
+  "labeling": [
+    "PRELIMINARY",
+    "SYNTHETIC-ONLY"
+  ],
+  "dataset_rows": 8199,
+  "sample_ids_paired": true,
+  "metric_scorer": "filly_gec.evaluation.edit_metrics.final_output_edit_counts",
+  "normalization_comparison": "source=non_normalized_input,target=normalized_reference,prediction=normalizer_output",
+  "normalized_gec_comparison": "source=normalizer_output,target=grammar_target,prediction=normalized_gec_output",
+  "direct_gec_comparison": "source=non_normalized_input,target=grammar_target,prediction=non_normalized_gec_output",
+  "end_to_end": "source=non_normalized_input,target=grammar_target,prediction=normalized_gec_output",
+  "err_formula": "100*(errors_before-errors_after)/errors_before; errors after are remaining source-relative token edits from system output to target; NA when errors_before=0",
+  "f05_beta": 0.5,
+  "paired_ttest_unit": "per-sentence residual source-relative token edit counts; not per-sentence F0.5",
+  "bootstrap_permutation": {
+    "observed_difference_fraction": -0.018739213343725858,
+    "bootstrap_ci_low_fraction": -0.023619289969179724,
+    "bootstrap_ci_high_fraction": -0.013930500241920107,
+    "bootstrap_valid_replicates": 2000,
+    "replicates": 2000,
+    "paired_permutation_p_value": 0.0004997501249375312,
+    "seed": 20261119
+  },
+  "anova_unit": "per-sentence residual edit counts and paired residual-edit differences, supplementary; standard ANOVA assumptions are approximate for discrete edit counts",
+  "condition_swap_permutation_status": "Exploratory only; not primary inference because the two conditions have different source-relative gold edit baselines and exchangeability is not established.",
+  "primary_paired_sentence_test": "Two-sided exact McNemar test on paired final-sentence exact outcomes against the shared grammar_target."
+}

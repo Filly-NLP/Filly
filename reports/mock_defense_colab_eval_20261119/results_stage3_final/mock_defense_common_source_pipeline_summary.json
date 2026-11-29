@@ -1,0 +1,74 @@
+{
+  "status": "COMMON_SOURCE_SCORING_COMPLETE",
+  "evaluation_label": "PRELIMINARY_SYNTHETIC_ONLY",
+  "rows": 8199,
+  "source_field": "non_normalized_input",
+  "target_field": "grammar_target",
+  "branch_prediction_fields": {
+    "GEC-only": "non_normalized_gec_output",
+    "Normalizer→GEC": "normalized_gec_output"
+  },
+  "branch_metrics": {
+    "GEC-only": {
+      "tp": 6389,
+      "fp": 832,
+      "fn": 10120,
+      "e_before": 16509,
+      "e_after": 10244,
+      "precision": 0.8847805013156073,
+      "recall": 0.3870010297413532,
+      "f0_5": 0.7037428678430595,
+      "err": 37.94899751650615,
+      "support": 8199,
+      "sentence_exact_count": 0,
+      "sentence_exact_rate": 0.0
+    },
+    "Normalizer→GEC": {
+      "tp": 11615,
+      "fp": 7705,
+      "fn": 4894,
+      "e_before": 16509,
+      "e_after": 11244,
+      "precision": 0.6011904761904762,
+      "recall": 0.7035556363195833,
+      "f0_5": 0.6192090756911791,
+      "err": 31.891695438851535,
+      "support": 8199,
+      "sentence_exact_count": 2136,
+      "sentence_exact_rate": 0.2605195755579949
+    }
+  },
+  "final_outputs_differ_count": 6912,
+  "sentence_exact_contingency": {
+    "normalized_only_exact": 2136,
+    "gec_only_exact": 0,
+    "both_exact": 0,
+    "neither_exact": 6063,
+    "discordant_pairs": 2136,
+    "exact_mcnemar_p_two_sided": "1.99967426E-643"
+  },
+  "bootstrap_delta_ci": {
+    "precision": {
+      "low": -0.29164896318385336,
+      "high": -0.27484196551197737
+    },
+    "recall": {
+      "low": 0.3108669564666206,
+      "high": 0.3221881504478994
+    },
+    "f0_5": {
+      "low": -0.09104220954879155,
+      "high": -0.07712056883771778
+    },
+    "err": {
+      "low": -7.293621450485504,
+      "high": -4.751874349957425
+    },
+    "method": "paired, category-stratified percentile bootstrap; resample sample IDs within each of three fixed-size noise strata",
+    "replicates": 2000,
+    "seed": 20261123,
+    "delta_direction": "Normalizer→GEC minus GEC-only"
+  },
+  "f0_5_definition": "canonical project edit scorer, beta=0.5",
+  "err_definition": "100*(E_before-E_after)/E_before; both branches use the count of gold edits from non_normalized_input to grammar_target as E_before"
+}

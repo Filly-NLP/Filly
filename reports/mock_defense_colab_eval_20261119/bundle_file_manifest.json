@@ -1,0 +1,182 @@
+{
+  "bundle_files": [
+    {
+      "bytes": 350,
+      "path": "DEPENDENCIES.md",
+      "sha256": "9378e4091af3cb2a0937820cfcdd5e5bbeab52ae06c27effc9dad1ebc5fa7d9c"
+    },
+    {
+      "bytes": 5066,
+      "path": "README.md",
+      "sha256": "3ec08a58e7e69c129a4fe2bf17db432d3e6af4c36001219779ea41c7400f9bda"
+    },
+    {
+      "bytes": 2656,
+      "path": "implementation_provenance.json",
+      "sha256": "c956b74fc730ec161a03d7869c45a98e1b93b3f115e37258bbdcde12964ba100"
+    },
+    {
+      "bytes": 4445672,
+      "path": "input/normalizer_outputs.parquet",
+      "sha256": "29cfa780f3ae451ebc30181f2e1e116cea3d25780a857419094bc5a52f0aba3f"
+    },
+    {
+      "bytes": 1437,
+      "path": "lineage/resolved_config.json",
+      "sha256": "6fc8a8e0719e076284d0b494485680ff607805c028176aebc4e3bcc9ab3e843c"
+    },
+    {
+      "bytes": 35383,
+      "path": "lineage/run_manifest.json",
+      "sha256": "40f8f95918196c7eed4edfac149c9e67c0de8a850935a8afeed88624bd25b439"
+    },
+    {
+      "bytes": 15173,
+      "path": "lineage/stage2_dev_v2_selection_results.json",
+      "sha256": "64cc845cc219baa476f42597fbf976d6eb22a9bd54ba4d7fd0470f237e8e6e25"
+    },
+    {
+      "bytes": 15173,
+      "path": "lineage/stage2_selection_results.json",
+      "sha256": "64cc845cc219baa476f42597fbf976d6eb22a9bd54ba4d7fd0470f237e8e6e25"
+    },
+    {
+      "bytes": 6079,
+      "path": "model_and_dataset_manifest.json",
+      "sha256": "8330e19671cae45f8bf147ce5c9ddf3d0453e43aad2098db5cec653c88efc569"
+    },
+    {
+      "bytes": 0,
+      "path": "native/app/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "native/app/services/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 59057,
+      "path": "native/app/services/gec.py",
+      "sha256": "06cd25df396ea8cb6e39a9e9342c412f2f2b4b00bc28484a67e7f7533f242d83"
+    },
+    {
+      "bytes": 388,
+      "path": "native/app/services/gec_checkpoint/__init__.py",
+      "sha256": "d47a920fc39d84bc9163c1c2e1630c00802955befd018c3d8148c0ea9bf4b5bc"
+    },
+    {
+      "bytes": 3286,
+      "path": "native/app/services/gec_checkpoint/balarila_registry.py",
+      "sha256": "05d54c294376c278ec26aa036df0f2d4a6fad9f990d1ab4bf2bbd4bffb859590"
+    },
+    {
+      "bytes": 2780,
+      "path": "native/app/services/gec_checkpoint/losses.py",
+      "sha256": "416d7f6efb12b356585fd2b4e317f8bb89b0b0da70f2be6eadda4179c849951f"
+    },
+    {
+      "bytes": 5692,
+      "path": "native/app/services/gec_checkpoint/model.py",
+      "sha256": "d074fc4208142dc7aa1f4c7b7c198cc7c33d49c998b006a28f0ceae18eab0f42"
+    },
+    {
+      "bytes": 6401,
+      "path": "native/app/services/gec_checkpoint/predictor.py",
+      "sha256": "c3872636118bd9444a062df0fe1e70cdeaef9a5435135719346f32578ad61cd3"
+    },
+    {
+      "bytes": 5926,
+      "path": "native/app/services/gec_checkpoint/segmentation.py",
+      "sha256": "bfb2768b0cb139bdeafefa8a53950353303d563a405f452e5cbc9dff71d30011"
+    },
+    {
+      "bytes": 4751,
+      "path": "native/app/services/gec_checkpoint/tokenizer.py",
+      "sha256": "01d3acce69397dfe5753f9151631f73f1447caaf8a05d17ddfdc29bf6f6ec0c9"
+    },
+    {
+      "bytes": 23885,
+      "path": "native/app/services/gec_checkpoint/transforms.py",
+      "sha256": "d016880ca5f179618cfb00277647537c8d7c35cae1f4d178f48d16d23dc76fcd"
+    },
+    {
+      "bytes": 2080,
+      "path": "normalizer_provenance.json",
+      "sha256": "7c10a2faf5cbcab19d3f3744afa9ec458981245be5b854a4183cb0e9653f1ed6"
+    },
+    {
+      "bytes": 766,
+      "path": "normalizer_replay_verification.json",
+      "sha256": "6dddb9635aa6bc2c40e104ee4cd1ed8df24c4b85e6d256dce02fd054abb2c73b"
+    },
+    {
+      "bytes": 58,
+      "path": "requirements.txt",
+      "sha256": "fe66b77b70d8fdf718bee7b8bff34ec076b7121ba40946d3c3cdaf6c0ce3b560"
+    },
+    {
+      "bytes": 24364,
+      "path": "runner.py",
+      "sha256": "6e02a912f6f55d492cbc6c5b403ecea4020ef94c2f812e0f2a9df2824f9c9044"
+    },
+    {
+      "bytes": 1473,
+      "path": "tests/test_bundle_nonmodel.py",
+      "sha256": "19056091b8393236e6a7e71a257677e81bab2904538c007130bc8afe1b8c4628"
+    },
+    {
+      "bytes": 7008,
+      "path": "tests/test_encoder_revision.py",
+      "sha256": "f731f8224f12b79db8bf7efbe8c9ec4eac2e96881f23371d0e823f906e4fc17d"
+    },
+    {
+      "bytes": 16508,
+      "path": "tests/test_stage3_contract.py",
+      "sha256": "4fb4b2682e16438bb289cfbf52de666a49a30907687337f852cdb639af42ba8f"
+    },
+    {
+      "bytes": 689,
+      "path": "tokenizer_reference/asset_sha256.json",
+      "sha256": "880430de8db2a00b899ddb569370b5792834684f64d41987428a0b09c82f3bde"
+    },
+    {
+      "bytes": 717,
+      "path": "tokenizer_reference/config.json",
+      "sha256": "a42c8a4bb706380fbedcf43011ec251b7a58c8813a253b82519ddc1dba2ca9c8"
+    },
+    {
+      "bytes": 271924,
+      "path": "tokenizer_reference/merges.txt",
+      "sha256": "59c36608e829462775c973a147031e06fa114e7e770d13aec29b5e5bd9d24941"
+    },
+    {
+      "bytes": 772,
+      "path": "tokenizer_reference/special_tokens_map.json",
+      "sha256": "c611b1f7d416eb001ee4f293d903ea8c88e703463f1d403f1866a0352743fd00"
+    },
+    {
+      "bytes": 804178,
+      "path": "tokenizer_reference/tokenizer.json",
+      "sha256": "cabd3923e6ea36f893a795cb969cf8b5ea46a8dde52f3a18732353fb88c22b73"
+    },
+    {
+      "bytes": 1109,
+      "path": "tokenizer_reference/tokenizer_config.json",
+      "sha256": "ce9d55aa41f019c341fa67a0135192816078cea8c1559e80d6037095bf9f3cad"
+    },
+    {
+      "bytes": 471748,
+      "path": "tokenizer_reference/vocab.json",
+      "sha256": "1f0873d47572ac985178c802762781b0f602e55e66a5dfd32e852d8599a3438a"
+    }
+  ],
+  "checkpoint_sha256_expected": "90342b41f6971794baabfda31ffb5aea9f091f5c702b4f3de6c383eb257a4449",
+  "companion_notebook": "FILLY_PRELIMINARY_SYNTHETIC_GPU_EVALUATION.ipynb",
+  "contains_external_checkpoint": false,
+  "encoder_asset_manifest_path": "tokenizer_reference/asset_sha256.json",
+  "encoder_asset_manifest_sha256": "880430de8db2a00b899ddb569370b5792834684f64d41987428a0b09c82f3bde",
+  "runtime_model_id": "jcblaise/roberta-tagalog-large",
+  "runtime_model_revision": "acb6b204dfb1afdd7476eae5da234cbcf8899846",
+  "whole_zip_sha256_pinned_by_companion_notebook": true
+}

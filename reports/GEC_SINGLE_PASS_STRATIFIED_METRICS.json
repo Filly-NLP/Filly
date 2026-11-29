@@ -1,0 +1,116 @@
+{
+  "scope": "STRATIFIED_DIAGNOSTIC_SCORE",
+  "stratified": {
+    "tp": 3055,
+    "fp": 376,
+    "fn": 675,
+    "precision": 0.8904109589041096,
+    "recall": 0.8190348525469169,
+    "f0_5": 0.8751575570069898
+  },
+  "population_weighted": {
+    "tp": 102953.99333333258,
+    "fp": 11387.420000000026,
+    "fn": 22119.806666666776,
+    "precision": 0.9004086125225427,
+    "recall": 0.8231459612911186,
+    "f0_5": 0.8838171310693479
+  },
+  "raw_argmax_head_stratified": {
+    "tp": 3119,
+    "fp": 451,
+    "fn": 611,
+    "precision": 0.8736694677871149,
+    "recall": 0.8361930294906166,
+    "f0_5": 0.865907828983898
+  },
+  "raw_argmax_head_population_weighted": {
+    "tp": 105309.89999999899,
+    "fp": 13331.813333333415,
+    "fn": 19763.90000000012,
+    "precision": 0.8876296290843615,
+    "recall": 0.841982093771835,
+    "f0_5": 0.8781084088828384
+  },
+  "errorful_stratified": {
+    "tp": 3055,
+    "fp": 300,
+    "fn": 675,
+    "precision": 0.910581222056632,
+    "recall": 0.8190348525469169,
+    "f0_5": 0.89067055393586
+  },
+  "errorful_population_weighted": {
+    "tp": 102953.99333333258,
+    "fp": 10095.420000000026,
+    "fn": 22119.806666666776,
+    "precision": 0.910699050067309,
+    "recall": 0.8231459612911186,
+    "f0_5": 0.8917294692024602
+  },
+  "raw_argmax_head_errorful_population_weighted": {
+    "tp": 105309.89999999899,
+    "fp": 11495.813333333415,
+    "fn": 19763.90000000012,
+    "precision": 0.9015817548194117,
+    "recall": 0.841982093771835,
+    "f0_5": 0.8889962437516374
+  },
+  "sentence_exact_match": 0.8551087165672503,
+  "sentence_exact_match_count": 4444,
+  "population_weighted_sentence_exact_match": 0.8417760444444444,
+  "identity": {
+    "N": 1500,
+    "preserved": 1424,
+    "preservation_rate": 0.9493333333333334,
+    "false_edit_rate": 0.05066666666666664,
+    "unnecessary_change_rate": 0.050666666666666665,
+    "output_error_rate": 0.0,
+    "output_errors": 0,
+    "average_unwanted_edits": 0.050666666666666665,
+    "unwanted_label_edits": 76
+  },
+  "output_errors": 0,
+  "authoritative_text_valid_outputs": {
+    "sentence_exact_match": 0.8551087165672503,
+    "sentence_count": 5197,
+    "identity_preservation_rate": 0.9493333333333334,
+    "identity_false_edit_rate": 0.05066666666666664,
+    "identity_sentence_count": 1500
+  },
+  "population_weight_sum": 150000.0,
+  "dev_raw_f0_5": 0.83881,
+  "weighted_decoded_vs_dev_difference": 0.04500713106934795,
+  "weighted_raw_head_vs_dev_difference": 0.03929840888283842,
+  "gold_oov_edit_count": 8,
+  "gold_oov_labels": {
+    "$TRANSFORM_VERB_BASE@ipon": 1,
+    "$TRANSFORM_VERB_CONTACT@maghihigpit": 1,
+    "$TRANSFORM_VERB_INCACT@nag-oorder": 1,
+    "$REPLACE_Ang%20palitada": 1,
+    "$REPLACE_ang%20komento": 1,
+    "$REPLACE_Ang%20co-star": 1,
+    "$REPLACE_Upang%20matugunan": 1,
+    "$REPLACE_At%20sana": 1
+  },
+  "successful_output_rows": 5197,
+  "successful_output_population_weight": 150000.0,
+  "successful_output_population_fraction": 1.0,
+  "output_edit_stratified": {
+    "tp": 3140,
+    "fp": 367,
+    "fn": 668,
+    "precision": 0.8953521528371827,
+    "recall": 0.8245798319327731,
+    "f0_5": 0.880242206772819
+  },
+  "output_edit_population_weighted": {
+    "tp": 104834.97999999914,
+    "fp": 10823.806666666685,
+    "fn": 21557.820000000127,
+    "precision": 0.9064160451737971,
+    "recall": 0.829437911020246,
+    "f0_5": 0.8898981838914887
+  },
+  "output_edit_scored_N": 5197
+}

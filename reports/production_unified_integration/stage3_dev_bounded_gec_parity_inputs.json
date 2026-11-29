@@ -1,0 +1,122 @@
+{
+  "examples": [
+    {
+      "is_errorful_source_stratum": true,
+      "normalization_operation": null,
+      "normalized_text": "Naikuwento rin niya na apat na taon din daw daw silang sumubok na bumuo ng isa pang anak at ngayon ay excited na silang makita ang bagong miyembro ng kanilang pamilya.",
+      "pair_id": "8499facf827eb8760aafc1c64c4ea9bb",
+      "raw_text": "Naikuwento rin niya na apat na taon din daw daw silang sumubok na bumuo ng isa pang anak at ngayon ay excited na silang makita ang bagong miyembro ng kanilang pamilya."
+    },
+    {
+      "is_errorful_source_stratum": true,
+      "normalization_operation": null,
+      "normalized_text": "Ano lamang kami, anong tawag dito",
+      "pair_id": "d80368afa0a2a6cb75f86c3fceca8420",
+      "raw_text": "Ano lamang kami, anong tawag dito"
+    },
+    {
+      "is_errorful_source_stratum": true,
+      "normalization_operation": null,
+      "normalized_text": "Iyong nakuha sila from production.",
+      "pair_id": "d8bb1961cf6b70e29c5757b5f68e71c6",
+      "raw_text": "Iyong nakuha sila from production."
+    },
+    {
+      "is_errorful_source_stratum": true,
+      "normalization_operation": null,
+      "normalized_text": "Hindi ba bakit nandiyan pa rin",
+      "pair_id": "ee398fb0b9056468f422707ecadfb74a",
+      "raw_text": "Hindi ba bakit nandiyan pa rin"
+    },
+    {
+      "is_errorful_source_stratum": true,
+      "normalization_operation": null,
+      "normalized_text": "NAKAKATAKOT magkasunog sa bahay, kaya naman may ilang fire safety tips ang BANDERA para maiwasang mangyari ito",
+      "pair_id": "fa55da117a1d98917a88ed51a668de6a",
+      "raw_text": "NAKAKATAKOT magkasunog sa bahay, kaya naman may ilang fire safety tips ang BANDERA para maiwasang mangyari ito"
+    },
+    {
+      "is_errorful_source_stratum": false,
+      "normalization_operation": null,
+      "normalized_text": "Ayon sa report ng TV Patrol kagabi, August 8, ito ‘yung mga kuha bago at pagkatapos mangyari ang umano’y sexual abuse ng dalawang GMA independent contractors kay Sandro.",
+      "pair_id": "39085fadb8693a4ddc03575c12451641",
+      "raw_text": "Ayon sa report ng TV Patrol kagabi, August 8, ito ‘yung mga kuha bago at pagkatapos mangyari ang umano’y sexual abuse ng dalawang GMA independent contractors kay Sandro."
+    },
+    {
+      "is_errorful_source_stratum": false,
+      "normalization_operation": null,
+      "normalized_text": "Marami ang nasasarapan sa plain version ng silvanas pero mas naaadik ang nakakatikim nito kapag nilagyan na ng iba’t ibang flavor like mango, mocha, chocolate at strawberry.",
+      "pair_id": "01d16ab23242bc75e92e82c151ff4b26",
+      "raw_text": "Marami ang nasasarapan sa plain version ng silvanas pero mas naaadik ang nakakatikim nito kapag nilagyan na ng iba’t ibang flavor like mango, mocha, chocolate at strawberry."
+    },
+    {
+      "is_errorful_source_stratum": false,
+      "normalization_operation": {
+        "blocks_overlaps": false,
+        "candidate_id": "auto_ngram:0bbc091a1ed75187",
+        "confidence": {
+          "best_dld": 2,
+          "best_rule_weight": 0.22727272727272727,
+          "candidate_count": 3,
+          "margin": 7
+        },
+        "decision_reason": "accepted",
+        "eligible": true,
+        "end": 19,
+        "kind": "AUTO_NGRAM",
+        "no_op": false,
+        "provenance": "AUTO_NGRAM",
+        "replacement": "panigurado",
+        "rule_category": null,
+        "rule_id": null,
+        "selectable": true,
+        "selection_key": [
+          2,
+          -7.0,
+          3,
+          -0.22727272727272727,
+          7,
+          19,
+          "paniguradong",
+          "panigurado"
+        ],
+        "selection_priority": 1,
+        "source": "paniguradong",
+        "source_ids": [],
+        "start": 7,
+        "status": "SELECTED",
+        "suppressed_by": [],
+        "suppression_reason": null
+      },
+      "normalized_text": "Aniya, panigurado hindi niya masu-survive ang mga unang taon ng pagiging ama kung hindi dahilI kay Jaclyn.",
+      "pair_id": "b0bb9f9d9afa6ccdb1d6d8a2956839a2",
+      "raw_text": "Aniya, paniguradong hindi niya masu-survive ang mga unang taon ng pagiging ama kung hindi dahilI kay Jaclyn."
+    },
+    {
+      "is_errorful_source_stratum": false,
+      "normalization_operation": null,
+      "normalized_text": "Noon lang nakaraang buwan, inihain ni De Lima ang Senate Resolution No. 694 at hinihimok niya ang gobyerno na gawin ang lahat ng legal at diplomatikong hakbang para maipaglaban ang teritoryo ng Pilipinas.",
+      "pair_id": "8213efaafc3f29b6a9093f5874df4bcd",
+      "raw_text": "Noon lang nakaraang buwan, inihain ni De Lima ang Senate Resolution No. 694 at hinihimok niya ang gobyerno na gawin ang lahat ng legal at diplomatikong hakbang para maipaglaban ang teritoryo ng Pilipinas."
+    },
+    {
+      "is_errorful_source_stratum": false,
+      "normalization_operation": null,
+      "normalized_text": "Yan ang ipinagdiinan ng Kapamilya hunk actor sa pagse-celebrate niya ng kanyang 31st birthday kahapon, March 24.",
+      "pair_id": "67ad4d3735ddd5bed7477b86539f9b71",
+      "raw_text": "Yan ang ipinagdiinan ng Kapamilya hunk actor sa pagse-celebrate niya ng kanyang 31st birthday kahapon, March 24."
+    }
+  ],
+  "normalizer": "production UnifiedFilipinoNormalizer Candidate D opt-in factory",
+  "selection": "five SHA-256-ranked pair_id rows per is_errorful source stratum, raw text <=250 characters",
+  "source_columns_read": [
+    "pair_id",
+    "source_text",
+    "is_errorful"
+  ],
+  "source_dataset_path": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Grammar-Error-Correction\\training_bundles\\stage3_train_v2_20261119\\data\\dev\\dataset2_stage3_dev_v2.parquet",
+  "source_dataset_sha256": "f35e1a8bbcd5f6c83975ce522a641925f7b56b17b0461806a76043752326449a",
+  "source_rows": 50400,
+  "status": "SOURCE_ONLY_STAGE3_DEV_PARITY_INPUTS_PREPARED",
+  "test_v2_accessed": false
+}

@@ -1,0 +1,19 @@
+{
+  "bundle_sha256": "340809dee8c6661cf3b65b8b3ccdc6de59ef0506b35648c6faabf01798bb69ce",
+  "bundle_zip": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\normalizer_tuning\\confidence_sweep\\filly_normalizer_confidence_sweep_8199_b4e272fc4355_bundle.zip",
+  "cache_ambiguous_strings_excluded": 0,
+  "candidate_artifact_sha256": "b4e272fc43553f8d2e8588f5979ad9919a66cf3bbf72c30b653ea626dea44ccb",
+  "candidate_count": 4,
+  "candidate_rows": 32796,
+  "candidate_rows_reusable_before_stage3": 30096,
+  "candidate_rows_unresolved_before_stage3": 2700,
+  "companion_notebook": "C:\\Users\\admin\\Documents\\College\\4th Year\\random\\FILLY_Tool\\Filly\\reports\\normalizer_tuning\\confidence_sweep\\FILLY_NORMALIZER_CONFIDENCE_SWEEP_8199_b4e272fc4355.ipynb",
+  "companion_notebook_sha256": "83ea7ceb4dac4057e96c2326227269f20c0d54a9bd0533f0e908822f76df30e4",
+  "expected_stage3_forward_sentence_inputs": 1607,
+  "expected_unique_unresolved_sentence_forms": 1607,
+  "historical_and_prior_cache_strings": 17041,
+  "rows_per_candidate": 8199,
+  "status": "CONFIDENCE_SWEEP_COLAB_BUNDLE_FROZEN",
+  "test_v2_accessed": false,
+  "unique_unresolved_full_strings": 1551
+}

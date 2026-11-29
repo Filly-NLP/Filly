@@ -1,0 +1,106 @@
+﻿{
+  "verdict": "CURATED_MAPPING_SWEEP_COLAB_BUNDLE_VALID",
+  "review_scope": "Independent read-only pre-Colab package review",
+  "reviewed_at": "2026-11-24",
+  "evaluation_label": "PRELIMINARY_SYNTHETIC_TUNING",
+  "reviewer": "Independent package reviewer /root/mapping_inventory",
+  "mapping_review": {
+    "verdict": "CURATED_MAPPING_SET_VALID",
+    "mapping_set_sha256": "2c38c349bec31b28c02fb5f544ac54dbb57c44cbe2b4bb61da42c984f5b26bcc",
+    "mapping_set_payload_file_sha256": "ac43aa38b11b9f9ca9aae52b088d22eed77f59b0652e798b1f37e20873813361",
+    "review_file": "reports/normalizer_tuning/curated_mapping_sweep/independent_mapping_review.json",
+    "review_file_sha256": "9deb0c82533ba4ad90a48f5f40107dd728374fbd3d7aadaff07456d4ea6ec825"
+  },
+  "candidate_artifact": {
+    "path": "reports/normalizer_tuning/curated_mapping_sweep/candidate_run_01/candidate_normalizer_inputs.parquet",
+    "sha256": "16a7bdd6bd4115d9301fafb30ff824fc1dad9ee3faddde6c1c764805cda7ba24",
+    "rows": 32796,
+    "rows_per_candidate": 8199,
+    "candidate_names": [
+      "candidate_strong_anchor",
+      "candidate_strong_plus_abbreviation_curated",
+      "candidate_strong_plus_spelling_curated",
+      "candidate_strong_plus_both_curated"
+    ],
+    "anchor_reproduction": {"rows": 8199, "mismatches": 0},
+    "non_hit_strong_fallback_mismatches": 0,
+    "full_regeneration": "FULL_CANDIDATE_REGENERATION_MATCHED"
+  },
+  "mapping_hits": {
+    "ksma_to_kasama": 21,
+    "lht_to_lahat": 29,
+    "nmen_to_namin": 37,
+    "abbreviation_unique_rows": 50,
+    "spelling_unique_rows": 37,
+    "abbreviation_spelling_overlap_rows": 0,
+    "abbreviation_existing_slang_overlap_rows": 4,
+    "spelling_existing_slang_overlap_rows": 0,
+    "combined_rows_where_output_differs_from_strong": 87,
+    "frozen_before_stage3": true
+  },
+  "reuse_projection": {
+    "validated_short_token_prediction_rows": 32796,
+    "validated_confidence_prediction_rows": 32796,
+    "validated_prior_prediction_rows_total": 65592,
+    "reusable_candidate_rows": 32710,
+    "strong_anchor_reusable_rows": 8199,
+    "unresolved_rows": 86,
+    "unique_unresolved_full_strings": 43,
+    "expected_stage3_forward_sentence_inputs": 46,
+    "ambiguous_or_conflicting_full_strings_excluded": 0
+  },
+  "bundle": {
+    "path": "reports/normalizer_tuning/curated_mapping_sweep/filly_curated_mapping_sweep_8199_1387d009d1b1_bundle.zip",
+    "sha256": "1387d009d1b1533edbc0073b73cb8befc72a8acef711da81b62895839f6aa393",
+    "zip_members": 52,
+    "payload_members_hash_checked": 51,
+    "crc_check": "passed",
+    "candidate_manifest_sha256": "cfb0d6cd3e4c70fe68cfec3e679a724edabe415c6fc0f4ce33f0e08bb4ebe6a9",
+    "checkpoint_sha256": "90342b41f6971794baabfda31ffb5aea9f091f5c702b4f3de6c383eb257a4449",
+    "encoder_revision": "acb6b204dfb1afdd7476eae5da234cbcf8899846",
+    "normalizer_included": false,
+    "normalizer_import_or_execution_in_colab": false,
+    "colab_gpu_and_bf16_gated": true,
+    "test_v2_accessed": false
+  },
+  "companion_notebook": {
+    "path": "reports/normalizer_tuning/curated_mapping_sweep/FILLY_CURATED_MAPPING_SWEEP_8199_1387d009d1b1.ipynb",
+    "sha256": "154566cc87cd9f20006f8ee743265f1b3fd02481763e246e769aeee1200cc82c",
+    "drive_destination": "/content/drive/MyDrive/FILLY_GEC/curated_mapping_sweep_8199",
+    "expected_result_subfolder": "results/16a7bdd6bd41",
+    "checkpoint_drive_path": "/content/drive/MyDrive/FILLY_GEC/runs/stage3_train_v2/stage3_train_v2_20261123T054508Z_6c3a645b/training/stage3_train_v2_20261123T054508Z_6c3a645b/epoch_002.pt"
+  },
+  "scoring_contract": {
+    "source": "non_normalized_input",
+    "prediction": "candidate final GEC output",
+    "target": "grammar_target",
+    "metrics": ["TP", "FP", "FN", "Precision", "Recall", "F0.5", "E_before", "E_after", "ERR", "sentence_exact"],
+    "category_groups": ["SLANG", "ABBREVIATION", "SPELLING_VARIATION"],
+    "candidate_selection_order": ["F0.5", "Precision", "ERR", "Recall", "sentence exact", "fewer new mappings", "simpler configuration"],
+    "mapping_level_causality_claimed": false,
+    "stage3_candidate_scores_present": false
+  },
+  "tests": {
+    "test_generate_curated_sweep.py": "6 passed",
+    "test_curated_sweep_package.py": "10 passed",
+    "py_compile_experiment_scripts": "passed"
+  },
+  "integrity_checks": {
+    "exact_candidate_ids_and_row_sources_verified": true,
+    "candidate_and_manifest_hashes_verified": true,
+    "review_hash_bound_to_mapping_set": true,
+    "prediction_cache_provenance_and_checkpoint_verified": true,
+    "all_bundle_payload_hashes_verified": true,
+    "notebook_bundle_candidate_and_checkpoint_hash_checks_present": true,
+    "no_normalizer_code_or_import_in_bundle_or_notebook": true,
+    "no_TEST_v2_path_or_artifact_in_bundle": true,
+    "no_new_slang_mapping": true,
+    "structural_strong_configuration_unchanged": true,
+    "research_integrity_label_present": true
+  },
+  "limitations": [
+    "This review covers a pre-Colab bundle only; it does not validate future Stage 3 outputs or candidate scores.",
+    "The 8,199-row synthetic challenge is a tuning set; results must remain labeled PRELIMINARY_SYNTHETIC_TUNING."
+  ],
+  "findings": []
+}

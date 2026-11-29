@@ -1,0 +1,313 @@
+﻿ M README.md
+ M backend/app/__pycache__/__init__.cpython-314.pyc
+ M backend/app/__pycache__/main.cpython-314.pyc
+ M backend/app/api/__pycache__/__init__.cpython-314.pyc
+ M backend/app/api/__pycache__/endpoints.cpython-314.pyc
+ M backend/app/core/__pycache__/__init__.cpython-314.pyc
+ M backend/app/core/__pycache__/config.cpython-314.pyc
+ M backend/app/core/config.py
+ M backend/app/database/__pycache__/__init__.cpython-314.pyc
+ M backend/app/database/__pycache__/database.cpython-314.pyc
+ M backend/app/evaluation/cli.py
+ M backend/app/main.py
+ M backend/app/models/__pycache__/__init__.cpython-314.pyc
+ M backend/app/models/__pycache__/models.cpython-314.pyc
+ M backend/app/schemas/__pycache__/schemas.cpython-314.pyc
+ M backend/app/services/__pycache__/__init__.cpython-314.pyc
+ M backend/app/services/__pycache__/gec.cpython-314.pyc
+ M backend/app/services/__pycache__/normalizer.cpython-314.pyc
+ M backend/app/services/alignment.py
+ M backend/app/services/filly_pipeline.py
+ M backend/app/services/gec.py
+ M backend/artifacts/normalizer/metadata.json
+ M backend/artifacts/normalizer/rules.json
+ M backend/artifacts/normalizer/vocabulary.txt
+ M backend/tests/test_api.py
+ M backend/tests/test_evaluation_cli.py
+ M backend/tests/test_gec.py
+ M frontend/src/fillyApp.js
+ M frontend/src/fillyTemplate.html
+ M frontend/src/index.css
+ M frontend/src/presentation.js
+ M frontend/src/suggestions.js
+ M frontend/tests/decisions.test.js
+ M frontend/tests/suggestions.test.js
+A  reports/mock_defense_colab_eval_20261119/DEPENDENCIES.md
+AM reports/mock_defense_colab_eval_20261119/FILLY_PRELIMINARY_SYNTHETIC_GPU_EVALUATION.ipynb
+AM reports/mock_defense_colab_eval_20261119/README.md
+AM reports/mock_defense_colab_eval_20261119/bundle_file_manifest.json
+A  reports/mock_defense_colab_eval_20261119/implementation_provenance.json
+A  reports/mock_defense_colab_eval_20261119/model_and_dataset_manifest.json
+A  reports/mock_defense_colab_eval_20261119/native/app/__init__.py
+A  reports/mock_defense_colab_eval_20261119/native/app/services/__init__.py
+AM reports/mock_defense_colab_eval_20261119/native/app/services/gec.py
+A  reports/mock_defense_colab_eval_20261119/native/app/services/gec_checkpoint/__init__.py
+A  reports/mock_defense_colab_eval_20261119/native/app/services/gec_checkpoint/balarila_registry.py
+A  reports/mock_defense_colab_eval_20261119/native/app/services/gec_checkpoint/losses.py
+A  reports/mock_defense_colab_eval_20261119/native/app/services/gec_checkpoint/model.py
+A  reports/mock_defense_colab_eval_20261119/native/app/services/gec_checkpoint/predictor.py
+A  reports/mock_defense_colab_eval_20261119/native/app/services/gec_checkpoint/segmentation.py
+A  reports/mock_defense_colab_eval_20261119/native/app/services/gec_checkpoint/tokenizer.py
+A  reports/mock_defense_colab_eval_20261119/native/app/services/gec_checkpoint/transforms.py
+A  reports/mock_defense_colab_eval_20261119/requirements.txt
+AM reports/mock_defense_colab_eval_20261119/runner.py
+A  reports/mock_defense_colab_eval_20261119/tests/test_bundle_nonmodel.py
+AM reports/mock_defense_colab_eval_20261119/tests/test_stage3_contract.py
+?? .stage3-remediation/
+?? backend/app/services/unified_normalizer.py
+?? backend/reports/bounded_duplication_git_finalization.json
+?? backend/reports/bounded_duplication_git_finalization.md
+?? backend/reports/bounded_finalization_staged_Filly.diff
+?? backend/reports/bounded_finalization_staged_Grammar-Error-Correction.diff
+?? backend/reports/bounded_finalization_staged_Grammar-Error-Generator.diff
+?? backend/reports/diverse_duplicate_preparation/baseline_git_state.json
+?? backend/reports/diverse_duplicate_preparation/continuation_preflight.json
+?? backend/reports/diverse_duplicate_preparation/continuation_preflight_final.json
+?? backend/reports/diverse_duplicate_preparation/continuation_preflight_final_e1.json
+?? backend/reports/diverse_duplicate_preparation/files_changed_manifest.json
+?? backend/reports/diverse_duplicate_preparation/final_git_state.json
+?? backend/reports/diverse_duplicate_preparation/gec_unittest_discover.log
+?? backend/reports/diverse_duplicate_preparation/next_training_command.ps1
+?? backend/reports/diverse_duplicate_preparation/protected_baseline.json
+?? backend/reports/diverse_duplicate_preparation/protected_validation.json
+?? backend/reports/diverse_duplicate_preparation/scoped_whitespace_validation.json
+?? backend/reports/duplicate-all-five-final2-pytest/
+?? backend/reports/duplicate-backend-pytest/
+?? backend/reports/duplicate-baseline-pytest/
+?? backend/reports/duplicate-focused-final3-pytest/
+?? backend/reports/duplicate-geg-pytest/
+?? backend/reports/duplicate_bounded_focused_evaluation.md
+?? backend/reports/duplicate_checks.json
+?? backend/reports/duplicate_data_dev_stress.csv
+?? backend/reports/duplicate_data_duplicate_examples.csv
+?? backend/reports/duplicate_data_duplicate_token_distribution.csv
+?? backend/reports/duplicate_data_final_train_examples.csv
+?? backend/reports/duplicate_data_geg_duplicate_token_distribution.csv
+?? backend/reports/duplicate_data_identity_repeat_examples.csv
+?? backend/reports/duplicate_data_identity_repeat_examples.json
+?? backend/reports/duplicate_data_identity_repeats.json
+?? backend/reports/duplicate_data_identity_repeats.md
+?? backend/reports/duplicate_data_report.json
+?? backend/reports/duplicate_data_report.md
+?? backend/reports/duplicate_data_tag_distribution.csv
+?? backend/reports/duplicate_evaluator_counts.json
+?? backend/reports/duplicate_evaluator_findings.md
+?? backend/reports/duplicate_file_inventory.md
+?? backend/reports/duplicate_files_manifest.json
+?? backend/reports/duplicate_git_state.txt
+?? backend/reports/duplicate_historical_category_baseline.json
+?? backend/reports/duplicate_inference_benchmark_facts.json
+?? backend/reports/duplicate_inference_benchmark_predictions.jsonl
+?? backend/reports/duplicate_inference_benchmark_report.md
+?? backend/reports/duplicate_inference_facts.json
+?? backend/reports/duplicate_inference_predictions.jsonl
+?? backend/reports/duplicate_inference_predictions_raw.jsonl
+?? backend/reports/duplicate_inference_rejections.json
+?? backend/reports/duplicate_inference_report.md
+?? backend/reports/duplicate_inference_selection_ranks.json
+?? backend/reports/duplicate_inference_stress_cases.jsonl
+?? backend/reports/duplicate_inference_stress_manifest.json
+?? backend/reports/duplicate_near_overlap.csv
+?? backend/reports/duplicate_near_overlap.json
+?? backend/reports/duplicate_preservation.json
+?? backend/reports/duplicate_protected_hashes.json
+?? backend/reports/duplicate_regression_results.md
+?? backend/reports/duplicate_review.md
+?? backend/reports/duplicate_stress_alignment.json
+?? backend/reports/duplicate_stress_alignment_initial.json
+?? backend/reports/duplicate_training_experiment.md
+?? backend/reports/duplicate_twenty_example_trace.json
+?? backend/reports/duplicate_word_baseline.json
+?? backend/reports/duplicate_word_failures.csv
+?? backend/reports/duplicate_word_investigation.md
+?? backend/reports/duplicate_word_plan.md
+?? backend/reports/duplicate_word_stress_results.csv
+?? backend/reports/duplicate_word_stress_summary.json
+?? backend/scripts/audit_duplicate_data.py
+?? backend/scripts/audit_duplicate_identity_repeats.py
+?? backend/scripts/audit_duplicate_near_overlap.py
+?? backend/scripts/finalize_duplicate_bounded_saved_predictions.py
+?? backend/scripts/summarize_duplicate_bounded_parent_run.py
+?? backend/tests/test_duplicate_data_audit.py
+?? backend/tests/test_duplicate_evaluation.py
+?? backend/tests/test_duplicate_near_overlap.py
+?? backend/tests/test_finalize_duplicate_bounded_saved_predictions.py
+?? backend/tests/test_informal_challenge_v1.py
+?? backend/tests/test_unified_normalizer.py
+?? backend/tests/test_unified_startup.py
+?? defense_outputs/
+?? docs/program_documentation/
+?? frontend/src/analysisUiState.js
+?? frontend/tests/presentation.test.js
+?? reports/GEC_ALL_ERROR_TYPES_EVALUATION.md
+?? reports/GEC_ALL_ERROR_TYPES_METRICS.csv
+?? reports/GEC_EVALUATION_HARNESS_REMEDIATION.md
+?? reports/GEC_EVALUATION_INVESTIGATOR.md
+?? reports/GEC_EVALUATION_PLANNER.md
+?? reports/GEC_EVALUATION_REVIEWS_FINAL.md
+?? reports/GEC_EVALUATION_REVIEWS_INITIAL.md
+?? reports/GEC_FIVE_PASS_BENCHMARK.json
+?? reports/GEC_FIVE_PASS_ENDPOINT_CACHE.json
+?? reports/GEC_FIVE_PASS_FACTS.json
+?? reports/GEC_FIVE_PASS_ITERATION_ANALYSIS.md
+?? reports/GEC_FIVE_PASS_ITERATION_METRICS.csv
+?? reports/GEC_FIVE_PASS_METHODOLOGY_REVIEW.md
+?? reports/GEC_FIVE_PASS_METRICS.json
+?? reports/GEC_FIVE_PASS_PREDICTIONS.csv
+?? reports/GEC_FIVE_PASS_PROGRESS_METRICS.json
+?? reports/GEC_FIVE_PASS_REPRODUCIBILITY_REVIEW.md
+?? reports/GEC_FIVE_PASS_SCORED_ROWS.json
+?? reports/GEC_FIVE_PASS_SME_FOCUS.md
+?? reports/GEC_FIVE_PASS_TAG_METRICS.csv
+?? reports/GEC_FIVE_PASS_TRACE.json
+?? reports/GEC_FIVE_PASS_TRANSITIONS.csv
+?? reports/GEC_RESUME_REVIEWS.md
+?? reports/GEC_SINGLE_PASS_ALL_TAG_METRICS.csv
+?? reports/GEC_SINGLE_PASS_BENCHMARK.json
+?? reports/GEC_SINGLE_PASS_BENCHMARK_ROWS.json
+?? reports/GEC_SINGLE_PASS_FINAL_EVALUATION.md
+?? reports/GEC_SINGLE_PASS_METHODOLOGY_REVIEW.md
+?? reports/GEC_SINGLE_PASS_PREDICTIONS.csv
+?? reports/GEC_SINGLE_PASS_REPRODUCIBILITY_REVIEW.md
+?? reports/GEC_SINGLE_PASS_SAMPLE_MANIFEST.csv
+?? reports/GEC_SINGLE_PASS_SME_FOCUS.md
+?? reports/GEC_SINGLE_PASS_STRATIFIED_FACTS.json
+?? reports/GEC_SINGLE_PASS_STRATIFIED_METHODOLOGY_REVIEW.md
+?? reports/GEC_SINGLE_PASS_STRATIFIED_METRICS.json
+?? reports/GEC_SINGLE_PASS_STRATIFIED_REPRODUCIBILITY_REVIEW.md
+?? reports/GEC_SINGLE_PASS_STRATIFIED_ROWS.json
+?? reports/GEC_SINGLE_PASS_STRATIFIED_SCORED_ROWS.json
+?? reports/GEC_SINGLE_PASS_STRATIFIED_TRACE.jsonl
+?? reports/GEC_SINGLE_PASS_TEST_EVALUATION.md
+?? reports/GEC_SME_FOCUS_DIAGNOSTICS.md
+?? reports/GEC_SME_FOCUS_FAILURES.csv
+?? reports/benchmark_pass_diagnostics.csv
+?? reports/curated_ngram_investigation/
+?? reports/evaluation/
+?? reports/gec_all_tags_predictions.csv
+?? reports/gec_all_tags_preflight.json
+?? reports/gec_evaluation_git_before.txt
+?? reports/gec_evaluation_preservation_after.json
+?? reports/gec_evaluation_preservation_before.json
+?? reports/gec_five_pass_aborted_layout_pilot/
+?? reports/gec_five_pass_execution_provenance/
+?? reports/gec_readable_copy_eval/
+?? reports/gec_single_pass_benchmark_archive/
+?? reports/informal_challenge_v1_20261119/
+?? reports/mock_defense_colab_eval_20261119/input/
+?? reports/mock_defense_colab_eval_20261119/lineage/
+?? reports/mock_defense_colab_eval_20261119/mock_defense_colab_eval_20261119_bundle.zip
+?? reports/mock_defense_colab_eval_20261119/mock_defense_colab_eval_stage3_final_20261123_bundle.zip
+?? reports/mock_defense_colab_eval_20261119/mock_defense_colab_eval_stage3_final_parentfix_20261123_bundle.zip
+?? reports/mock_defense_colab_eval_20261119/mock_defense_colab_eval_stage3_final_revisionfix_20261123_bundle.zip
+?? reports/mock_defense_colab_eval_20261119/normalizer_provenance.json
+?? reports/mock_defense_colab_eval_20261119/normalizer_replay_verification.json
+?? reports/mock_defense_colab_eval_20261119/results_stage3_final/
+?? reports/mock_defense_colab_eval_20261119/tests/test_encoder_revision.py
+?? reports/mock_defense_colab_eval_20261119/tokenizer_reference/
+?? reports/mock_defense_preliminary_20261119/
+?? reports/normalizer_tuning/baseline_normalizer_dev_metrics.json
+?? reports/normalizer_tuning/baseline_normalizer_dev_metrics_reproduction_2.json
+?? reports/normalizer_tuning/benchmark_stage3_dev_cpu.py
+?? reports/normalizer_tuning/challenge_8199_tuning/FILLY_NORMALIZER_8199_TUNING.ipynb
+?? reports/normalizer_tuning/challenge_8199_tuning/bundle_build_manifest.json
+?? reports/normalizer_tuning/challenge_8199_tuning/bundle_contents/FILLY_NORMALIZER_8199_TUNING.ipynb
+?? reports/normalizer_tuning/challenge_8199_tuning/bundle_contents/README.md
+?? reports/normalizer_tuning/challenge_8199_tuning/bundle_contents/bundle_file_manifest.json
+?? reports/normalizer_tuning/challenge_8199_tuning/bundle_contents/candidate_normalizer_inputs.parquet
+?? reports/normalizer_tuning/challenge_8199_tuning/bundle_contents/candidate_normalizer_manifest.json
+?? reports/normalizer_tuning/challenge_8199_tuning/bundle_contents/lineage/
+?? reports/normalizer_tuning/challenge_8199_tuning/bundle_contents/old_inference_manifest.json
+?? reports/normalizer_tuning/challenge_8199_tuning/bundle_contents/old_inference_outputs.parquet
+?? reports/normalizer_tuning/challenge_8199_tuning/bundle_contents/prepared_challenge.parquet
+?? reports/normalizer_tuning/challenge_8199_tuning/bundle_contents/provenance_manifest.json
+?? reports/normalizer_tuning/challenge_8199_tuning/bundle_contents/requirements.txt
+?? reports/normalizer_tuning/challenge_8199_tuning/bundle_contents/tokenizer_reference/
+?? reports/normalizer_tuning/challenge_8199_tuning/candidate_normalizer_change_counts.csv
+?? reports/normalizer_tuning/challenge_8199_tuning/candidate_normalizer_change_examples.csv
+?? reports/normalizer_tuning/challenge_8199_tuning/candidate_normalizer_generation_summary.md
+?? reports/normalizer_tuning/challenge_8199_tuning/candidate_normalizer_inputs.parquet
+?? reports/normalizer_tuning/challenge_8199_tuning/candidate_normalizer_manifest.json
+?? reports/normalizer_tuning/challenge_8199_tuning/candidate_normalizer_only_metrics.csv
+?? reports/normalizer_tuning/challenge_8199_tuning/candidate_short_function_word_diagnostics.csv
+?? reports/normalizer_tuning/challenge_8199_tuning/candidate_short_function_word_diagnostics.json
+?? reports/normalizer_tuning/challenge_8199_tuning/candidate_short_function_word_diagnostics.md
+?? reports/normalizer_tuning/challenge_8199_tuning/candidate_short_function_word_examples.csv
+?? reports/normalizer_tuning/challenge_8199_tuning/candidate_token_length_summary.csv
+?? reports/normalizer_tuning/challenge_8199_tuning/colab_results_analysis/
+?? reports/normalizer_tuning/challenge_8199_tuning/filly_normalizer_8199_gec_only_colab_bundle.zip
+?? reports/normalizer_tuning/challenge_8199_tuning/filly_normalizer_8199_gec_only_colab_bundle.zip.sha256
+?? reports/normalizer_tuning/challenge_8199_tuning/local_diagnostics/
+?? reports/normalizer_tuning/challenge_8199_tuning/post_colab_analysis/analysis_manifest.json
+?? reports/normalizer_tuning/challenge_8199_tuning/post_colab_analysis/blocked_transformation_comparison.csv
+?? reports/normalizer_tuning/challenge_8199_tuning/post_colab_analysis/blocked_transformation_diagnostics.json
+?? reports/normalizer_tuning/challenge_8199_tuning/post_colab_analysis/candidate_comparison.csv
+?? reports/normalizer_tuning/challenge_8199_tuning/post_colab_analysis/candidate_comparison.md
+?? reports/normalizer_tuning/challenge_8199_tuning/post_colab_analysis/canonical_reproduction/
+?? reports/normalizer_tuning/challenge_8199_tuning/post_colab_analysis/current_winner_sentence_deltas.csv
+?? reports/normalizer_tuning/challenge_8199_tuning/post_colab_analysis/fp_tp_tradeoff.csv
+?? reports/normalizer_tuning/challenge_8199_tuning/post_colab_analysis/next_tuning_recommendation.md
+?? reports/normalizer_tuning/challenge_8199_tuning/post_colab_analysis/noise_type_comparison.csv
+?? reports/normalizer_tuning/challenge_8199_tuning/post_colab_analysis/noise_type_comparison.md
+?? reports/normalizer_tuning/challenge_8199_tuning/post_colab_analysis/per_tag_exact_comparison.csv
+?? reports/normalizer_tuning/challenge_8199_tuning/post_colab_analysis/per_tag_exact_comparison.md
+?? reports/normalizer_tuning/challenge_8199_tuning/post_colab_analysis/per_tag_exact_comparison_stats.csv
+?? reports/normalizer_tuning/challenge_8199_tuning/post_colab_analysis/winner_error_analysis.md
+?? reports/normalizer_tuning/colab_dev_eval_bundle.zip
+?? reports/normalizer_tuning/colab_dev_eval_bundle.zip.sha256
+?? reports/normalizer_tuning/colab_dev_eval_bundle/
+?? reports/normalizer_tuning/confidence_sweep/FILLY_NORMALIZER_CONFIDENCE_SWEEP_8199_b4e272fc4355.ipynb
+?? reports/normalizer_tuning/confidence_sweep/bundle_build_manifest_b4e272fc4355.json
+?? reports/normalizer_tuning/confidence_sweep/candidate_run_01/
+?? reports/normalizer_tuning/confidence_sweep/candidate_run_02/
+?? reports/normalizer_tuning/confidence_sweep/candidate_run_03/
+?? reports/normalizer_tuning/confidence_sweep/colab_bundle_src/lineage/
+?? reports/normalizer_tuning/confidence_sweep/colab_bundle_src/native/
+?? reports/normalizer_tuning/confidence_sweep/colab_bundle_src/tokenizer_reference/
+?? reports/normalizer_tuning/confidence_sweep/diagnostic_run_01/
+?? reports/normalizer_tuning/confidence_sweep/diagnostic_run_02/
+?? reports/normalizer_tuning/confidence_sweep/diagnostic_run_03/
+?? reports/normalizer_tuning/confidence_sweep/diagnostic_run_04/
+?? reports/normalizer_tuning/confidence_sweep/filly_normalizer_confidence_sweep_8199_340809dee8c6_bundle.zip
+?? reports/normalizer_tuning/confidence_sweep/filly_normalizer_confidence_sweep_8199_b4e272fc4355_bundle.zip
+?? reports/normalizer_tuning/confidence_sweep/post_colab_analysis/
+?? reports/normalizer_tuning/curated_mapping_sweep/
+?? reports/normalizer_tuning/independent_lexicon_gate_review.md
+?? reports/normalizer_tuning/normalizer_pipeline_map.md
+?? reports/normalizer_tuning/normalizer_tuning_summary.md
+?? reports/normalizer_tuning/one_shot_maximal_curated_sweep/
+?? reports/normalizer_tuning/package_colab_dev_eval_bundle.py
+?? reports/normalizer_tuning/stage3_dev_cpu_timing.json
+?? reports/normalizer_tuning/worker_c_architecture_confidence_audit.md
+?? reports/normalizer_tuning/worker_c_length_gate_experiments.py
+?? reports/normalizer_tuning/worker_c_length_gate_results.csv
+?? reports/normalizer_tuning/worker_c_lexicon_gate_audit.md
+?? reports/normalizer_tuning/worker_c_lexicon_gate_experiments.py
+?? reports/normalizer_tuning/worker_c_lexicon_gate_results.csv
+?? reports/normalizer_tuning/worker_c_lexicon_resource_audit.json
+?? reports/normalizer_tuning/worker_c_threshold_results.csv
+?? reports/production_unified_integration/
+?? resources/
+?? scripts/evaluation/all_error_type_eval.py
+?? scripts/evaluation/analyze_informal_mock_defense.py
+?? scripts/evaluation/assemble_informal_mappings_v1.py
+?? scripts/evaluation/build_informal_challenge_v1.py
+?? scripts/evaluation/build_informal_mapping_census.py
+?? scripts/evaluation/check_informal_parents_v1.py
+?? scripts/evaluation/five_pass_effect.py
+?? scripts/evaluation/gec_sme_focus_diagnostics.py
+?? scripts/evaluation/informal_grammar_distribution.py
+?? scripts/evaluation/merge_informal_manual_v1.py
+?? scripts/evaluation/report_five_pass_effect.py
+?? scripts/evaluation/report_readable_copy_benchmark.py
+?? scripts/evaluation/report_single_pass_benchmark.py
+?? scripts/evaluation/report_stratified_single_pass.py
+?? scripts/evaluation/run_preliminary_informal_inference.py
+?? scripts/evaluation/score_five_pass_effect.py
+?? scripts/evaluation/score_stratified_single_pass.py
+?? scripts/evaluation/single_pass_test_eval.py
+?? scripts/evaluation/stratified_single_pass.py
+?? scripts/evaluation/summarize_five_pass_checkpoint.py
+?? scripts/evaluation/test_five_pass_effect.py
+?? scripts/evaluation/test_stratified_diagnostics.py
+?? scripts/evaluation/validate_informal_challenge_v1.py

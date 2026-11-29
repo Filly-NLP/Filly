@@ -1,0 +1,35 @@
+{
+  "repositories": {
+    "filly": {
+      "branch": "main",
+      "head": "4b980e2c48e96be39a25887b9de532eb8f0749e3"
+    },
+    "gec": {
+      "branch": "main",
+      "head": "5a00c6eb37b9cbcf82cec82efdc522826255d808"
+    }
+  },
+  "bundled_native_source_sha256": {
+    "native/app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "native/app/services/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "native/app/services/gec.py": "4871ce68b937554ed79979968b725e2ec3374088d248a6f11e292e9098f075c3",
+    "native/app/services/gec_checkpoint/__init__.py": "d47a920fc39d84bc9163c1c2e1630c00802955befd018c3d8148c0ea9bf4b5bc",
+    "native/app/services/gec_checkpoint/balarila_registry.py": "05d54c294376c278ec26aa036df0f2d4a6fad9f990d1ab4bf2bbd4bffb859590",
+    "native/app/services/gec_checkpoint/losses.py": "416d7f6efb12b356585fd2b4e317f8bb89b0b0da70f2be6eadda4179c849951f",
+    "native/app/services/gec_checkpoint/model.py": "d074fc4208142dc7aa1f4c7b7c198cc7c33d49c998b006a28f0ceae18eab0f42",
+    "native/app/services/gec_checkpoint/predictor.py": "c3872636118bd9444a062df0fe1e70cdeaef9a5435135719346f32578ad61cd3",
+    "native/app/services/gec_checkpoint/segmentation.py": "bfb2768b0cb139bdeafefa8a53950353303d563a405f452e5cbc9dff71d30011",
+    "native/app/services/gec_checkpoint/tokenizer.py": "01d3acce69397dfe5753f9151631f73f1447caaf8a05d17ddfdc29bf6f6ec0c9",
+    "native/app/services/gec_checkpoint/transforms.py": "d016880ca5f179618cfb00277647537c8d7c35cae1f4d178f48d16d23dc76fcd",
+    "runner.py": "e2136ab445c02e2014649800dc4467c40cce3af35cdbb6048f036f2ec553cd20",
+    "tokenizer_reference/asset_sha256.json": "880430de8db2a00b899ddb569370b5792834684f64d41987428a0b09c82f3bde",
+    "tokenizer_reference/config.json": "a42c8a4bb706380fbedcf43011ec251b7a58c8813a253b82519ddc1dba2ca9c8",
+    "tokenizer_reference/merges.txt": "59c36608e829462775c973a147031e06fa114e7e770d13aec29b5e5bd9d24941",
+    "tokenizer_reference/special_tokens_map.json": "c611b1f7d416eb001ee4f293d903ea8c88e703463f1d403f1866a0352743fd00",
+    "tokenizer_reference/tokenizer.json": "cabd3923e6ea36f893a795cb969cf8b5ea46a8dde52f3a18732353fb88c22b73",
+    "tokenizer_reference/tokenizer_config.json": "ce9d55aa41f019c341fa67a0135192816078cea8c1559e80d6037095bf9f3cad",
+    "tokenizer_reference/vocab.json": "1f0873d47572ac985178c802762781b0f602e55e66a5dfd32e852d8599a3438a"
+  },
+  "no_training_code_or_data_included": true,
+  "note": "Repository heads record inspected starting HEADs; bundled remediation files include local changes and are identified by hashes below."
+}
